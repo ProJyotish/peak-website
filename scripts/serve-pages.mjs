@@ -60,7 +60,11 @@ createServer((req, res) => {
   const { file, fallback } = resolveFile(req.url || "/");
   try {
     const body = readFileSync(file);
-    const type = MIME[extname(file)] || "application/octet-stream";
+    const base = file.split(/[/\\]/).pop();
+    const type =
+      base === "apple-app-site-association"
+        ? "application/json"
+        : MIME[extname(file)] || "application/octet-stream";
     // GitHub Pages returns 404 status with 404.html body for unknown paths
     res.writeHead(fallback ? 404 : 200, { "Content-Type": type });
     res.end(body);

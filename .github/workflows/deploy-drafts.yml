@@ -55,6 +55,7 @@ jobs:
             exit 1
           fi
           aws s3 sync dist/ "s3://${S3_BUCKET}/" --delete --region ap-south-1
+          bash scripts/aws/upload-app-links.sh "${S3_BUCKET}"
           aws cloudfront create-invalidation \
             --distribution-id "${CLOUDFRONT_DISTRIBUTION_ID}" \
             --paths "/*"

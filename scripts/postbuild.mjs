@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync } from "node:fs";
+import { copyFileSync, mkdirSync, writeFileSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { blogSitemapEntries } from "./blog-posts.mjs";
 import { writeSitemap } from "./sitemap.mjs";
@@ -511,4 +511,12 @@ const sitemapOpts = { domain: SITE.domain };
 writeSitemap(resolve(dist, "sitemap.xml"), sitemapBlogEntries, sitemapOpts);
 writeSitemap(resolve(root, "public", "sitemap.xml"), sitemapBlogEntries, sitemapOpts);
 console.log("✓ Generated sitemap.xml");
+
+// Apple also requests this at the domain root. The canonical copy lives under
+// .well-known/ so the two URLs cannot drift.
+copyFileSync(
+  resolve(root, "public/.well-known/apple-app-site-association"),
+  resolve(dist, "apple-app-site-association"),
+);
+console.log("✓ Copied apple-app-site-association");
 console.log("\n✓ Postbuild complete (careers + sitemap). React routes were prerendered.");

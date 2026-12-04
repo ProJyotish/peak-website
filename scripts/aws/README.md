@@ -66,6 +66,7 @@ Manual:
 $env:AWS_PROFILE='Peak'; $env:AWS_REGION='ap-south-1'
 npm run build
 aws s3 sync dist/ s3://peaklife-website-ap-south-1/ --delete --region ap-south-1 --profile Peak
+AWS_PROFILE=Peak bash scripts/aws/upload-app-links.sh peaklife-website-ap-south-1
 aws cloudfront create-invalidation --distribution-id E3JRZB3NUFKIKH --paths "/*" --profile Peak
 ```
 
@@ -93,6 +94,13 @@ AWS_PROFILE=Peak ./scripts/aws/attach-url-rewrite.sh
 
 Function source: `scripts/aws/cloudfront-url-rewrite.js` (viewer-request).
 Drafts distribution is created with `peaklife-url-rewrite` already associated.
+
+The function leaves `/.well-known/*` and `/apple-app-site-association` untouched.
+Those files have no directory index; rewriting them serves HTML and app-link
+checks fail. After changing the function, publish `peaklife-url-rewrite`.
+
+`aws s3 sync` stores the extensionless association file as `binary/octet-stream`.
+`scripts/aws/upload-app-links.sh` runs after sync and sets `application/json`.
 
 Unknown URLs should serve `404.html` (not the homepage). The distribution template in
 `cloudfront-distribution.json` maps 403/404 there; apply that on the live

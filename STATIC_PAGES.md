@@ -33,6 +33,8 @@ empty `<div id="root">`.
 | `/sitemap.xml` | regenerated every build |
 | `/llms.txt` | curated overview for AI assistants (from `public/`) |
 | `/{indexnow-key}.txt` | IndexNow ownership key (from `public/`) |
+| `/.well-known/assetlinks.json` | Android App Links for `me.peaklife` |
+| `/.well-known/apple-app-site-association` and `/apple-app-site-association` | iOS Universal Links (root copy is made in postbuild) |
 
 ## Careers
 

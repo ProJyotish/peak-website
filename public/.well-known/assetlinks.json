@@ -8,7 +8,8 @@
       "namespace": "android_app",
       "package_name": "me.peaklife",
       "sha256_cert_fingerprints": [
-        "27:9C:47:1F:DD:AB:33:77:64:DA:DD:4B:22:32:07:BE:83:00:06:C4:08:39:F8:74:D1:7B:B7:39:95:90:CF:95"
+        "27:9C:47:1F:DD:AB:33:77:64:DA:DD:4B:22:32:07:BE:83:00:06:C4:08:39:F8:74:D1:7B:B7:39:95:90:CF:95",
+        "85:05:38:3B:56:C6:F8:CF:8E:FB:38:38:01:EE:27:CD:F4:CF:06:00:2F:4F:5E:8E:F3:79:9D:1C:00:C8:1D:CA"
       ]
     }
   }
