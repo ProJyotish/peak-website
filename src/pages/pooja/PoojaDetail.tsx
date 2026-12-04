@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, useParams, useSearchParams } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 import { Loader2, MessageCircle, Users, Video } from "lucide-react";
 import { SeoHead } from "@/components/site/SeoHead";
@@ -8,7 +8,9 @@ import { AddonPicker } from "@/components/pooja/AddonPicker";
 import { BookingSummary } from "@/components/pooja/BookingSummary";
 import { CodeField } from "@/components/pooja/CodeField";
 import { SlotPicker } from "@/components/pooja/SlotPicker";
+import { MantraSelect } from "@/components/pooja/MantraSelect";
 import { NumberStepper, VariantPicker } from "@/components/pooja/VariantPicker";
+import { isMantraJapa, matchMantraVariant } from "@/lib/mantra";
 import { ProductGallery } from "@/components/store/ProductGallery";
 import { ProductSection } from "@/components/store/ProductSection";
 import { StickyBuyBar } from "@/components/store/StickyBuyBar";
@@ -61,6 +63,9 @@ const PoojaDetail = () => {
     enabled: Boolean(slug),
     staleTime: 5 * 60_000,
   });
+  const [searchParams] = useSearchParams();
+  const mantraId = searchParams.get("mantra_id");
+  const mantra = searchParams.get("mantra");
   const [schedule, setSchedule] = useState<PoojaSchedule | null>(null);
   const [selectedAddons, setSelectedAddons] = useState<SelectedAddon[]>([]);
   const [variantId, setVariantId] = useState<string | null>(null);
@@ -95,11 +100,16 @@ const PoojaDetail = () => {
 
   useEffect(() => {
     if (!puja) return;
-    setVariantId(puja.variantId);
+    const list = puja.variants?.length
+      ? puja.variants
+      : [{ id: puja.variantId, numericId: puja.numericVariantId, title: "Default Title", price: puja.price, sku: null }];
+    setVariantId(matchMantraVariant(list, { mantraId, mantra })?.id ?? puja.variantId);
     setSelectedAddons([]);
     setSchedule(null);
     setBrahmanCount(1);
-  }, [puja?.id]);
+    // Reset only when the product or the remedy link changes, not on catalog refetch.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [puja?.id, mantraId, mantra]);
 
   useAppTitle(puja?.title);
   const panditCode = usePoojaCode(slug, selectedAddons, Boolean(puja), selectedVariant?.id, quantity);
@@ -202,7 +212,14 @@ const PoojaDetail = () => {
                   ) : null}
                 </div>
 
-                {variants.length > 1 ? (
+                {isMantraJapa(puja) ? (
+                  <MantraSelect
+                    optionName={puja.optionName?.trim() || "Mantra"}
+                    variants={variants}
+                    value={selectedVariant?.id ?? puja.variantId}
+                    onChange={setVariantId}
+                  />
+                ) : variants.length > 1 ? (
                   <VariantPicker
                     optionName={puja.optionName?.trim() || "Package"}
                     variants={variants}

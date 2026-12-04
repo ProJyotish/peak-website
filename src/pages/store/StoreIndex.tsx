@@ -1,9 +1,10 @@
 import { useEffect, useMemo } from "react";
-import { useParams, useSearchParams } from "react-router-dom";
+import { useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { SeoHead } from "@/components/site/SeoHead";
 import { ProductTile, ProductTileSkeleton } from "@/components/store/ProductTile";
 import { StoreShell } from "@/components/store/StoreShell";
 import { StoreToolbar } from "@/components/store/StoreToolbar";
+import { mantraProduct } from "@/lib/mantra";
 import { normalizePoojaCode, rememberPoojaCode } from "@/lib/pooja";
 import { ROUTES } from "@/lib/routes";
 import { filterStoreItems, storeCategory, storeTags } from "@/lib/store";
@@ -16,9 +17,13 @@ const grid = "grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-5 lg:grid-cols-4";
 const StoreIndex = () => {
   const { category: categorySlug } = useParams<{ category?: string }>();
   const category = storeCategory(categorySlug);
+  const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
   const query = searchParams.get("q") ?? "";
   const tag = searchParams.get("tag");
+  const mantraId = searchParams.get("mantra_id");
+  const mantra = searchParams.get("mantra");
+  const code = searchParams.get("code");
 
   const urlCode = normalizePoojaCode(searchParams.get("code"));
   // Affiliate links can land here; the product page picks the code up and validates it.
@@ -26,7 +31,17 @@ const StoreIndex = () => {
     if (urlCode) rememberPoojaCode(urlCode);
   }, [urlCode]);
 
-  const { items, isLoading, isError, refetch } = useStoreItems();
+  const { items, pujas, isLoading, isError, refetch } = useStoreItems();
+  const japa = mantraProduct(pujas);
+  // A remedy CTA opens the store with the mantra, and no product path.
+  useEffect(() => {
+    if (isLoading || (!mantraId && !mantra) || !japa) return;
+    const next = new URLSearchParams();
+    if (mantraId) next.set("mantra_id", mantraId);
+    if (mantra) next.set("mantra", mantra);
+    if (code) next.set("code", code);
+    navigate(`${ROUTES.poojaPage(japa.slug)}?${next}`, { replace: true });
+  }, [isLoading, mantraId, mantra, code, japa, navigate]);
   const inCategory = useMemo(
     () => (category ? items.filter((i) => i.category === category.slug) : items),
     [items, category],
