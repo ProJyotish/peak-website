@@ -1,4 +1,5 @@
 import { parseFrontmatter } from "./frontmatter";
+import { parseHeadTags, parseJsonLd, type HeadTag } from "./page-head";
 import {
   isReservedPagePath,
   normalizePagePath,
@@ -28,6 +29,10 @@ export interface CmsPage {
   targetKeyword?: string;
   /** Suppresses the automatic child-page card grid, for a page whose own content already links to its children. */
   hideListing?: boolean;
+  /** JSON-LD objects from the `schema` frontmatter block. */
+  schema?: unknown[];
+  /** Extra `<meta>` and `<link>` tags from the `head` frontmatter block. */
+  headTags?: HeadTag[];
 }
 
 export type FolderListItem = {
@@ -65,6 +70,8 @@ function parsePage(rel: string, raw: string): CmsPage | null {
   const path = urlPathFromPageRel(rel);
   if (isReservedPagePath(path)) return null;
   const { data, content } = parseFrontmatter(raw);
+  const schema = parseJsonLd(data.schema);
+  const headTags = parseHeadTags(data.head);
   return {
     path,
     title: String(data.title ?? (path.replace(/^\//, "") || "Untitled")),
@@ -75,6 +82,8 @@ function parsePage(rel: string, raw: string): CmsPage | null {
     seoTitle: data.seo_title || undefined,
     targetKeyword: data.target_keyword || undefined,
     hideListing: data.hide_listing === true || data.hide_listing === "true",
+    schema: schema.length ? schema : undefined,
+    headTags: headTags.length ? headTags : undefined,
   };
 }
 

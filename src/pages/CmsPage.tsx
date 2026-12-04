@@ -52,6 +52,8 @@ const CmsPage = () => {
         keywords={productSeoKeywords(eyebrow, page?.targetKeyword ?? "")}
         path={pathname}
         noindex={page ? !page.indexed : false}
+        jsonLd={page?.schema}
+        headTags={page?.headTags}
       />
       <header className="border-b border-border">
         <div className="container-peak flex items-center justify-between py-6">
