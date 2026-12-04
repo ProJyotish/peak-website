@@ -208,6 +208,9 @@
     }
 
     .is-hidden { display: none !important; }
+    .store-links { margin: 0.25rem 0 0; text-align: center; font-size: 0.8125rem; color: #9A8C74; }
+    .store-links a { display: inline-block; padding: 0.5rem 0.4rem; color: #6F6350; text-decoration: underline; text-underline-offset: 2px; }
+    .store-links a:hover, .store-links a:focus { color: #2A2418; }
 
     @media (min-width: 768px) {
       .wrap { padding-top: 4rem; }
@@ -265,78 +268,121 @@
 
     <section class="group" aria-label="App">
       <p class="eyebrow">Get the Peak app</p>
-      <a class="btn btn--store" id="btn-play" data-dest="play_store" href="https://play.google.com/store/apps/details?id=me.peaklife" target="_blank" rel="noopener">
-        <img class="btn__logo" src="/home/google-play-logo.png" width="600" height="123" alt="Google Play">
-        <span class="btn__text"><span class="k">Android</span><span class="v">Get it on Google Play</span></span>
+      <a class="btn" id="btn-app" data-dest="peak_app" href="https://link.peaklife.me/28F6?pid=direct&amp;c=asr_links&amp;af_ios_url=https%3A%2F%2Fapps.apple.com%2Fus%2Fapp%2Fpeak-life-ai-vedic-astrology%2Fid6770478473" target="_blank" rel="noopener">
+        <img class="btn__icon" src="/home/app-icon.png" width="28" height="28" alt="" style="border-radius:7px">
+        <span class="btn__text"><span class="v">Get the Peak app</span></span>
+        <span class="arrow" aria-hidden="true">&rarr;</span>
       </a>
-      <a class="btn btn--store" id="btn-appstore" data-dest="app_store" href="https://apps.apple.com/us/app/peak-life-ai-vedic-astrology/id6770478473" target="_blank" rel="noopener">
-        <span class="btn__logo appstore-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.65zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.09 1.75-.96 2.79 1.02.08 2.05-.52 2.68-1.27z"/></svg><span>App Store</span></span>
-        <span class="btn__text"><span class="k">iPhone &amp; iPad</span><span class="v">Download on the App Store</span></span>
-      </a>
+      <p class="store-links">
+        <a data-dest="play_store" href="https://play.google.com/store/apps/details?id=me.peaklife" target="_blank" rel="noopener">Google Play</a>
+        <span aria-hidden="true">&middot;</span>
+        <a data-dest="app_store" href="https://apps.apple.com/us/app/peak-life-ai-vedic-astrology/id6770478473" target="_blank" rel="noopener">App Store</a>
+      </p>
     </section>
   </main>
 
   <script>
     /* ES5 only — runs in old Android webviews and the Instagram / X / YouTube in-app browsers.
-       All links work without this script; it only adds tracking params, hides the
-       non-matching store button, and fires link_click. */
+       Every link works without this script (untagged hrefs in the markup). The script works out
+       the visitor's source once per session, rewrites the tagged hrefs, and pushes
+       asr_links_view and link_click to the existing GTM dataLayer. */
     (function () {
-      var KEY = 'asr_links_source';
-      var memorySource = null;
+      var KEY = 'asr_links_attr';
+      var dl = window.dataLayer = window.dataLayer || [];
 
       function readParam(name) {
-        var q = window.location.search.replace(/^\?/, '').split('&');
+        var q = (window.location.search || '').replace(/^\?/, '').split('&');
         for (var i = 0; i < q.length; i++) {
           var kv = q[i].split('=');
           if (kv[0] === name && kv.length > 1) {
             try { return decodeURIComponent(kv.slice(1).join('=').replace(/\+/g, ' ')); }
-            catch (e) { return kv.slice(1).join('='); }
+            catch (e) { return ''; }
           }
         }
-        return null;
+        return '';
       }
 
-      function clean(v) {
-        v = String(v || '').replace(/^\s+|\s+$/g, '');
-        return v.length > 64 ? v.slice(0, 64) : v;
+      function hostOf(url) {
+        if (!url) return '';
+        var a = document.createElement('a');
+        a.href = url;
+        return (a.hostname || '').toLowerCase().replace(/^www\./, '');
       }
 
-      var fromUrl = clean(readParam('utm_source'));
-      var source = fromUrl;
-      if (fromUrl) {
-        memorySource = fromUrl;
-        try { window.sessionStorage.setItem(KEY, fromUrl); } catch (e) {}
-      } else {
-        try { source = window.sessionStorage.getItem(KEY); } catch (e) { source = memorySource; }
+      function isHost(h, domain) {
+        return h === domain || (h.length > domain.length && h.slice(-domain.length - 1) === '.' + domain);
       }
-      if (!source) source = 'direct';
 
-      var enc = encodeURIComponent(source);
+      function detect() {
+        var raw = readParam('utm_source').toLowerCase();
+        var declared = /^[a-z0-9_-]{1,30}$/.test(raw) ? raw : 'none';
+
+        var h = hostOf(document.referrer);
+        var referrer = 'none';
+        if (h) {
+          if (isHost(h, 'instagram.com')) referrer = 'instagram';
+          else if (h === 't.co' || isHost(h, 'x.com') || isHost(h, 'twitter.com')) referrer = 'x';
+          else if (isHost(h, 'youtube.com') || h === 'youtu.be') referrer = 'youtube';
+          else referrer = 'ref_' + h.replace(/\./g, '_');
+        }
+
+        var ua = navigator.userAgent || '';
+        var inApp = 'browser';
+        if (/Instagram/.test(ua)) inApp = 'instagram';
+        else if (/FBAV|FBAN/.test(ua)) inApp = 'facebook';
+        else if (/Twitter/.test(ua)) inApp = 'twitter';
+
+        var finalSource = declared !== 'none' ? declared : (referrer !== 'none' ? referrer : 'direct');
+
+        var confidence = 'none';
+        if (declared !== 'none' && referrer !== 'none') confidence = declared === referrer ? 'match' : 'mismatch';
+        else if (declared !== 'none') confidence = 'declared_only';
+        else if (referrer !== 'none') confidence = 'referrer_only';
+
+        return {
+          declared_source: declared,
+          referrer_source: referrer,
+          final_source: finalSource,
+          source_confidence: confidence,
+          in_app: inApp
+        };
+      }
+
+      // Once per session: reuse what was worked out on the first load.
+      var attr = null;
+      try {
+        var saved = window.sessionStorage.getItem(KEY);
+        if (saved) attr = JSON.parse(saved);
+      } catch (e) { attr = null; }
+      if (!attr || !attr.final_source) {
+        attr = detect();
+        try { window.sessionStorage.setItem(KEY, JSON.stringify(attr)); } catch (e) {}
+      }
+
+      var src = encodeURIComponent(attr.final_source);
+      // iPhone/iPad: OneLink sends iOS visitors to the App Store, not back to peaklife.me.
+      var IOS_URL = encodeURIComponent('https://apps.apple.com/us/app/peak-life-ai-vedic-astrology/id6770478473');
       var TAGS = {
+        peak_app: function () {
+          return 'https://link.peaklife.me/28F6?pid=' + src + '&c=asr_links&af_sub1=' +
+            encodeURIComponent(attr.source_confidence) + '&af_ios_url=' + IOS_URL;
+        },
         pinpointjyotish: function (href) {
-          return href + (href.indexOf('?') === -1 ? '?' : '&') + 'utm_source=' + enc + '&utm_medium=bio_link';
+          return href + (href.indexOf('?') === -1 ? '?' : '&') + 'utm_source=' + src + '&utm_medium=bio_link';
         },
-        play_store: function (href) {
-          return href + '&referrer=' + encodeURIComponent('utm_source=' + enc + '&utm_medium=bio_link');
-        },
-        app_store: function (href) {
-          return href + (href.indexOf('?') === -1 ? '?' : '&') + 'ct=' + enc;
+        peaklife: function (href) {
+          return href + (href.indexOf('?') === -1 ? '?' : '&') + 'utm_source=' + src + '&utm_medium=bio_link';
         }
       };
 
-      function track(dest) {
-        var props = { destination: dest, source: source };
-        try {
-          if (typeof window.gtag === 'function') {
-            window.gtag('event', 'link_click', { destination: dest, source: source, transport_type: 'beacon' });
-          }
-        } catch (e) {}
-        try {
-          if (window.posthog && typeof window.posthog.capture === 'function') {
-            window.posthog.capture('link_click', props);
-          }
-        } catch (e) {}
-      }
+      dl.push({
+        event: 'asr_links_view',
+        declared_source: attr.declared_source,
+        referrer_source: attr.referrer_source,
+        final_source: attr.final_source,
+        source_confidence: attr.source_confidence,
+        in_app: attr.in_app
+      });
 
       var links = document.querySelectorAll('a[data-dest]');
       for (var i = 0; i < links.length; i++) {
@@ -344,19 +390,11 @@
           var dest = a.getAttribute('data-dest');
           var tag = TAGS[dest];
           if (tag) a.setAttribute('href', tag(a.getAttribute('href')));
-          a.addEventListener('click', function () { track(dest); }, false);
+          a.addEventListener('click', function () {
+            dl.push({ event: 'link_click', destination: dest, final_source: attr.final_source });
+          }, false);
         })(links[i]);
       }
-
-      // Platform: Android → Play only; iPhone/iPad/iPod (incl. iPadOS as MacIntel + touch) → App Store only; else both.
-      var ua = navigator.userAgent || '';
-      var isAndroid = /Android/i.test(ua);
-      var isIOS = /iPhone|iPad|iPod/i.test(ua) ||
-        (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-      var play = document.getElementById('btn-play');
-      var appStore = document.getElementById('btn-appstore');
-      if (isAndroid && appStore) appStore.className += ' is-hidden';
-      else if (isIOS && play) play.className += ' is-hidden';
     })();
   </script>
 </body>
