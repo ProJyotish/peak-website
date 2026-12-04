@@ -1,4 +1,5 @@
 import { parseFrontmatter } from "./frontmatter";
+import { parseHeadTags, parseJsonLd, type HeadTag } from "./page-head";
 
 export interface BlogPost {
   slug: string;
@@ -7,6 +8,8 @@ export interface BlogPost {
   category: string;
   excerpt: string;
   content: string;
+  schema?: unknown[];
+  headTags?: HeadTag[];
 }
 
 const postModules = import.meta.glob("../../posts/*.md", {
@@ -22,6 +25,8 @@ function slugFromPath(filePath: string): string {
 
 function parsePost(slug: string, raw: string): BlogPost {
   const { data, content } = parseFrontmatter(raw);
+  const schema = parseJsonLd(data.schema);
+  const headTags = parseHeadTags(data.head);
   return {
     slug,
     title: String(data.title ?? slug),
@@ -29,6 +34,8 @@ function parsePost(slug: string, raw: string): BlogPost {
     category: String(data.category ?? ""),
     excerpt: String(data.excerpt ?? ""),
     content: content.trim(),
+    schema: schema.length ? schema : undefined,
+    headTags: headTags.length ? headTags : undefined,
   };
 }
 

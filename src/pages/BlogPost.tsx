@@ -27,6 +27,8 @@ const BlogPost = () => {
         keywords={productSeoKeywords(post.category, "vedic blog")}
         path={ROUTES.blogPost(post.slug)}
         type="article"
+        jsonLd={post.schema}
+        headTags={post.headTags}
       />
       <header className="border-b border-border">
         <div className="container-peak flex items-center justify-between py-6">
