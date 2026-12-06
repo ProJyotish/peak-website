@@ -135,6 +135,26 @@
   .gold-rule {
     background: linear-gradient(to right, transparent, hsl(var(--gold) / 0.5), transparent);
   }
+  .store-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  .store-badges a {
+    display: inline-flex;
+    line-height: 0;
+  }
+  .store-badges img {
+    width: auto;
+  }
+  /* The Play badge file includes its own padding, so it sits taller than the App Store badge. */
+  .store-badges .play {
+    height: 60px;
+  }
+  .store-badges .appstore {
+    height: 40px;
+  }
   .container-peak {
     @apply mx-auto w-full max-w-6xl px-6 md:px-10;
   }

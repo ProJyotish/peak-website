@@ -154,6 +154,7 @@ export function buildSitemapXml(blogPosts = loadBlogSlugs(), opts = {}) {
     { loc: "/tools/astrocartography/", changefreq: "monthly", priority: "0.6" },
     { loc: "/careers/", changefreq: "weekly", priority: "0.6" },
     { loc: "/contact/", changefreq: "yearly", priority: "0.5" },
+    { loc: "/request-pooja/", changefreq: "monthly", priority: "0.6" },
     { loc: "/terms/", changefreq: "yearly", priority: "0.3" },
     { loc: "/privacy-policy/", changefreq: "yearly", priority: "0.3" },
     { loc: "/delete-my-account/", changefreq: "yearly", priority: "0.2" },

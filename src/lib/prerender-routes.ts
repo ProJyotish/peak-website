@@ -14,6 +14,7 @@ const STATIC_ROUTES = [
   ROUTES.privacyEmbed,
   ROUTES.accountDeletion,
   ROUTES.contact,
+  ROUTES.poojaRequest,
   ROUTES.checkout,
   ROUTES.astrocartography,
 ] as const;

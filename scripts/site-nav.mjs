@@ -18,6 +18,7 @@ export const STATIC_PATH_LABELS = {
   "/privacy-policy": "Privacy",
   "/delete-my-account": "Delete your account",
   "/contact": "Contact",
+  "/request-pooja": "Request a pooja",
   "/careers": "Careers",
   "/checkout": "Checkout",
   "/tools/astrocartography": "Astrocartography",

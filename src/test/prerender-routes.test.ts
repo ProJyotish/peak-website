@@ -15,6 +15,7 @@ describe("collectPrerenderRoutes", () => {
     expect(routes).toContain(ROUTES.product);
     expect(routes).toContain(ROUTES.terms);
     expect(routes).toContain(ROUTES.contact);
+    expect(routes).toContain(ROUTES.poojaRequest);
     expect(routes).toContain(ROUTES.checkout);
     expect(routes).toContain(ROUTES.astrocartography);
   });

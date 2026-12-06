@@ -256,4 +256,29 @@
   .footer__legal { margin-top: var(--space-8); padding-top: var(--space-6); border-top: 1px solid var(--peak-rule-dark); font-size: var(--fs-web-caption); color: rgba(241,231,208,0.45); display: flex; flex-wrap: wrap; gap: var(--space-4) var(--space-6); justify-content: space-between; }
   .footer__lockup { width: clamp(13rem, 24vw, 17.5rem); height: auto; }
 
+  /* ── Pooja request, same block as /request-pooja ── */
+  .pooja-request { max-width: 36rem; }
+  .pooja-request form { display: grid; gap: var(--space-5); margin-top: var(--space-8); }
+  .pooja-request label {
+    display: block;
+    font-size: var(--fs-web-eyebrow); font-weight: var(--fw-bold);
+    letter-spacing: var(--tracking-eyebrow); text-transform: uppercase; color: var(--text-faint);
+  }
+  .pooja-request input, .pooja-request textarea {
+    display: block; width: 100%; margin-top: var(--space-2);
+    padding: 0.7rem 0.85rem;
+    border: 1px solid var(--border-hairline); border-radius: 0;
+    background: var(--surface-card); color: var(--text-primary);
+    font-family: var(--font-body); font-size: var(--fs-web-body); font-weight: var(--fw-regular);
+    letter-spacing: normal; text-transform: none;
+  }
+  .pooja-request input:focus, .pooja-request textarea:focus { outline: none; border-color: var(--peak-gold); }
+  .pooja-request .error { color: var(--text-primary); font-size: var(--fs-web-caption); text-transform: none; letter-spacing: normal; font-weight: var(--fw-regular); }
+  .pooja-request .thanks { margin-top: var(--space-8); padding: var(--space-6); border: 1px solid var(--peak-gold-border); background: var(--peak-gold-tint); }
+  .pooja-request .thanks h2 { font-size: var(--fs-web-heading); }
+  .pooja-request .rule { height: 1px; margin-block: var(--space-web-section); background: linear-gradient(to right, transparent, var(--peak-gold-border), transparent); }
+  .pooja-request button:disabled { opacity: 0.5; cursor: not-allowed; }
+  .pooja-request form .btn { justify-self: start; }
+  .pooja-request .store-badges, .pricing .store-badges { margin-top: var(--space-6); }
+
 }

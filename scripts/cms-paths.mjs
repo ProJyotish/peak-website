@@ -13,6 +13,7 @@ export const RESERVED_PAGE_PATHS = new Set([
   "/embed/privacy",
   "/delete-my-account",
   "/contact",
+  "/request-pooja",
   "/careers",
   "/checkout",
   "/tools/astrocartography",

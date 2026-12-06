@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { PeakMark } from "@/components/home/PeakMark";
+import { PoojaRequestBlock } from "@/components/pooja/PoojaRequestBlock";
+import { StoreBadges } from "@/components/site/StoreBadges";
 import { SeoHead } from "@/components/site/SeoHead";
 import { HOME } from "@/lib/homeCopy";
 import { ROUTES } from "@/lib/routes";
@@ -108,7 +110,6 @@ const Index = () => {
   const androidNav = androidLink("nav");
   const androidHero = androidLink("hero_android");
   const webHero = withUtm(SITE.app, "hero_web");
-  const androidGet = androidLink("get_android");
   const webGet = withUtm(SITE.app, "get_web");
 
   return (
@@ -397,6 +398,12 @@ const Index = () => {
         </div>
       </section>
 
+      <section className="section section--rule" id="pooja">
+        <div className="wrap">
+          <PoojaRequestBlock variant="home" />
+        </div>
+      </section>
+
       <section className="section section--rule" id="get">
         <div className="wrap pricing">
           <div>
@@ -407,31 +414,10 @@ const Index = () => {
             </p>
           </div>
           <div>
-            <div className="store-row">
-              <a className="store-btn" href={androidGet}>
-                <img
-                  className="store-btn__logo"
-                  src="/home/google-play-logo.png"
-                  width={600}
-                  height={123}
-                  alt="Google Play"
-                  loading="lazy"
-                />
-                <span>
-                  <span className="k">Android</span>
-                  <span className="v">{HOME.pricing.androidLabel}</span>
-                </span>
-              </a>
-              <a className="store-btn" href={webGet}>
-                <PeakMark />
-                <span>
-                  <span className="k">{HOME.pricing.webEyebrow}</span>
-                  <span className="v">{HOME.pricing.webLabel}</span>
-                </span>
-              </a>
-            </div>
+            <StoreBadges playContent="get_play" iosContent="get_ios" />
             <p className="body" style={{ marginTop: "var(--space-5)", fontSize: "var(--fs-web-caption)" }}>
-              {HOME.pricing.webNote}
+              {HOME.pricing.webNote}{" "}
+              <a href={webGet}>Open Peak in the browser</a>
             </p>
           </div>
         </div>

@@ -16,7 +16,7 @@ const appPaths = [
   "/peak",
 ];
 
-const sitePaths = ["/", "/blog", "/blog/*", "/store", "/store/*", "/pooja", "/pooja/*", "/jyotish", "/jyotish/*", "/tools/*", "/tools/astrocartography", "/product", "/careers", "/checkout"];
+const sitePaths = ["/", "/blog", "/blog/*", "/store", "/store/*", "/pooja", "/pooja/*", "/jyotish", "/jyotish/*", "/tools/*", "/tools/astrocartography", "/product", "/careers", "/checkout", "/request-pooja"];
 
 describe("app link files", () => {
   it("names the Android package and SHA-256 certificates", () => {
