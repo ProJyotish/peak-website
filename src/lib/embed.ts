@@ -11,6 +11,19 @@ export function isAppEmbed(): boolean {
   return typeof document !== "undefined" && document.documentElement.dataset.embed === "app";
 }
 
+/** App language from `?lang=` (remembered as `peak_lang`). Defaults to `en`. */
+export function appLang(): string {
+  try {
+    const fromHtml = document.documentElement.lang?.trim().toLowerCase();
+    if (fromHtml) return fromHtml.split("-")[0] || "en";
+    const stored = sessionStorage.getItem("peak_lang")?.trim().toLowerCase();
+    if (stored) return stored.split("-")[0] || "en";
+  } catch {
+    // SSR / private mode
+  }
+  return "en";
+}
+
 export type AppContact = { userId?: string; name: string; phone: string; email: string };
 
 /**

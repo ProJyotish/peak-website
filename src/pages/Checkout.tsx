@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { Check, Crown, Sparkles, Star, Users, Quote, GraduationCap } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SUBSCRIPTION_API_URL } from "@/lib/api";
+import { appLang } from "@/lib/embed";
 import { decodePaymentLinkUserId } from "@/lib/paymentLinkUserId";
 import { SeoHead } from "@/components/site/SeoHead";
 import { ROUTES } from "@/lib/routes";
@@ -24,6 +25,11 @@ type RazorpayOptions = {
   };
   theme?: {
     color: string;
+  };
+  config?: {
+    display?: {
+      language?: string;
+    };
   };
   handler?: (response: unknown) => void;
 };
@@ -262,6 +268,7 @@ const Checkout = () => {
       subscription_id: subscriptionId,
       prefill: userId ? { contact: userId } : undefined,
       theme: { color: "#F59E0B" },
+      config: { display: { language: appLang() } },
       handler: () => {
         window.location.href = `/`;
       },
