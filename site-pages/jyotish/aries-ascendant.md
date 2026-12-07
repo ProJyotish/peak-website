@@ -1,9 +1,9 @@
 ---
-title: "Aries Ascendant: Personality and Traits"
+seo_title: 'Aries Ascendant (Mesha Lagna): Personality, Traits & Characteristics'
+target_keyword: aries ascendant traits
+title: 'Aries Ascendant: Personality and Traits'
 eyebrow: Ascendant
-description: "Aries ascendant personality and traits from Brihat Jataka, Chamatkara Chintamani, and Bhavartha Ratnakara: Mars rulership, health tendencies, and dasha yogas."
-seo_title: "Aries Ascendant (Mesha Lagna): Personality, Traits & Characteristics"
-target_keyword: "aries ascendant traits"
+description: 'Explore Aries ascendant (Mesha Lagna) in Vedic astrology with Peak Life, covering Mars'' influence, personality, health and yogas from Brihat Jataka.'
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
@@ -30,10 +30,10 @@ The native moves through the world as a *pravasi*, a sojourner, restless enough 
 
 The *Bhavartha Ratnakara* lists rules specific to Mesha lagna that override the general significations above:
 
-- **The Moon paradox:** contrary to its usual role as a wealth-giver, the Moon placed in Mesha lagna is not auspicious for wealth, and afflicts other *Dhana Yogas* present in the chart.
-- **Sacred travel yoga:** if Saturn, Mercury, and Mars are all in Capricorn, with Rahu in the 12th house (Pisces), the native enjoys dips in holy rivers such as the Ganga, specifically during the *dasas* of Mars and Rahu.
-- **Mercury and Jupiter fortune:** if Mars and Venus sit in the lagna while Jupiter occupies Capricorn, its sign of debilitation, the native finds great fortune during the *dasas* of both Mercury and Jupiter.
-- **Venus dasha wealth:** the Venus *dasa* is singled out as a period of significant wealth accumulation for the Mesha native.
+* **The Moon paradox:** contrary to its usual role as a wealth-giver, the Moon placed in Mesha lagna is not auspicious for wealth, and afflicts other *Dhana Yogas* present in the chart.
+* **Sacred travel yoga:** if Saturn, Mercury, and Mars are all in Capricorn, with Rahu in the 12th house (Pisces), the native enjoys dips in holy rivers such as the Ganga, specifically during the *dasas* of Mars and Rahu.
+* **Mercury and Jupiter fortune:** if Mars and Venus sit in the lagna while Jupiter occupies Capricorn, its sign of debilitation, the native finds great fortune during the *dasas* of both Mercury and Jupiter.
+* **Venus dasha wealth:** the Venus *dasa* is singled out as a period of significant wealth accumulation for the Mesha native.
 
 ## Frequently Asked Questions
 
