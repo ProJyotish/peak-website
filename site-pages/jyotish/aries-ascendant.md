@@ -4,6 +4,93 @@ target_keyword: aries ascendant traits
 title: 'Aries Ascendant: Personality and Traits'
 eyebrow: Ascendant
 description: 'Explore Aries ascendant (Mesha Lagna) in Vedic astrology with Peak Life, covering Mars'' influence, personality, health and yogas from Brihat Jataka.'
+schema: |-
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://peaklife.me/jyotish/aries-ascendant#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://peaklife.me/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Jyotisha",
+            "item": "https://peaklife.me/jyotish/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Aries Ascendant: Personality and Traits",
+            "item": "https://peaklife.me/jyotish/aries-ascendant"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://peaklife.me/jyotish/aries-ascendant#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What are the typical personality traits of an Aries ascendant?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "An Aries ascendant is commanding and independent, carrying a Kesari (lion-like) nature that inclines toward leadership, paired with a restless mind that rarely sits still."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What health issues are common for Aries lagna?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Classical texts point to head and eye afflictions (shira-netra-pida) and a constitution dominated by pitta and vata, intensified when the Sun is also strong in the chart."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Venus dasha good for an Aries ascendant?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Bhavartha Ratnakara names the Venus dasa specifically as a period of significant wealth accumulation for Mesha lagna natives."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://peaklife.me/jyotish/aries-ascendant#author",
+        "name": "Abhimanyu Singh Rana",
+        "description": "Abhimanyu Singh Rana is trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light). He is the founder of Pinpoint Jyotish and ProJyotish.",
+        "jobTitle": "Founder",
+        "knowsAbout": [
+          "Jyotish",
+          "Vedic Astrology",
+          "Aries Ascendant",
+          "Vedic Astrology Principles",
+          "Planetary Dashas",
+          "Birth Chart Analysis"
+        ],
+        "affiliation": [
+          {
+            "@type": "Organization",
+            "name": "Pinpoint Jyotish"
+          },
+          {
+            "@type": "Organization",
+            "name": "ProJyotish"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
