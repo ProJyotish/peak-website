@@ -1,9 +1,9 @@
 ---
-title: "Capricorn Ascendant: Personality and Traits"
+seo_title: 'Capricorn Ascendant (Makara Lagna): Personality, Traits & Characteristics'
+target_keyword: capricorn ascendant traits
+title: 'Capricorn Ascendant: Personality and Traits'
 eyebrow: Ascendant
-description: "Capricorn ascendant personality from Brihat Jataka, Chamatkara Chintamani, and Bhavartha Ratnakara: Saturn rulership, temperament, planet-in-lagna effects, and rajayoga."
-seo_title: "Capricorn Ascendant (Makara Lagna): Personality, Traits & Characteristics"
-target_keyword: "capricorn ascendant traits"
+description: 'Discover Capricorn ascendant (Makara Lagna) in Vedic astrology with Peak Life, including Saturn''s influence, personality, health and yogas from Brihat Jataka.'
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
