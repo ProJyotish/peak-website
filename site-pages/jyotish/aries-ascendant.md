@@ -4,8 +4,8 @@ target_keyword: aries ascendant traits
 title: 'Aries Ascendant: Personality and Traits'
 eyebrow: Ascendant
 description: 'Explore Aries ascendant (Mesha Lagna) in Vedic astrology with Peak Life, covering Mars'' influence, personality, health and yogas from Brihat Jataka.'
-schema: |-
-  <script type="application/ld+json">
+schema: |
+
   {
     "@context": "https://schema.org",
     "@graph": [
@@ -90,7 +90,6 @@ schema: |-
       }
     ]
   }
-  </script>
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
