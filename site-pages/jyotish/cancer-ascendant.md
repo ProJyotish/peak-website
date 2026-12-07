@@ -1,9 +1,9 @@
 ---
-title: "Cancer Ascendant: Personality and Traits"
+seo_title: 'Cancer Ascendant (Karka Lagna): Personality, Traits & Characteristics'
+target_keyword: cancer ascendant traits
+title: 'Cancer Ascendant: Personality and Traits'
 eyebrow: Ascendant
-description: "Cancer ascendant personality from Brihat Jataka, Phaladeepika, Chamatkara Chintamani, and Bhavartha Ratnakara: Moon rulership, temperament, and the lunar wealth paradox."
-seo_title: "Cancer Ascendant (Karka Lagna): Personality, Traits & Characteristics"
-target_keyword: "cancer ascendant traits"
+description: 'Understand Cancer ascendant (Karka Lagna) in Vedic astrology with Peak Life, covering the Moon''s influence, personality, health and yogas from Brihat Jataka.'
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
