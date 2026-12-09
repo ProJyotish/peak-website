@@ -1,9 +1,95 @@
 ---
-title: "Aries Ascendant: Personality and Traits"
+seo_title: 'Aries Ascendant (Mesha Lagna): Personality, Traits & Characteristics'
+target_keyword: aries ascendant traits
+title: 'Aries Ascendant: Personality and Traits'
 eyebrow: Ascendant
-description: "Aries ascendant personality and traits from Brihat Jataka, Chamatkara Chintamani, and Bhavartha Ratnakara: Mars rulership, health tendencies, and dasha yogas."
-seo_title: "Aries Ascendant (Mesha Lagna): Personality, Traits & Characteristics"
-target_keyword: "aries ascendant traits"
+description: 'Explore Aries ascendant (Mesha Lagna) in Vedic astrology with Peak Life, covering Mars'' influence, personality, health and yogas from Brihat Jataka.'
+schema: |
+
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://peaklife.me/jyotish/aries-ascendant#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://peaklife.me/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Jyotisha",
+            "item": "https://peaklife.me/jyotish/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Aries Ascendant: Personality and Traits",
+            "item": "https://peaklife.me/jyotish/aries-ascendant"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://peaklife.me/jyotish/aries-ascendant#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What are the typical personality traits of an Aries ascendant?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "An Aries ascendant is commanding and independent, carrying a Kesari (lion-like) nature that inclines toward leadership, paired with a restless mind that rarely sits still."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What health issues are common for Aries lagna?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Classical texts point to head and eye afflictions (shira-netra-pida) and a constitution dominated by pitta and vata, intensified when the Sun is also strong in the chart."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Venus dasha good for an Aries ascendant?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Bhavartha Ratnakara names the Venus dasa specifically as a period of significant wealth accumulation for Mesha lagna natives."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://peaklife.me/jyotish/aries-ascendant#author",
+        "name": "Abhimanyu Singh Rana",
+        "description": "Abhimanyu Singh Rana is trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light). He is the founder of Pinpoint Jyotish and ProJyotish.",
+        "jobTitle": "Founder",
+        "knowsAbout": [
+          "Jyotish",
+          "Vedic Astrology",
+          "Aries Ascendant",
+          "Vedic Astrology Principles",
+          "Planetary Dashas",
+          "Birth Chart Analysis"
+        ],
+        "affiliation": [
+          {
+            "@type": "Organization",
+            "name": "Pinpoint Jyotish"
+          },
+          {
+            "@type": "Organization",
+            "name": "ProJyotish"
+          }
+        ]
+      }
+    ]
+  }
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
@@ -30,10 +116,10 @@ The native moves through the world as a *pravasi*, a sojourner, restless enough 
 
 The *Bhavartha Ratnakara* lists rules specific to Mesha lagna that override the general significations above:
 
-- **The Moon paradox:** contrary to its usual role as a wealth-giver, the Moon placed in Mesha lagna is not auspicious for wealth, and afflicts other *Dhana Yogas* present in the chart.
-- **Sacred travel yoga:** if Saturn, Mercury, and Mars are all in Capricorn, with Rahu in the 12th house (Pisces), the native enjoys dips in holy rivers such as the Ganga, specifically during the *dasas* of Mars and Rahu.
-- **Mercury and Jupiter fortune:** if Mars and Venus sit in the lagna while Jupiter occupies Capricorn, its sign of debilitation, the native finds great fortune during the *dasas* of both Mercury and Jupiter.
-- **Venus dasha wealth:** the Venus *dasa* is singled out as a period of significant wealth accumulation for the Mesha native.
+* **The Moon paradox:** contrary to its usual role as a wealth-giver, the Moon placed in Mesha lagna is not auspicious for wealth, and afflicts other *Dhana Yogas* present in the chart.
+* **Sacred travel yoga:** if Saturn, Mercury, and Mars are all in Capricorn, with Rahu in the 12th house (Pisces), the native enjoys dips in holy rivers such as the Ganga, specifically during the *dasas* of Mars and Rahu.
+* **Mercury and Jupiter fortune:** if Mars and Venus sit in the lagna while Jupiter occupies Capricorn, its sign of debilitation, the native finds great fortune during the *dasas* of both Mercury and Jupiter.
+* **Venus dasha wealth:** the Venus *dasa* is singled out as a period of significant wealth accumulation for the Mesha native.
 
 ## Frequently Asked Questions
 
