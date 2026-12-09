@@ -43,4 +43,4 @@ One specific combination overrides the general pattern. The *Bhavartha Ratnakara
 *Chamatkara Chintaamani* by Bhattanarayana, Shani Phalam, Verse 5, for the core results on progeny, intellect, fortune, friendship, and health. *Brihat Jataka*, Chapter 1, Verse 4, for the 5th house's anatomical correspondence to the belly. *Bhavartha Ratnakara*, Chapter 1, Verse 11, for the Ganga Snana Yoga.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

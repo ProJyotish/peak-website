@@ -31,4 +31,4 @@ The second house is *Dhana Bhava*, the house of accumulated wealth, and the *Bri
 *Chamatkara Chintamani* (Bhattanarayana), Bhava 2, Verse 2. *Brihat Jataka* of Varahamihira, Chapter I, Stanzas 4 to 5. *Brihat Samhita* of Varahamihira, Chapters 9 and 70. *Bhavartha Ratnakara*, Chapter 12, Point 13.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

@@ -38,4 +38,4 @@ Even Jupiter's sign of debilitation does not fully undo this house. The *Bhavart
 
 ***
 
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

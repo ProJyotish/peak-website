@@ -31,4 +31,4 @@ The primary source is the *Chamatkara Chintamani* (Surya Phalam, Verse 12), read
 *Chamatkara Chintamani*, Surya Phalam, Verse 12, for every claim above: eye and body affliction (*Netra-dosha*, *Deha-duhkham*), victory in conflict (*Vipaksha-ahave Jayashrih*), status gained and dissolved (*Sthitirlabdhayā liyate*), travel loss (*Hanir-adhva-pradeshe*), and danger to the paternal uncle (*Pitrvya-apado*).
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

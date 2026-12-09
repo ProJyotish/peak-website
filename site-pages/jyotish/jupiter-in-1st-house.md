@@ -40,4 +40,4 @@ The *Bhavartha Ratnakara* ties specific outcomes to specific chart configuration
 
 ***
 
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

@@ -33,4 +33,4 @@ The *Bhavartha Ratnakara* carves out a specific exception. If Brihaspati (Jupite
 *Chamatkara Chintamani* (Bhattanarayana), Prathama Bhava / Prathama Sthana Shukra Phalam, Shloka 1. *Bhavartha Ratnakara*, Section 3, Point 10.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

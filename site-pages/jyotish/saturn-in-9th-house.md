@@ -43,4 +43,4 @@ The text offers a genuine fork rather than a single verdict. *Karmakṛt*: a tir
 *Chamatkara Chintaamani* by Bhatta Narayana, Verse 9, is the specific source for the psychological profile and life-path results analyzed here. The *Brihat Samhita* and *Brihat Jataka* of Varahamihira supply the general astronomical and horoscopic framework but do not themselves carry a ninth-house Saturn verse.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

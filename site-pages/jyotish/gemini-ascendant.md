@@ -51,4 +51,4 @@ When Moon and Venus are in Libra with Jupiter and Mercury in Pisces, the Jupiter
 
 *Brihat Jataka* by Varahamihira, Chapter 1, Verses 4, 5, translated by N. Chidambaram Iyer. *Chamatkara Chintamani* by Bhatta Narayana, Mercury, Jupiter, Venus, and Saturn sections. *Phaladeepika* by Mantreswara. *Bhavartha Ratnakara*, Gemini section, Points 10, 12, 14-15. Supporting context from *Brihat Samhita* by Varahamihira.
 
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

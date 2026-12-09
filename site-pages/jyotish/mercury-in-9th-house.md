@@ -28,4 +28,4 @@ target_keyword: "mercury in 9th house"
 *Chamatkara Chintamani*, Budha Section, Verse 9 (the core reading); *Bhavartha Ratnakara*, Point 11 (holy river pilgrimage); *Brihat Jataka*, Chapter 1, Stanza 4 (the thighs, in the *Kalapurusha* mapping).
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

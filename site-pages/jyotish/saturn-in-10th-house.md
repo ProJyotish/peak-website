@@ -43,4 +43,4 @@ The sign coloring the 10th house changes the texture of the difficulty, per the 
 *Chamatkara Chintaamani*, Chapter *Shaneh Lagnadi-dvadasa-bhava-phalam*, Verse 10, for the core results on livelihood, parents, and conflict. *Brihat Jataka*, Chapter 1, Stanza 5, for the sign descriptions of Capricorn and Aquarius.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

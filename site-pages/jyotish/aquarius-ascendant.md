@@ -45,4 +45,4 @@ Three specific combinations are named: Mars and Venus in the lagna with Jupiter 
 
 *Brihat Jataka*, Chapter 1, Stanzas 3, 4. *Chamatkara Chintamani*, Saturn (Shineh Lagna-phalam), Sun (Surya-phalam), Mercury (Budha-phalam), and Jupiter (Guru-phalam) sections, Stanza 1. *Bhavartha Ratnakara*, Section 13, Stanzas 10, 11, 12, 14, 15.
 
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

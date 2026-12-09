@@ -31,4 +31,4 @@ The term for how this native navigates the world is *Prapanchana*, worldly illus
 This analysis rests on a single, unusually detailed source: the *Chamatkara Chintaamani*, Rahu Phalam, Verse 5. The wider tradition adds little here: the *Brihat Samhita* (Chapter 5) discusses Rahu only as *Rahu-cara*, its astronomical and omen-based transit course, not natal house placement, and the *Bhavartha Ratnakara* covers Rahu in specific signs, including the Pisces configuration that produces holy dips elsewhere in this series, but does not extend that analysis to the 5th house specifically.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

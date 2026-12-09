@@ -48,4 +48,4 @@ Yes. The Venus *dasa* is specifically named as a primary period for acquiring si
 
 *Brihat Jataka* by Varaha Mihira, Chapter 1, Verses 4, 5. *Chamatkara Chintamani* by Bhatta Narayana, Bhauma Phalam, Verse 1. *Bhavartha Ratnakara* by Sri Ramanuja, Chapter 1, Scorpio Section, Verses 10, 13, 14, 15.
 
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

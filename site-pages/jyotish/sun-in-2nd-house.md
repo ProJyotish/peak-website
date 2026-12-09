@@ -33,4 +33,4 @@ Because *Dhana Bhava* governs the face and mouth (*Mukha*), and the *Brihat Samh
 *Chamatkara Chintaamani*, Surya Phalam, Verse 2. *Brihat Jataka*, Chapter 1, Verse 4, and notes on *Surja rasmischandramah*. *Brihat Samhita*, Chapter 51 (*Anga-vidya*).
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

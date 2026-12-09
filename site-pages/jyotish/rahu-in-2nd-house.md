@@ -30,4 +30,4 @@ One warning in this verse is worth stating plainly rather than softening: *Bhaya
 *Chamatkara Chintamani*, section "Dhanabhava-gata Rahu ke phal," Verse 2. The raw material notes this is distinct from the broader planetary-transit content in the *Brihat Samhita* (Chapter 5) and the general house-result summaries in the *Phaladeepika*, neither of which addresses this placement with the same specificity.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

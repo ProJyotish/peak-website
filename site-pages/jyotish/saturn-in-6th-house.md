@@ -35,4 +35,4 @@ The protection is not free. *Vinashah*, destruction or serious suffering, falls 
 *Chamatkara Chintaamani*, Shani Phalam, Verse 6, for the victory over enemies, the immunity from kings and thieves, the maternal uncle affliction, the livestock loss, and the travel hazard. *Brihat Jataka*, Chapter 1, for the 6th house's anatomical correspondence to the navel. *Bhavartha Ratnakara*, Chapter 5, for the house's core definition as the seat of enemies and disease.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

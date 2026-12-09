@@ -33,4 +33,4 @@ The mechanism behind everything else in the verse traces back to this house's ow
 *Chamatkara Chintamani*, Surya Phalam, Verse 4 (splendor and authority, kin conflict, foreign residence, loss of honor in conflict, restless consciousness), and Surya Phalam, Verse 1 (the Sun's *Pitta* and *santapa* nature, cited for the causal link to the heart). *Brihat Jataka*, Chapter 1, Stanza 3 (fourth house as *Hridaya*).
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

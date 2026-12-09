@@ -31,4 +31,4 @@ This is the placement's real hinge. Everything favorable above belongs to the Sh
 *Chamatkara Chintaamani*, Ath-Chandra-Phal, Verse 7. *Brihat Jataka*, Chapter 1, Stanza 1, Stanza 4, and Stanza 6. *Phaladeepika*, Chapter 10.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

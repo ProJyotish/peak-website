@@ -36,4 +36,4 @@ For a Makara (Capricorn) Lagna specifically, a sign-based configuration changes 
 *Chamatkara Chintamani* (Bhatta Narayana), Rahu Phalam, Verse 3, for valor, the sibling shift, and the effort-fortune question. *Bhavartha Ratnakara*, Chapter 11, Verse 11, for the Makara Lagna pilgrimage yoga.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

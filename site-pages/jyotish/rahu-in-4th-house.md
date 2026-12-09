@@ -39,4 +39,4 @@ A separate spiritual merit is recorded when Rahu occupies Meena (Pisces): if Sat
 *Chamatkara Chintamani* by Bhatta Narayana (Rahu Section, Verse 4), for the core dichotomy of internal distress and the royal exception. *Bhavartha Ratnakara* (Chapter 1, Verse 11), for the pilgrimage yoga in Meena. *Brihat Jataka* by Varahamihira, for the technical definition of the 4th house as heart and belly of the *Kalapurusha*. *Brihat Samhita* by Varahamihira, for Rahu's designation as *Tamah*.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

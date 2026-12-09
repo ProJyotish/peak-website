@@ -39,4 +39,4 @@ Following Varahamihira's anatomical mapping, the affliction concentrates in the 
 *Chamatkara Chintaamani*, Shani Phalam, Verse 8, for the personality, wealth, health, and social-separation results. *Brihat Jataka*, Chapter 1, for *Randhra Bhava*'s definition and its anatomical correspondence to the genital organs. *Bhavartha Ratnakara*, Chapter 7 ("Health and Longevity"), for the reading of extended life as protracted *Kashta*.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

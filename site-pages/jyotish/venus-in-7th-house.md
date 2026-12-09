@@ -31,4 +31,4 @@ Venus sitting in a *Kendra* (angular house) carries real *Kendra-bala*, angular 
 *Chamatkara Chintamani* (Bhatta Narayana), Saptamabhava, its verse for Venus in the 7th house. *Bhavartha Ratnakara*, Chapter 12, Point 13.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

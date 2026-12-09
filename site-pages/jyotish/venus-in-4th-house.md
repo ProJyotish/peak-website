@@ -30,4 +30,4 @@ The source is candid about its own limits: this verse says nothing about health,
 *Chamatkara Chintamani* (Bhattanarayana), Chaturtha Bhava, Verse 4. *Brihat Jataka* of Varahamihira, Chapter 1, Rasi table.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

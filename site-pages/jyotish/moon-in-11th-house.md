@@ -31,4 +31,4 @@ Here is the line worth taking seriously rather than skating past. Bhatta Narayan
 *Chamatkara Chintamani*, Chandra-Phala, Verse 11. *Brihat Jataka*, Chapter 1, Stanza 1. *Phaladeepika*, Chapter 1.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

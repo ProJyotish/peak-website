@@ -45,4 +45,4 @@ Mars and Venus placed in the lagna, with Jupiter in Capricorn, forms a major raj
 
 *Brihat Jataka*, Chapter 1, Verses 3, 4, 8, 10. *Chamatkara Chintamani*, Saturn, Moon, Sun, Mars, Mercury, Jupiter, Venus, Rahu, and Ketu sections, Verse 1. *Bhavartha Ratnakara*, Capricorn Section, Verses 10, 11.
 
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

@@ -31,4 +31,4 @@ The 3rd house's core domain, *Sahaja* (co-borns), stays central to the native's 
 *Chamatkara Chintaamani*, Chandra-phala, Verse 3.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

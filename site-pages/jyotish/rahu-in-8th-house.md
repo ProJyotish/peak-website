@@ -28,4 +28,4 @@ The *Phaladeepika* does not stop at circumstance. It names a tendency toward *Du
 *Phaladeepika* 8.34 is the primary source for longevity, physical health, conduct, and progeny. *Chamatkara Chintaamani* (Rahu, Sloka 8) is the primary source for the rise-and-fall pattern, labor, and the Sun's-enemy dynamic. The *Brihat Jataka* establishes Rahu's general classification as *Tamo*, which frames its behavior in this house specifically.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

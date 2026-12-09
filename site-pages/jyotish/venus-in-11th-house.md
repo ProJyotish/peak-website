@@ -31,4 +31,4 @@ Two distinct terms do two distinct jobs. *Aishvaryayuktam* is sovereignty and lo
 *Chamatkara Chintamani* (Bhatta Narayana), Shukra section, Verse 11.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

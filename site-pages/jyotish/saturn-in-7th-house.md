@@ -35,4 +35,4 @@ The verse's logic runs in sequence: *chiraṃ cāru vittaṃ* denied, wealth tha
 *Chamatkara Chintaamani*, Shani Phalam, Verse 7, for the core results on spouse, friendship, wealth, and temperament. *Phaladeepika*, Chapter 10, for the 7th house's classical designations, *Kalabrabhaya* and *Jamitra*. *Brihat Jataka*, Chapter 1, for the anatomical mapping to the genital organ and the house's other technical synonyms.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

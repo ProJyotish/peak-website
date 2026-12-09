@@ -33,4 +33,4 @@ Classical sources credit Venus, in this role as *Daitya-Pujya*, with possession 
 *Chamatkara Chintamani*, Shukra Phalam, Verse 8. *Brihat Jataka*, for the eighth house's anatomical correspondence to the Guha and Vasti.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

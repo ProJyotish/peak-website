@@ -31,4 +31,4 @@ The text is explicit that none of this is available on arrival. *Pura jataka sau
 *Chamatkara Chintaamani*, Chandra Phala, Verse 10. *Phaladeepika*, Chapter 8. *Brihat Jataka* (house effects, the *Meshurana* designation).
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

@@ -45,4 +45,4 @@ No. *Bhavartha Ratnakara* states the Moon in the Leo lagna afflicts other wealth
 
 *Brihat Jataka*, Chapter I, Verse 5. *Chamatkara Chintamani*, Surya Phalam and Chandra Phalam, Verse 1. *Bhavartha Ratnakara* (Raman's translation), Chapter 1, Verses 10 and 14.
 
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

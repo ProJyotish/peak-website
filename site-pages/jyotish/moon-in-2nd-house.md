@@ -31,4 +31,4 @@ The *Bhavartha Ratnakara* preserves a narrow, specific wealth combination worth 
 *Chamatkara Chintaamani*, Chapter 2, Verse 2. *Bhavartha Ratnakara* (the Kanya Lagna Dhana Yoga and its Jupiter Dasha timing).
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

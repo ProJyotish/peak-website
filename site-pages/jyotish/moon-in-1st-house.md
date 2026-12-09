@@ -31,4 +31,4 @@ Standard exaltation logic says Chandra in Vrishabha should be the strongest poss
 *Chamatkara Chintamani*, 1st House, Verse 1. *Bhavartha Ratnakara*, Chapter 1, Stanza 14 and Stanza 15. *Brihat Jataka*, Chapter 1, Stanza 1.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

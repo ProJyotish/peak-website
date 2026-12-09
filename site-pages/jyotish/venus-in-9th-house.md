@@ -31,4 +31,4 @@ The native's ethical conduct as *Dharma-dhvaja* becomes, in practice, a professi
 *Chamatkara Chintamani*, Shukra-phala, Verse 9. *Bhavartha Ratnakara*, Section 13. *Phaladeepika*, Chapter 8. *Brihat Parashara Hora Shastra*, Chapter 20.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

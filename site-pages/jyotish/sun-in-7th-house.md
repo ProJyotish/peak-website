@@ -31,4 +31,4 @@ There isn't a separate complication to carve out here. The whole placement is th
 *Chamatkara Chintamani*, Surya Phalam, Verse 7, for every specific claim: spousal affliction, anxiety, physical pain, insomnia tied to competition, and meager trade results. *Brihat Samhita*, *Brihat Jataka*, and *Phaladeepika* provide the general framework for 7th-house interpretation this verse sits within.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

@@ -28,4 +28,4 @@ The native pursues *bhogamucchaih*, the height of sensory pleasure and worldly l
 *Chamatkara Chintamani*, Rahu Section and Moon Section, Verse 10, for career, personality, relationships, and the lunar contrast. *Brihat Samhita*, Chapter 5 (Rahu-cara), for career volatility. *Phaladeepika*, Chapter 8, for the *Upachaya* framework.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

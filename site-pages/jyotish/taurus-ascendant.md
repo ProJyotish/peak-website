@@ -49,4 +49,4 @@ Saturn, not Venus. The texts name Saturn the *Yogakaraka* for Taurus lagna becau
 
 *Brihat Jataka*, Chapter 1, Stanzas 4, 6, 8, 10. *Chamatkara Chintamani*, Sun and Moon sections, first house, Verses 1-2. *Bhavartha Ratnakara*, Chapter 1, Taurus, Stanzas 10, 14-15.
 
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

@@ -67,7 +67,7 @@ schema: |
         "@type": "Person",
         "@id": "https://peaklife.me/jyotish/aries-ascendant#author",
         "name": "Abhimanyu Singh Rana",
-        "description": "Abhimanyu Singh Rana is trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light). He is the founder of Pinpoint Jyotish and ProJyotish.",
+        "description": "Abhimanyu Singh Rana is trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light). He is the founder of PeakLife.",
         "jobTitle": "Founder",
         "knowsAbout": [
           "Jyotish",
@@ -136,4 +136,4 @@ Yes. *Bhavartha Ratnakara* names the Venus *dasa* specifically as a period of si
 
 *Brihat Jataka*, Chapter 1, Stanzas 4, 5, 8, 10. *Chamatkara Chintamani*, Bhauma (Mars) in the First House, Verse 1; Surya (Sun) in the First House, Verse 1. *Bhavartha Ratnakara*, Chapter 1 (Aries/Mesha Lagna), Rules 10, 11, 13, 14, 15.
 
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

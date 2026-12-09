@@ -31,4 +31,4 @@ The 5th house, *Putra Bhava* or *Suta Bhava*, governs progeny and creative intel
 *Chamatkara Chintamani*, Chandra Phalam, Verse 5. *Brihat Jataka*, Chapter 1, Verse 4 and notes to Verse 2. *Phaladeepika*, Chapter 8.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

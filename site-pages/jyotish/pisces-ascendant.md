@@ -47,4 +47,4 @@ The Jupiter dasha is named directly, especially when Jupiter and Mercury are con
 
 *Brihat Jataka*, Chapter 1, Stanzas 3, 4, 6, 10. *Chamatkara Chintamani*, Guru Phalam, Surya Phalam, Budha Phalam, Chandra Phalam, and Shani Phalam, Verse 1. *Bhavartha Ratnakara*, Points 10, 11, 12, 14.
 
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

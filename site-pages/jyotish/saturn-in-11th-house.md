@@ -43,4 +43,4 @@ Per the *Phaladeepika* (Ch. 8), the native becomes *Shriman*, wealthy and prospe
 *Chamatkara Chintaamani*, Shani Phalam, Verse 11, for wealth, longevity, honor, temperament, health, and progeny. *Phaladeepika*, Chapter 8, for career prosperity, and Chapter 2 for Saturn's significance over servants and labor. *Brihat Jataka*, Chapter 1, Stanza 6, for the 11th house's anatomical correspondence to the ankles. *Brihat Samhita*, Chapter 10, for Saturn's general association with wind-based disease.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

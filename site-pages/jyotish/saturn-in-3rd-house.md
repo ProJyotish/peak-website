@@ -39,4 +39,4 @@ Because Saturn rules Capricorn and Aquarius, its placement in the 3rd carries th
 *Chamatkara Chintaamani* by Bhatta Narayana (Shani Phala, Verse 3) for the core psychological and outcome significations. *Brihat Jataka* by Varaha Mihira, Chapter 1, for Saturn's rulership of Capricorn and Aquarius. *Phaladeepika* by Mantreswara for the general principles governing *Upachaya* house results.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

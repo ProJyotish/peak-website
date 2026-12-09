@@ -33,4 +33,4 @@ There is a mitigating factor worth knowing: strength in the *Shadvarga*, the six
 *Chamatkara Chintamani*, Surya Phalam, Verse 6, for the enemy-defeating capacity, expenditure through state and friends, maternal family risk, and travel distress. *Brihat Samhita*, Chapter 3, for the Sun's nature as *Aditya-Chara*. *Brihat Jataka*, for the Sun-Moon relationship and the *Shadvarga* strength framework (Stanza 6).
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

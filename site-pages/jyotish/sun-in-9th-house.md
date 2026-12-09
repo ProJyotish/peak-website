@@ -34,4 +34,4 @@ The 9th is the seat of prosperity, grace, dharma, and the fruit of past right ac
 *Chamatkara Chintaamani*, Surya Phalam, Verse 9, the sole textual ground for every claim here: internal disturbance (*Duṣṭā*, *Chinta*, *Virama*), involuntary asceticism (*Tapashcharya*, *Anichchhaya-api*), career eminence (*Kriyatungatam*), and sibling strain (*Sodara Tapyate*).
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

@@ -31,4 +31,4 @@ The text uses the word *vā*, "or," deliberately, and the choice it offers is no
 *Chamatkara Chintamani*, Surya Phalam, Verse 8, for every claim above: temperament (*Kriya Lampatam*, *Kashtabhajam*), wealth (*Vasu-kshinata*, *Dasyu*, *Vilamvad*), relationships (*Videshiya-daran*, *Apya-vastu*), and health (*Vipad Guhyatam*). *Brihat Jataka*, *Brihat Samhita*, and *Phaladeepika* form the wider technical tradition this verse is read within.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

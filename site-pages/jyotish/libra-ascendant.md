@@ -56,4 +56,4 @@ The Venus *dasa* is named specifically, especially when Moon and Venus are place
 
 *Brihat Jataka*, Chapter 1, Stanza 4. *Chamatkara Chintamani*, Surya, Chandra, Budha, Guru, Shukra, Shani, and Rahu Phalam, Verse 1. *Bhavartha Ratnakara*, Points 10, 11, 12, 13, 14, 15.
 
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

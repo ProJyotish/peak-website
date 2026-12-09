@@ -30,4 +30,4 @@ A scope note worth naming plainly: this reading holds to the verse itself, witho
 *Chamatkara Chintamani*, Bhattanarayana recension, Budha-Stana, Verse 8, with the commentary of Malaviyadaivajna Dharmeshwara (longevity, wealth, fame, personality).
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

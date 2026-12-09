@@ -31,4 +31,4 @@ One sign-specific configuration is worth flagging on its own. If Rahu sits in Pi
 *Chamatkara Chintamani* (Bhatta Narayana), Rahu Section and Rahu & Ketu Sections, Verse 1. *Bhavartha Ratnakara*, Chapter 1, Verse 11.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

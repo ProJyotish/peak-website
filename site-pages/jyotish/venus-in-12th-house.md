@@ -34,4 +34,4 @@ The twelfth is the *Moksha-sthana*, the house of liberation, and Venus's role he
 *Chamatkara Chintamani*, Shukra-Phala, Verse 12, and Surya-Phala, Verse 12. *Bhavartha Ratnakara*, Chapter 1, Verse 13. *Brihat Jataka*, Chapter 1, Verse 3.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

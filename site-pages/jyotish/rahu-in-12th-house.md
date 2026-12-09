@@ -31,4 +31,4 @@ When Rahu occupies Pisces, the 12th sign, with Saturn, Mercury, and Mars in Capr
 *Chamatkara Chintaamani* by Bhatta Narayana, Rahu Phalam, Verses 5 and 12, for poverty, conduct, health, and the late-arriving fulfillment. *Brihat Jataka*, Chapter 1, Stanza 4, for the 12th house as the feet of the *Kalapurusha*. *Bhavartha Ratnakara*, Section 3, Point 11, for the Pisces pilgrimage configuration.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

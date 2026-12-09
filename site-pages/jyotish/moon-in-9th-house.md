@@ -31,4 +31,4 @@ The physical result is simply *Sharire sukham*, ease within the body, the state 
 *Chamatkara Chintamani*, Bhava 9, Verse 9.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

@@ -37,4 +37,4 @@ A separate, sign-specific note applies if Rahu occupies Pisces here: with Saturn
 *Chamatkara Chintaamani* (Bhatta Narayana), Verse 6, for the core signature of mind, enemies, and wealth. *Brihat Jataka* (Ch. 1, Verse 4), for the navel as the 6th house's anatomical seat. *Bhavartha Ratnakara* (Ch. 1, Point 11), for the Pisces pilgrimage configuration. *Brihat Parashara Hora Shastra* (Chapter 36), for the Dasa-result categorization.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

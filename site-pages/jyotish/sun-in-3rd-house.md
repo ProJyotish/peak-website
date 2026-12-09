@@ -31,4 +31,4 @@ The 3rd house's native restlessness, combined with the Sun's pull toward truth a
 *Chamatkara Chintaamani*, Surya Phalam, Verse 3, for personality (*Pratapadhikam*, *Vikramam*, *atanoti*), siblings (*Sodaraistapyate*), enemies and sovereign favor (*Sadorshikshayah*, *Sangare sham nareshat*), and pilgrimage (*Tirthachari*).
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

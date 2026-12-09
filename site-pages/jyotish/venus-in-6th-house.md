@@ -34,4 +34,4 @@ Venus is the *Karaka* of marriage and domestic happiness, and this is the house 
 *Chamatkara Chintamani*, Shukra Phalam, Verse 6. *Brihat Jataka*, Chapter 1, Stanza 4. *Phaladeepika*, Chapter 8.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

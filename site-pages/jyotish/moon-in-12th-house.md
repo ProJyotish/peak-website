@@ -31,4 +31,4 @@ Professionally, the same *Shatru-chinta* shows up as a defensive posture, real o
 *Chamatkara Chintamani*, Chandra-Phalam, Verse 12.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

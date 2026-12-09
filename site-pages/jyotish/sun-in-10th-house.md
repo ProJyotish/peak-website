@@ -33,4 +33,4 @@ The mechanism is worth sitting with, not just the outcome. *Shramah siddhido*, s
 *Chamatkara Chintaamani*, Surya Phalam, Verse 10 (labor-earned success, king-like status, maternal suffering, social isolation). *Phaladeepika*, Chapter 8 (wealth, fame, and the Sun's directional strength at the zenith). *Bhavartha Ratnakara*, Chapter 9 (*Rajayogas*). *Brihat Samhita*, Chapter 3 (the Sun's broader social and political influence). *Brihat Jataka*, Chapter 1 (house terminology, *Karmasthana*).
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

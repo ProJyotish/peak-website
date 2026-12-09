@@ -35,4 +35,4 @@ The text is specific: the native "speaks bitter words even to a friend" (*samam 
 *Chamatkara Chintaamani*, Results of Saturn, Verses 1 and 2, for the wealth, speech, and family significations. *Brihat Jataka*, Chapter 1, Stanza 3, for the second house's anatomical correspondence to the face. *Bhavartha Ratnakara*, Chapter 2, for the combinations restricting liquid wealth.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

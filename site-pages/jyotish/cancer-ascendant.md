@@ -45,4 +45,4 @@ When Mars and Venus occupy the lagna while Jupiter sits in Capricorn, the native
 
 *Brihat Jataka*, Chapter I, Stanzas 4, 6, 10. *Phaladeepika*, Chapter 9. *Chamatkara Chintamani*, Moon, Bhava 1. *Bhavartha Ratnakara*, Chapter 1, Stanzas 10, 14, 15.
 
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

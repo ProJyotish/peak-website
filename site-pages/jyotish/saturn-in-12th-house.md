@@ -39,4 +39,4 @@ The *Mandanetrah* risk to the eyes recurs as a documented trend rather than an i
 *Chamatkara Chintaamani*, Shani Section, Verse 12, for the personality traits, the public-versus-domestic split, and the *Lagnapa* exception. *Brihat Jataka*, Chapter 1, for Saturn's rulership of Capricorn and Aquarius and the 12th house's anatomical correspondence to the feet. *Bhavartha Ratnakara*, for the definition of *Vyaya Bhava* as the house of loss. *Phaladeepika*, Chapter 14, for the 12th house's association with chronic disease.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

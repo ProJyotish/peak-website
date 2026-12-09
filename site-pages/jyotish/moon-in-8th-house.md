@@ -31,4 +31,4 @@ One detail keeps this from reading as pure hardship. *Sabha vidyate*, the native
 *Chamatkara Chintaamani*, Moon in 8th, Verse 8. *Brihat Jataka*, Chapter 1, Stanza 6. *Brihat Samhita*, Chapter 97.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

@@ -49,4 +49,4 @@ The classical texts repeatedly point to scribing and writing, medicine and heali
 
 *Brihat Jataka*, Chapter 1, Stanzas 1, 4, 5, 6, 10. *Chamatkara Chintamani*, Budha-phala, Verses 1, 2, 3, 4, 9, 10. *Bhavartha Ratnakara*, Virgo, Points 10-15.
 
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

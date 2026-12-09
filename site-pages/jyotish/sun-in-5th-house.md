@@ -31,4 +31,4 @@ The physical risk sits in the *Kroda*, the chest and abdominal region, distinct 
 *Chamatkara Chintaamani*, Surya Phalam, Verse 5, for intelligence (*Kushagra-matih*, *Mantra-vidya*), the ethical shadow (*Rati vanchane*, *Sanchako-api pramadi*), progeny (*Purvajanmapatyataapi*), and health (*Kroda-rogadija*).
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

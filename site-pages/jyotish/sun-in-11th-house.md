@@ -33,4 +33,4 @@ Worth flagging separately, since it is a different technique entirely: the *Brih
 *Chamatkara Chintaamani*, Surya Phalam, Verse 11 (gains, authority, enemy destruction, distress to children via the 7th aspect on the 5th house). *Brihat Parashara Hora Shastra*, Chapter 20 (the broader Surya Phalam framework for results across the houses). *Phaladeepika*, Chapter 8 (the *Upachaya* strength principle applied to this placement). *Brihat Samhita*, Chapter 104 (the transit-specific note, *Graha-gocara*).
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

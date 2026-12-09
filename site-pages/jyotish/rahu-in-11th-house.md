@@ -31,4 +31,4 @@ Under a specific configuration, spiritual results override the general pattern: 
 *Chamatkara Chintaamani* by Bhatta Narayana, Rahu Section, Verse 11, is the primary source for personality, wealth, travel, status, and progeny. *Bhavartha Ratnakara*, Chapter 1, Verse 11, supplies the pilgrimage configuration. The broader frameworks of the *Brihat Samhita*, *Phaladeepika*, and *Brihat Jataka* inform the tradition generally but are not the source of the specific 11th-house results above.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

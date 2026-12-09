@@ -51,4 +51,4 @@ The Venus *dasa* is named directly for wealth accumulation, and the Mercury and 
 
 *Brihat Jataka*, Chapter 1, Stanzas 4, 5, 10, and Preface. *Chamatkara Chintamani*, Atha Suryaphalam, Verse 1; Prathama-sthana ka Chandra, Verse 1; Vilagne Kuje, Verse 1. *Bhavartha Ratnakara*, Chapter 1, Points 10, 11, 12, 13, 14.
 
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

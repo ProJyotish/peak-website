@@ -33,4 +33,4 @@ If Rahu sits in Pisces with Saturn, Mercury, and Mars in Capricorn, the *Bhavart
 *Chamatkara Chintamani* by Bhatta Narayana (Rahu Phalam, Verses 1, 7, and 12) is the primary source throughout. *Bhavartha Ratnakara* (Chapter 10: Combinations for Holy Dips) supplies the Pisces yoga. The *Brihat Samhita* (Chapter 5, Rahu-cara) and the *Phaladeepika* provide the broader framework for house and shadow-planet significations but are not the source of the 7th-house specifics above.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

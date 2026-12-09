@@ -34,4 +34,4 @@ Because the fifth house governs the belly and navel (Simha) of the *Kalapurusha*
 *Chamatkara Chintamani*, Panchamabhava, Verse 5. *Brihat Jataka*, Chapter 1, Verse 4. *Bhavartha Ratnakara*, Section 12, Point 13, and Points 10 to 11.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

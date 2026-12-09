@@ -34,4 +34,4 @@ The same hesitancy that shows up in battle carries into professional life. The n
 *Chamatkara Chintamani* (Bhatta Narayana), Verse 3, *Tritiyabhava gatashukra ka phala*. *Brihat Jataka*, Chapter 1, Stanza 6.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*

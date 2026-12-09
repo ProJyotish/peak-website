@@ -35,4 +35,4 @@ The primary source is the *Chamatkara Chintaamani* (Shani-Phalam, Verse 4): "च
 *Chamatkara Chintaamani*, Shani-Phalam, Verse 4, for the core results on parents, property, vehicles, and health. *Brihat Jataka*, for the 4th house's identity as the chest and heart of the *Kalapurusha*.
 
 ---
-*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of Pinpoint Jyotish and ProJyotish.*
+*Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*
