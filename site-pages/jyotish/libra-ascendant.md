@@ -4,6 +4,8 @@ seo_title: "Libra Ascendant (Tula Lagna): Personality Traits & Characteristics |
 eyebrow: Ascendant
 description: "Learn about Libra ascendant (Tula Lagna) in Vedic astrology with Peak Life, including Venus' influence, personality, health and yogas from Brihat Jataka."
 index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/libra-ascendant#faq","url":"https://peaklife.me/jyotish/libra-ascendant","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"What are the typical personality traits of a Libra ascendant?","acceptedAnswer":{"@type":"Answer","text":"A Libra ascendant weighs options and seeks balance, ruled by Venus, though the specific temperament depends heavily on which planet occupies the first house."}},{"@type":"Question","name":"Is the Moon a good placement for a Libra ascendant?","acceptedAnswer":{"@type":"Answer","text":"No. The Moon in the first house is specifically excluded from the general auspiciousness rule for Libra, along with Taurus, and tends to afflict wealth combinations instead."}},{"@type":"Question","name":"Which dasha brings wealth for a Libra ascendant?","acceptedAnswer":{"@type":"Answer","text":"The Venus dasa is named specifically, especially when Moon and Venus are placed together in Libra, and the Mercury and Jupiter dasas are also fortunate under the right Mars-Venus-Jupiter configuration."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
