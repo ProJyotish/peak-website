@@ -1,9 +1,9 @@
 ---
-seo_title: 'Jupiter in the 9th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: jupiter in 9th house
 title: Effects of Jupiter in the 9th House
+seo_title: "Jupiter in the 9th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Jupiter
-description: 'Discover Jupiter in the 9th house (Dharma Bhava) in Vedic astrology with Peak Life, including its effects on fortune and dharma.'
+description: "Discover Jupiter in the 9th house (Dharma Bhava) in Vedic astrology with Peak Life, including its effects on fortune and dharma."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
