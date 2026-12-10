@@ -1,9 +1,11 @@
 ---
-target_keyword: saturn in 1st house
 title: Effects of Saturn in the 1st House
-seo_title: 'Saturn in the 1st House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Saturn in the 1st House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Saturn
-description: 'Discover the effects of Saturn in the 1st house (Tanu Bhava) in Vedic astrology with Peak Life, including its influence on personality and health.'
+description: "Discover the effects of Saturn in the 1st house (Tanu Bhava) in Vedic astrology with Peak Life, including its influence on personality and health."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/saturn-in-1st-house#faq","url":"https://peaklife.me/jyotish/saturn-in-1st-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Saturn in the 1st house good or bad?","acceptedAnswer":{"@type":"Answer","text":"Neither, cleanly. It builds real wealth and discipline while withholding the contentment to enjoy it, and it colors the native's outlook as harsh in the eyes of others."}},{"@type":"Question","name":"Does Saturn in the 1st house cause health problems?","acceptedAnswer":{"@type":"Answer","text":"The texts point to the eyes specifically (Sthula-drishti, dim or coarse vision) and to chronic rather than acute ailments (Vyadhi-vadha), rather than any single major illness."}},{"@type":"Question","name":"Is Saturn in the 1st house good in Capricorn?","acceptedAnswer":{"@type":"Answer","text":"Yes. Saturn rules Capricorn, so the placement is dignified there, and a specific Mercury-Mars-Rahu combination can add a sanctifying, pilgrimage-linked result."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
