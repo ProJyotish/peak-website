@@ -1,9 +1,11 @@
 ---
-target_keyword: saturn in 3rd house
 title: Effects of Saturn in the 3rd House
-seo_title: 'Saturn in the 3rd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Saturn in the 3rd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Saturn
-description: 'Learn about Saturn in the 3rd house (Sahaja Bhava) in Vedic astrology with Peak Life, including its influence on courage and siblings.'
+description: "Learn about Saturn in the 3rd house (Sahaja Bhava) in Vedic astrology with Peak Life, including its influence on courage and siblings."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/saturn-in-3rd-house#faq","url":"https://peaklife.me/jyotish/saturn-in-3rd-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Saturn in the 3rd house good for courage?","acceptedAnswer":{"@type":"Answer","text":"Yes. The house rewards self-effort, and the text names firm resolve (Dridhashah) and freedom from obstacles in decisive action as the direct results."}},{"@type":"Question","name":"Does Saturn in the 3rd house bring bad luck?","acceptedAnswer":{"@type":"Answer","text":"It denies easy or automatic luck (Naiva-bhagyam), but frames that as the reason the native develops real resolve instead."}},{"@type":"Question","name":"Does Saturn in the 3rd house affect siblings?","acceptedAnswer":{"@type":"Answer","text":"The house governs siblings generally, and this placement's characteristic friction, duty over warmth, likely extends to that relationship, though the source text does not detail it directly."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
