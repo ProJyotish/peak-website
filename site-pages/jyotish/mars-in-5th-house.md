@@ -1,9 +1,9 @@
 ---
-seo_title: 'Mars in the 5th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: mars in 5th house
 title: Effects of Mars in the 5th House
+seo_title: "Mars in the 5th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Mars
-description: 'Discover Mars in the 5th house (Putra Bhava) in Vedic astrology with Peak Life, covering its influence on children and intellect.'
+description: "Discover Mars in the 5th house (Putra Bhava) in Vedic astrology with Peak Life, covering its influence on children and intellect."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
