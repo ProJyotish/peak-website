@@ -4,6 +4,8 @@ seo_title: "Mars in the 9th House: Effects, Traits & Remedies (Vedic Astrology) 
 eyebrow: Mars
 description: "Discover Mars in the 9th house (Dharma Bhava) in Vedic astrology with Peak Life, including its effects on fortune and dharma."
 index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/mars-in-9th-house#faq","url":"https://peaklife.me/jyotish/mars-in-9th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Mars in the 9th house good or bad for fortune?","acceptedAnswer":{"@type":"Answer","text":"Mixed. Fortune is real but volatile, won through high-stakes effort, and the final results often fall short of the effort invested."}},{"@type":"Question","name":"Does Mars in the 9th house affect siblings?","acceptedAnswer":{"@type":"Answer","text":"Yes, the text names Kashta, distress, specifically for siblings (Sodaro) and brother-in-law (Shyalakah)."}},{"@type":"Question","name":"Does Mars in the 9th house guarantee results that match the effort invested?","acceptedAnswer":{"@type":"Answer","text":"No, the source states the opposite directly: real Vikram (valour) still ends in Tuccha-labha, negligible gains."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
