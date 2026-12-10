@@ -1,9 +1,9 @@
 ---
-title: "Effects of Sun in the 9th House"
+title: Effects of Sun in the 9th House
+seo_title: "Sun in the 9th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Sun
-description: "Sun in the 9th house (Dharma Bhava) effects on fortune, mental restlessness, forced asceticism, and career eminence, from the classical text Chamatkara Chintaamani."
-seo_title: "Sun in the 9th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "sun in 9th house"
+description: "Discover Sun in the 9th house (Dharma Bhava) in Vedic astrology with Peak Life, including its effects on fortune and dharma."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
