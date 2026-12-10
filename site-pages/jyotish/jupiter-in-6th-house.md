@@ -1,9 +1,9 @@
 ---
-seo_title: 'Jupiter in the 6th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: jupiter in 6th house
 title: Effects of Jupiter in the 6th House
+seo_title: "Jupiter in the 6th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Jupiter
 description: Explore Jupiter in the 6th house (Shatru Bhava) in Vedic astrology with Peak Life to understand its effects on enemies and health.
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
