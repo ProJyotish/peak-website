@@ -4,6 +4,8 @@ seo_title: "Ketu in the 3rd House: Effects, Traits & Remedies (Vedic Astrology) 
 eyebrow: Ketu
 description: "Learn about Ketu in the 3rd house (Sahaja Bhava) in Vedic astrology with Peak Life, including its influence on courage and siblings."
 index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/ketu-in-3rd-house#faq","url":"https://peaklife.me/jyotish/ketu-in-3rd-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Ketu in the 3rd house good for career?","acceptedAnswer":{"@type":"Answer","text":"Materially yes, it destroys enemies and brings wealth, but through dispute-generating means rather than smooth advancement."}},{"@type":"Question","name":"Does Ketu in the 3rd house affect siblings?","acceptedAnswer":{"@type":"Answer","text":"Yes, the text names trouble or loss regarding siblings directly (Sodore-ghata)."}},{"@type":"Question","name":"What health issues come with Ketu in the 3rd house?","acceptedAnswer":{"@type":"Answer","text":"Chronic arm pain (Sada Bahu-pidam) is named specifically in the Chamatkara Chintaamani."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
