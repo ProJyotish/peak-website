@@ -1,9 +1,9 @@
 ---
-seo_title: 'Mars in the 2nd House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: mars in 2nd house
 title: Effects of Mars in the 2nd House
+seo_title: "Mars in the 2nd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Mars
 description: Explore Mars in the 2nd house (Dhana Bhava) in Vedic astrology with Peak Life to understand its effects on wealth and speech.
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
