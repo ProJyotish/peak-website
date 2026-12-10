@@ -4,6 +4,8 @@ seo_title: "Mars in the 10th House: Effects, Traits & Remedies (Vedic Astrology)
 eyebrow: Mars
 description: Explore Mars in the 10th house (Karma Bhava) in Vedic astrology with Peak Life to understand its influence on career and status.
 index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/mars-in-10th-house#faq","url":"https://peaklife.me/jyotish/mars-in-10th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Mars in the 10th house good or bad for career?","acceptedAnswer":{"@type":"Answer","text":"Strongly good. This is named as one of the more reliable placements for self-made rise in status and career."}},{"@type":"Question","name":"Does Mars in the 10th house benefit the family?","acceptedAnswer":{"@type":"Answer","text":"Yes, the text asks rhetorically what could possibly be missing from the clan of such a native, treating his rise as the family's rise."}},{"@type":"Question","name":"What happens when Mars is exalted in the 10th house in Capricorn?","acceptedAnswer":{"@type":"Answer","text":"With Mercury and Saturn also present, the native earns the merit of bathing in the Ganga during Mars Dasa."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
