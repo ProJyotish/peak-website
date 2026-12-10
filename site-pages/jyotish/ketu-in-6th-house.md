@@ -4,6 +4,8 @@ seo_title: "Ketu in the 6th House: Effects, Traits & Remedies (Vedic Astrology) 
 eyebrow: Ketu
 description: Explore Ketu in the 6th house (Shatru Bhava) in Vedic astrology with Peak Life to understand its effects on enemies and health.
 index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/ketu-in-6th-house#faq","url":"https://peaklife.me/jyotish/ketu-in-6th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Ketu in the 6th house a good placement?","acceptedAnswer":{"@type":"Answer","text":"Yes, for health and conflict specifically: the Chamatkara Chintaamani frames it as one of the placements where a malefic in a difficult house destroys that house's own negative output."}},{"@type":"Question","name":"Does Ketu in the 6th house bring wealth?","acceptedAnswer":{"@type":"Answer","text":"No, the text specifically names wealth as Tuchha-vitta, trifling, even while health and victory over enemies are strong."}},{"@type":"Question","name":"Does Ketu in the 6th house affect maternal relatives?","acceptedAnswer":{"@type":"Answer","text":"Yes, Mula-manabhanga names humiliation or loss of standing specifically for maternal uncles."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
