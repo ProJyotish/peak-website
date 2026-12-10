@@ -1,9 +1,9 @@
 ---
-seo_title: 'Ketu in the 9th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: ketu in 9th house
 title: Effects of Ketu in the 9th House
+seo_title: "Ketu in the 9th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Ketu
-description: 'Discover Ketu in the 9th house (Dharma Bhava) in Vedic astrology with Peak Life, including its effects on fortune and dharma.'
+description: "Discover Ketu in the 9th house (Dharma Bhava) in Vedic astrology with Peak Life, including its effects on fortune and dharma."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
