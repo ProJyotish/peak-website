@@ -1,9 +1,9 @@
 ---
-title: "Effects of Saturn in the 7th House"
+title: Effects of Saturn in the 7th House
+seo_title: "Saturn in the 7th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Saturn
-description: "Saturn in the 7th house (Kalatra Bhava) effects on marriage, friendship, and wealth, drawn from Chamatkara Chintaamani, Phaladeepika, and Brihat Jataka."
-seo_title: "Saturn in the 7th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "saturn in 7th house"
+description: "Learn about Saturn in the 7th house (Kalatra Bhava) in Vedic astrology with Peak Life, including its effects on marriage and business."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
