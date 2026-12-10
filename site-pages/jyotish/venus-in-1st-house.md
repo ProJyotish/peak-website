@@ -1,9 +1,9 @@
 ---
-title: "Effects of Venus in the 1st House"
+title: Effects of Venus in the 1st House
+seo_title: "Venus in the 1st House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Venus
-description: "Venus in the 1st house (Tanu Bhava) effects on body, conduct, and romantic pleasure, drawn from classical Jyotish texts: Chamatkara Chintamani and Bhavartha Ratnakara."
-seo_title: "Venus in the 1st House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "venus in 1st house"
+description: "Discover the effects of Venus in the 1st house (Tanu Bhava) in Vedic astrology with Peak Life, including its influence on personality and health."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
