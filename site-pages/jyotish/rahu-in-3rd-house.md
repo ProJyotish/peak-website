@@ -1,9 +1,11 @@
 ---
-target_keyword: rahu in 3rd house
 title: Effects of Rahu in the 3rd House
-seo_title: 'Rahu in the 3rd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Rahu in the 3rd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Rahu
-description: 'Learn about Rahu in the 3rd house (Sahaja Bhava) in Vedic astrology with Peak Life, including its influence on courage and siblings.'
+description: "Learn about Rahu in the 3rd house (Sahaja Bhava) in Vedic astrology with Peak Life, including its influence on courage and siblings."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/rahu-in-3rd-house#faq","url":"https://peaklife.me/jyotish/rahu-in-3rd-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Rahu in the 3rd house a good placement?","acceptedAnswer":{"@type":"Answer","text":"Yes, relative to most Rahu placements. The classical text treats it as one of the strongest, describing courage that outmatches even a serpent or a lion."}},{"@type":"Question","name":"Does Rahu in the 3rd house affect relationships with siblings?","acceptedAnswer":{"@type":"Answer","text":"It tends to widen the native's sense of brotherhood beyond blood relatives, toward a broader, often unconventional social network, sometimes at the cost of closeness with actual siblings."}},{"@type":"Question","name":"What is the pilgrimage yoga for Rahu in the 3rd house?","acceptedAnswer":{"@type":"Answer","text":"For a Makara lagna, with Rahu in Pisces as the 3rd house and Saturn, Mercury, and Mars in Capricorn, the classical texts point to holy dips in rivers like the Ganga during the Mars and Rahu Dasas."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
