@@ -1,9 +1,9 @@
 ---
-seo_title: 'Ketu in the 3rd House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: ketu in 3rd house
 title: Effects of Ketu in the 3rd House
+seo_title: "Ketu in the 3rd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Ketu
-description: 'Learn about Ketu in the 3rd house (Sahaja Bhava) in Vedic astrology with Peak Life, including its influence on courage and siblings.'
+description: "Learn about Ketu in the 3rd house (Sahaja Bhava) in Vedic astrology with Peak Life, including its influence on courage and siblings."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
