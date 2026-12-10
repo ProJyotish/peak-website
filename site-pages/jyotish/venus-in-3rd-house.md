@@ -1,9 +1,9 @@
 ---
-title: "Effects of Venus in the 3rd House"
+title: Effects of Venus in the 3rd House
+seo_title: "Venus in the 3rd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Venus
-description: "Venus in the 3rd house effects on courage, siblings, and career nerve, drawn from Chamatkara Chintamani and Brihat Jataka: the timid commander placement explained."
-seo_title: "Venus in the 3rd House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "venus in 3rd house"
+description: "Learn about Venus in the 3rd house (Sahaja Bhava) in Vedic astrology with Peak Life, including its influence on courage and siblings."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
