@@ -1,9 +1,9 @@
 ---
 title: "Leo Ascendant: Personality and Traits"
+seo_title: "Leo Ascendant (Simha Lagna): Personality Traits & Characteristics | Peak Life"
 eyebrow: Ascendant
-description: "Leo ascendant traits from Brihat Jataka, Chamatkara Chintamani, and Bhavartha Ratnakara: Sun rulership, Sun versus Moon temperament, and dasha-specific yogas."
-seo_title: "Leo Ascendant (Simha Lagna): Personality, Traits & Characteristics"
-target_keyword: "leo ascendant traits"
+description: "Discover Leo ascendant (Simha Lagna) in Vedic astrology with Peak Life, including the Sun's influence, personality, health and yogas from Brihat Jataka."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
