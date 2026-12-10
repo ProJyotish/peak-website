@@ -1,9 +1,9 @@
 ---
-title: "Effects of Saturn in the 11th House"
+target_keyword: saturn in 11th house
+title: Effects of Saturn in the 11th House
+seo_title: 'Saturn in the 11th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
 eyebrow: Saturn
-description: "Saturn in the 11th house (Labha Bhava) effects on wealth, gains, and children, drawn from Chamatkara Chintaamani, Phaladeepika, Brihat Jataka, and Brihat Samhita."
-seo_title: "Saturn in the 11th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "saturn in 11th house"
+description: 'Learn about Saturn in the 11th house (Labha Bhava) in Vedic astrology with Peak Life, covering its effects on gains and income.'
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
@@ -42,5 +42,6 @@ Per the *Phaladeepika* (Ch. 8), the native becomes *Shriman*, wealthy and prospe
 
 *Chamatkara Chintaamani*, Shani Phalam, Verse 11, for wealth, longevity, honor, temperament, health, and progeny. *Phaladeepika*, Chapter 8, for career prosperity, and Chapter 2 for Saturn's significance over servants and labor. *Brihat Jataka*, Chapter 1, Stanza 6, for the 11th house's anatomical correspondence to the ankles. *Brihat Samhita*, Chapter 10, for Saturn's general association with wind-based disease.
 
----
+***
+
 *Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*
