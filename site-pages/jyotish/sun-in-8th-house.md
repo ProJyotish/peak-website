@@ -1,9 +1,9 @@
 ---
-title: "Effects of Sun in the 8th House"
+title: Effects of Sun in the 8th House
+seo_title: "Sun in the 8th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Sun
-description: "Sun in the 8th house (Randhra Bhava) effects on wealth loss, unconventional relationships, and hidden health risks, from the classical text Chamatkara Chintamani."
-seo_title: "Sun in the 8th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "sun in 8th house"
+description: "Understand Sun in the 8th house (Randhra Bhava) in Vedic astrology with Peak Life, covering its influence on longevity and health."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
