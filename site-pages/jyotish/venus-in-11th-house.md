@@ -4,6 +4,8 @@ seo_title: "Venus in the 11th House: Effects, Traits & Remedies (Vedic Astrology
 eyebrow: Venus
 description: "Learn about Venus in the 11th house (Labha Bhava) in Vedic astrology with Peak Life, covering its effects on gains and income."
 index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/venus-in-11th-house#faq","url":"https://peaklife.me/jyotish/venus-in-11th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Venus in the 11th house good for gains and income?","acceptedAnswer":{"@type":"Answer","text":"Yes, this is one of the most unambiguous results in the study, combining wealth, status, fame, and character in a single unqualified verse."}},{"@type":"Question","name":"Does Venus in the 11th house guarantee honesty despite wealth?","acceptedAnswer":{"@type":"Answer","text":"The classical text specifically names a profound attachment to truth as part of this placement, which is unusual for one this loaded with wealth and status."}},{"@type":"Question","name":"Does Venus in the 11th house help social status?","acceptedAnswer":{"@type":"Answer","text":"Yes, the text describes status that becomes thoroughly and completely established, along with widely spreading fame."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
