@@ -1,9 +1,11 @@
 ---
-target_keyword: moon in 10th house
 title: Effects of Moon in the 10th House
-seo_title: 'Moon in the 10th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Moon in the 10th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Moon
 description: Explore Moon in the 10th house (Karma Bhava) in Vedic astrology with Peak Life to understand its influence on career and status.
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/moon-in-10th-house#faq","url":"https://peaklife.me/jyotish/moon-in-10th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Moon in the 10th house good for career?","acceptedAnswer":{"@type":"Answer","text":"Yes, especially in the long run, though early career recognition tends to be sparse per the text."}},{"@type":"Question","name":"Does Moon in the 10th house guarantee fame?","acceptedAnswer":{"@type":"Answer","text":"It points toward Rajatulya, king-like public status, but built gradually through conduct and popularity, not handed early."}},{"@type":"Question","name":"Does the lunar phase matter for Moon in the 10th house?","acceptedAnswer":{"@type":"Answer","text":"Yes. A waxing Moon is specifically named as producing the enduring, magnificent later-life splendor."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
