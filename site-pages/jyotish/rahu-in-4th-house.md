@@ -1,9 +1,11 @@
 ---
-target_keyword: rahu in 4th house
 title: Effects of Rahu in the 4th House
-seo_title: 'Rahu in the 4th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Rahu in the 4th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Rahu
 description: Understand Rahu in the 4th house (Chaturtha Bhava) in Vedic astrology with Peak Life and its effects on home and mother.
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/rahu-in-4th-house#faq","url":"https://peaklife.me/jyotish/rahu-in-4th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Does Rahu in the 4th house harm the mother's health?","acceptedAnswer":{"@type":"Answer","text":"The classical text names it directly, describing a diseased or depleted maternal constitution."}},{"@type":"Question","name":"Can Rahu in the 4th house be good for career?","acceptedAnswer":{"@type":"Answer","text":"Yes, specifically in Aries, Cancer, Gemini, or Virgo, where it is read as proximity to the ruling elite and political patronage rather than domestic disruption."}},{"@type":"Question","name":"What triggers the pilgrimage yoga for Rahu in the 4th house?","acceptedAnswer":{"@type":"Answer","text":"Rahu in Pisces with Saturn, Mercury, and Mars in Capricorn, fruiting during the Mars or Rahu Dasas."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
