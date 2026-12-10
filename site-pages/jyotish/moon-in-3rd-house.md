@@ -1,9 +1,11 @@
 ---
-target_keyword: moon in 3rd house
 title: Effects of Moon in the 3rd House
-seo_title: 'Moon in the 3rd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Moon in the 3rd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Moon
-description: 'Learn about Moon in the 3rd house (Sahaja Bhava) in Vedic astrology with Peak Life, including its influence on courage and siblings.'
+description: "Learn about Moon in the 3rd house (Sahaja Bhava) in Vedic astrology with Peak Life, including its influence on courage and siblings."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/moon-in-3rd-house#faq","url":"https://peaklife.me/jyotish/moon-in-3rd-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Moon in the 3rd house good or bad?","acceptedAnswer":{"@type":"Answer","text":"Good. The texts treat this as one of the more uncomplicated placements Chandra gets, with no major caveat attached."}},{"@type":"Question","name":"Does Moon in the 3rd house affect siblings?","acceptedAnswer":{"@type":"Answer","text":"Yes, it points to a protective, deeply invested concern for siblings' welfare."}},{"@type":"Question","name":"Does Moon in the 3rd house bring wealth?","acceptedAnswer":{"@type":"Answer","text":"Yes, but specifically wealth earned through personal courage and initiative, not inheritance."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
