@@ -4,6 +4,8 @@ seo_title: "Sun in the 5th House: Effects, Traits & Remedies (Vedic Astrology) |
 eyebrow: Sun
 description: "Discover Sun in the 5th house (Putra Bhava) in Vedic astrology with Peak Life, covering its influence on children and intellect."
 index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/sun-in-5th-house#faq","url":"https://peaklife.me/jyotish/sun-in-5th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Sun in the 5th house good for intelligence?","acceptedAnswer":{"@type":"Answer","text":"Yes, the text calls it Kushagra-matih, a sharp, penetrating intellect, alongside real expertise in mantra and esoteric knowledge."}},{"@type":"Question","name":"Does Sun in the 5th house cause problems with children?","acceptedAnswer":{"@type":"Answer","text":"The text names it directly as Purvajanmapatyataapi, trouble with progeny tied to karma from a previous birth."}},{"@type":"Question","name":"What health risks does Sun in the 5th house carry?","acceptedAnswer":{"@type":"Answer","text":"The text warns of disease in the Kroda (chest and abdomen), describing the risk in blunt, serious terms."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
