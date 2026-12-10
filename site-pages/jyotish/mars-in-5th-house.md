@@ -4,6 +4,8 @@ seo_title: "Mars in the 5th House: Effects, Traits & Remedies (Vedic Astrology) 
 eyebrow: Mars
 description: "Discover Mars in the 5th house (Putra Bhava) in Vedic astrology with Peak Life, covering its influence on children and intellect."
 index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/mars-in-5th-house#faq","url":"https://peaklife.me/jyotish/mars-in-5th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Mars in the 5th house good or bad for children?","acceptedAnswer":{"@type":"Answer","text":"Poor by the text's own account. The Chamatkara Chintaamani names this placement as sufficient on its own to harm both existing and future progeny."}},{"@type":"Question","name":"Does Mars in the 5th house affect intelligence?","acceptedAnswer":{"@type":"Answer","text":"Yes, it gives a genuinely sharp mind, analpa mati, but the same verse says that intelligence tends to be applied toward sinful or deceitful ends."}},{"@type":"Question","name":"Does Mars in the 5th house cause health problems?","acceptedAnswer":{"@type":"Answer","text":"It strengthens digestion, but the text describes a native who is constantly burning inside, like milk on a fire, with no real internal peace."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
