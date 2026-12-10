@@ -1,9 +1,11 @@
 ---
-target_keyword: moon in 11th house
 title: Effects of Moon in the 11th House
-seo_title: 'Moon in the 11th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Moon in the 11th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Moon
-description: 'Learn about Moon in the 11th house (Labha Bhava) in Vedic astrology with Peak Life, covering its effects on gains and income.'
+description: "Learn about Moon in the 11th house (Labha Bhava) in Vedic astrology with Peak Life, covering its effects on gains and income."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/moon-in-11th-house#faq","url":"https://peaklife.me/jyotish/moon-in-11th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Moon in the 11th house good or bad?","acceptedAnswer":{"@type":"Answer","text":"Strongly good for gains and authority, with one specific caveat: a named distortion in the native's own conduct."}},{"@type":"Question","name":"Does Moon in the 11th house affect children?","acceptedAnswer":{"@type":"Answer","text":"Yes, favoring the birth of daughters specifically over sons."}},{"@type":"Question","name":"Does the Moon's strength matter in the 11th house?","acceptedAnswer":{"@type":"Answer","text":"Yes, though less than in most houses. Even a Ksheena (waning) Moon still delivers gains here, just with more fluctuation."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
