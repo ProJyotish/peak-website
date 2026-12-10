@@ -1,9 +1,11 @@
 ---
-target_keyword: saturn in 11th house
 title: Effects of Saturn in the 11th House
-seo_title: 'Saturn in the 11th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Saturn in the 11th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Saturn
-description: 'Learn about Saturn in the 11th house (Labha Bhava) in Vedic astrology with Peak Life, covering its effects on gains and income.'
+description: "Learn about Saturn in the 11th house (Labha Bhava) in Vedic astrology with Peak Life, covering its effects on gains and income."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/saturn-in-11th-house#faq","url":"https://peaklife.me/jyotish/saturn-in-11th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Saturn in the 11th house good for wealth?","acceptedAnswer":{"@type":"Answer","text":"Yes, one of its strongest placements for wealth. The verse names stable, lasting wealth as a direct result, distinct from the volatility Saturn causes elsewhere."}},{"@type":"Question","name":"Does Saturn in the 11th house affect children?","acceptedAnswer":{"@type":"Answer","text":"Yes, and this is the placement's clear weak point: the text limits the number of children who turn out valiant or successful, via Saturn's aspect on the 5th house."}},{"@type":"Question","name":"Does Saturn in the 11th house cause chronic illness?","acceptedAnswer":{"@type":"Answer","text":"No, the opposite. The classical text states explicitly that diseases here do not become fixed or chronic."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
