@@ -1,10 +1,9 @@
 ---
-target_keyword: aquarius ascendant traits
-title: 'Aquarius Ascendant: Personality and Traits'
-seo_title: 'Aquarius Ascendant (Kumbha Lagna): Personality, Traits & Characteristics'
+title: "Aquarius Ascendant: Personality and Traits"
+seo_title: "Aquarius Ascendant (Kumbha Lagna): Personality Traits & Characteristics | Peak Life"
 eyebrow: Ascendant
-description: 'Learn about Aquarius ascendant (Kumbha Lagna) in Vedic astrology with Peak Life, exploring Saturn''s influence, personality, health and yogas from Brihat Jataka.'
-schema: ''
+description: "Learn about Aquarius ascendant (Kumbha Lagna) in Vedic astrology with Peak Life, exploring Saturn's influence, personality, health and yogas from Brihat Jataka."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
