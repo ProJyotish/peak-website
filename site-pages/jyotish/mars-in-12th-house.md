@@ -1,9 +1,9 @@
 ---
-seo_title: 'Mars in the 12th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: mars in 12th house
 title: Effects of Mars in the 12th House
+seo_title: "Mars in the 12th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Mars
-description: 'Understand Mars in the 12th house (Vyaya Bhava) in Vedic astrology with Peak Life, including its influence on loss and spirituality.'
+description: "Understand Mars in the 12th house (Vyaya Bhava) in Vedic astrology with Peak Life, including its influence on loss and spirituality."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
