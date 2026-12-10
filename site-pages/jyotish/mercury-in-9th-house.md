@@ -1,9 +1,11 @@
 ---
-target_keyword: mercury in 9th house
 title: Effects of Mercury in the 9th House
-seo_title: 'Mercury in the 9th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Mercury in the 9th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Mercury
-description: 'Discover Mercury in the 9th house (Dharma Bhava) in Vedic astrology with Peak Life, including its effects on fortune and dharma.'
+description: "Discover Mercury in the 9th house (Dharma Bhava) in Vedic astrology with Peak Life, including its effects on fortune and dharma."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/mercury-in-9th-house#faq","url":"https://peaklife.me/jyotish/mercury-in-9th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Mercury in the 9th house a good placement?","acceptedAnswer":{"@type":"Answer","text":"Yes, the classical text stacks favorable results here without hedging: intellect, dharmic speech, career standing, and pilgrimage."}},{"@type":"Question","name":"Does Mercury in the 9th house affect speech?","acceptedAnswer":{"@type":"Answer","text":"Yes, it gives speech that carries real moral authority, tied to Mercury's role as the significator of speech placed in the house of dharma."}},{"@type":"Question","name":"What health area does Mercury in the 9th house point to?","acceptedAnswer":{"@type":"Answer","text":"The thighs, per the classical body mapping of the 9th house in the Kalapurusha."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
