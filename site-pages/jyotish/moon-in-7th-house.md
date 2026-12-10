@@ -1,9 +1,11 @@
 ---
-target_keyword: moon in 7th house
 title: Effects of Moon in the 7th House
-seo_title: 'Moon in the 7th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Moon in the 7th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Moon
-description: 'Learn about Moon in the 7th house (Kalatra Bhava) in Vedic astrology with Peak Life, including its effects on marriage and business.'
+description: "Learn about Moon in the 7th house (Kalatra Bhava) in Vedic astrology with Peak Life, including its effects on marriage and business."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/moon-in-7th-house#faq","url":"https://peaklife.me/jyotish/moon-in-7th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Moon in the 7th house good for marriage?","acceptedAnswer":{"@type":"Answer","text":"Yes, when the Moon is waxing. A waning Moon at birth weakens both the marital benefit and the native's resilience against rivals."}},{"@type":"Question","name":"Does Moon in the 7th house affect career?","acceptedAnswer":{"@type":"Answer","text":"Yes, specifically pointing toward water-based or maritime trade and general commercial partnership."}},{"@type":"Question","name":"Does the lunar phase matter for Moon in the 7th house?","acceptedAnswer":{"@type":"Answer","text":"Yes, decisively. The text bifurcates nearly every result here by whether the Moon was waxing or waning at birth."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
