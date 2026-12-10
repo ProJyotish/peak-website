@@ -1,9 +1,9 @@
 ---
 title: "Pisces Ascendant: Personality and Traits"
+seo_title: "Pisces Ascendant (Meena Lagna): Personality Traits & Characteristics | Peak Life"
 eyebrow: Ascendant
-description: "Pisces ascendant personality from Brihat Jataka, Chamatkara Chintamani, and Bhavartha Ratnakara: Jupiter rulership, temperament, and the Moon's wealth contradiction."
-seo_title: "Pisces Ascendant (Meena Lagna): Personality, Traits & Characteristics"
-target_keyword: "pisces ascendant traits"
+description: "Understand Pisces ascendant (Meena Lagna) in Vedic astrology with Peak Life, covering Jupiter's influence, personality, health and yogas from Brihat Jataka."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
