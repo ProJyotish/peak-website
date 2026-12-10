@@ -1,9 +1,9 @@
 ---
-title: "Effects of Sun in the 12th House"
+title: Effects of Sun in the 12th House
+seo_title: "Sun in the 12th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Sun
-description: "Sun in the 12th house (Vyaya Bhava) effects on eye health, hard-won victories, and status that dissolves, from the classical text Chamatkara Chintamani."
-seo_title: "Sun in the 12th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "sun in 12th house"
+description: "Understand Sun in the 12th house (Vyaya Bhava) in Vedic astrology with Peak Life, including its influence on loss and spirituality."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
