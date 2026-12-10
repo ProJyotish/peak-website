@@ -1,9 +1,9 @@
 ---
-title: "Effects of Saturn in the 4th House"
+title: Effects of Saturn in the 4th House
+seo_title: "Saturn in the 4th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Saturn
-description: "Saturn in the 4th house (Chaturtha Bhava) effects on home, parents, and property, drawn from Chamatkara Chintaamani and Brihat Jataka."
-seo_title: "Saturn in the 4th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "saturn in 4th house"
+description: Understand Saturn in the 4th house (Chaturtha Bhava) in Vedic astrology with Peak Life and its effects on home and mother.
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
