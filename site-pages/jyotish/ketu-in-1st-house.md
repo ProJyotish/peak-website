@@ -4,6 +4,8 @@ seo_title: "Ketu in the 1st House: Effects, Traits & Remedies (Vedic Astrology) 
 eyebrow: Ketu
 description: "Discover the effects of Ketu in the 1st house (Tanu Bhava) in Vedic astrology with Peak Life, including its influence on personality and health."
 index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/ketu-in-1st-house#faq","url":"https://peaklife.me/jyotish/ketu-in-1st-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Ketu in the 1st house good or bad?","acceptedAnswer":{"@type":"Answer","text":"Difficult by classical standard: the verse gives no reversal clause, and names familial discord, health trouble, and marital anxiety as standing conditions rather than risks."}},{"@type":"Question","name":"Does Ketu in the 1st house affect health?","acceptedAnswer":{"@type":"Answer","text":"Yes, specifically through Vata (wind) imbalance, described as chronic bodily pain."}},{"@type":"Question","name":"Does Ketu in the 1st house affect marriage?","acceptedAnswer":{"@type":"Answer","text":"Yes, the Chamatkara Chintaamani names ongoing preoccupation and anxiety about the spouse directly."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
