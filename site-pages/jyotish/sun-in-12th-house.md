@@ -4,6 +4,8 @@ seo_title: "Sun in the 12th House: Effects, Traits & Remedies (Vedic Astrology) 
 eyebrow: Sun
 description: "Understand Sun in the 12th house (Vyaya Bhava) in Vedic astrology with Peak Life, including its influence on loss and spirituality."
 index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/sun-in-12th-house#faq","url":"https://peaklife.me/jyotish/sun-in-12th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Sun in the 12th house good or bad?","acceptedAnswer":{"@type":"Answer","text":"Both, genuinely: real victory in direct conflict, alongside real loss to health, status, and stability, described in the text as a \"victorious sufferer.\""}},{"@type":"Question","name":"Does Sun in the 12th house affect the eyes?","acceptedAnswer":{"@type":"Answer","text":"Yes, specifically the left eye (Netra-dosha), since the 12th house governs the left eye and the 2nd governs the right."}},{"@type":"Question","name":"Does Sun in the 12th house cause financial loss?","acceptedAnswer":{"@type":"Answer","text":"Yes, in two specific ways: status attained and then dissolved (Sthitirlabdhayā liyate), and loss while traveling (Hanir-adhva-pradeshe)."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
