@@ -1,9 +1,9 @@
 ---
-seo_title: 'Mars in the 3rd House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: mars in 3rd house
 title: Effects of Mars in the 3rd House
+seo_title: "Mars in the 3rd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Mars
-description: 'Learn about Mars in the 3rd house (Sahaja Bhava) in Vedic astrology with Peak Life, including its influence on courage and siblings.'
+description: "Learn about Mars in the 3rd house (Sahaja Bhava) in Vedic astrology with Peak Life, including its influence on courage and siblings."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
