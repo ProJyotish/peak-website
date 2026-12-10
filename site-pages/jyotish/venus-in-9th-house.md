@@ -1,9 +1,9 @@
 ---
-title: "Effects of Venus in the 9th House"
+title: Effects of Venus in the 9th House
+seo_title: "Venus in the 9th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Venus
-description: "Venus in the 9th house effects on fortune, dharma, and family, drawn from Chamatkara Chintamani, Bhavartha Ratnakara, and Phaladeepika: one of the cleanest placements in Jyotish."
-seo_title: "Venus in the 9th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "venus in 9th house"
+description: "Discover Venus in the 9th house (Dharma Bhava) in Vedic astrology with Peak Life, including its effects on fortune and dharma."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
