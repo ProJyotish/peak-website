@@ -4,6 +4,8 @@ seo_title: "Gemini Ascendant (Mithuna Lagna): Personality, Traits & Characterist
 eyebrow: Ascendant
 description: "Learn about Gemini ascendant (Mithuna Lagna) in Vedic astrology with Peak Life, exploring Mercury's influence, personality, health and yogas from Brihat Jataka."
 index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/gemini-ascendant#faq","url":"https://peaklife.me/jyotish/gemini-ascendant","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"What are the defining personality traits of a Gemini ascendant?","acceptedAnswer":{"@type":"Answer","text":"A Gemini ascendant is intellectually sharp and articulate, ruled by Mercury, but carries a genuine internal tension between sensory pleasure and spiritual contemplation."}},{"@type":"Question","name":"Is the Moon a good placement for a Gemini ascendant?","acceptedAnswer":{"@type":"Answer","text":"Generally no. The Moon in the first house is considered inauspicious for wealth here, neutralizing other Dhana Yogas, unless the Moon's own sign placement is something other than Taurus."}},{"@type":"Question","name":"What happens during Jupiter dasha for a Gemini ascendant?","acceptedAnswer":{"@type":"Answer","text":"When Moon and Venus are in Libra with Jupiter and Mercury in Pisces, the Jupiter dasa triggers a powerful wealth-generating combination for the Gemini ascendant."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
