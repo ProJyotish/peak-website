@@ -1,9 +1,9 @@
 ---
-seo_title: 'Jupiter in the 3rd House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: jupiter in 3rd house
 title: Effects of Jupiter in the 3rd House
+seo_title: "Jupiter in the 3rd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Jupiter
-description: 'Learn about Jupiter in the 3rd house (Sahaja Bhava) in Vedic astrology with Peak Life, including its influence on courage and siblings.'
+description: "Learn about Jupiter in the 3rd house (Sahaja Bhava) in Vedic astrology with Peak Life, including its influence on courage and siblings."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
