@@ -4,6 +4,8 @@ seo_title: "Virgo Ascendant (Kanya Lagna): Personality Traits & Characteristics 
 eyebrow: Ascendant
 description: "Explore Virgo ascendant (Kanya Lagna) in Vedic astrology with Peak Life, covering Mercury's influence, personality, health and yogas from Brihat Jataka."
 index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/virgo-ascendant#faq","url":"https://peaklife.me/jyotish/virgo-ascendant","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"What are the personality traits of a Virgo ascendant?","acceptedAnswer":{"@type":"Answer","text":"A Virgo ascendant is intelligent, modest, and discriminating, ruled by Mercury, with a body marked by a distinctive golden luster and a mind drawn toward both craft and healing."}},{"@type":"Question","name":"Is the Moon a good placement for a Virgo ascendant?","acceptedAnswer":{"@type":"Answer","text":"Yes, unusually so. For Virgo specifically, the Moon in the first house makes the native very fortunate, since it is only excluded from that general rule for Taurus."}},{"@type":"Question","name":"What professions suit a Virgo ascendant according to Jyotish?","acceptedAnswer":{"@type":"Answer","text":"The classical texts repeatedly point to scribing and writing, medicine and healing, and the mechanical and constructive arts as natural fits for the Virgo ascendant."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
