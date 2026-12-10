@@ -4,6 +4,8 @@ seo_title: "Sun in the 9th House: Effects, Traits & Remedies (Vedic Astrology) |
 eyebrow: Sun
 description: "Discover Sun in the 9th house (Dharma Bhava) in Vedic astrology with Peak Life, including its effects on fortune and dharma."
 index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/sun-in-9th-house#faq","url":"https://peaklife.me/jyotish/sun-in-9th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Sun in the 9th house good for luck and fortune?","acceptedAnswer":{"@type":"Answer","text":"Yes, real eminence and status follow, but the text is equally direct that inner peace and sibling closeness pay for it."}},{"@type":"Question","name":"Does Sun in the 9th house force spiritual practice?","acceptedAnswer":{"@type":"Answer","text":"Yes, Tapashcharya Anichchhaya-api names involuntary austerity, discipline performed out of obligation rather than desire."}},{"@type":"Question","name":"Does Sun in the 9th house affect siblings?","acceptedAnswer":{"@type":"Answer","text":"Yes, Sodara Tapyate names direct strain on the fraternal bond from the same solar heat that builds the native's career."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
