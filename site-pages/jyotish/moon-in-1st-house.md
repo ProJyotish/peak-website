@@ -1,9 +1,11 @@
 ---
-target_keyword: moon in 1st house
 title: Effects of Moon in the 1st House
-seo_title: 'Moon in the 1st House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Moon in the 1st House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Moon
-description: 'Discover the effects of Moon in the 1st house (Tanu Bhava) in Vedic astrology with Peak Life, including its influence on personality and health.'
+description: "Discover the effects of Moon in the 1st house (Tanu Bhava) in Vedic astrology with Peak Life, including its influence on personality and health."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/moon-in-1st-house#faq","url":"https://peaklife.me/jyotish/moon-in-1st-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Moon in the 1st house good or bad?","acceptedAnswer":{"@type":"Answer","text":"Neither outright. It reliably gives beauty and vitality, but wealth depends heavily on the Moon's strength and sign."}},{"@type":"Question","name":"Does Moon in the 1st house affect wealth?","acceptedAnswer":{"@type":"Answer","text":"Yes. A strong Moon is called a \"lord of wealth,\" but the same placement can obstruct other Dhana Yogas in the chart."}},{"@type":"Question","name":"Is Moon exalted in the 1st house good?","acceptedAnswer":{"@type":"Answer","text":"Not according to the Bhavartha Ratnakara, which names every sign except Taurus as the fortunate version of this placement."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
