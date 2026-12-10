@@ -1,9 +1,11 @@
 ---
-target_keyword: rahu in 2nd house
 title: Effects of Rahu in the 2nd House
-seo_title: 'Rahu in the 2nd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Rahu in the 2nd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Rahu
 description: Explore Rahu in the 2nd house (Dhana Bhava) in Vedic astrology with Peak Life to understand its effects on wealth and speech.
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/rahu-in-2nd-house#faq","url":"https://peaklife.me/jyotish/rahu-in-2nd-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Rahu in the 2nd house good for wealth?","acceptedAnswer":{"@type":"Answer","text":"Not straightforwardly. It can bring the status of a \"guardian of wealth,\" but the text warns of dependency and manipulation from low-minded associates rather than clean, independent ownership."}},{"@type":"Question","name":"Does Rahu in the 2nd house affect speech?","acceptedAnswer":{"@type":"Answer","text":"Yes, the text names a chronic pull toward false, deceptive speech delivered with unusual fearlessness."}},{"@type":"Question","name":"Is Rahu in the 2nd house bad for family relationships?","acceptedAnswer":{"@type":"Answer","text":"The classical text is direct about it: family standing and harmony are described as destroyed or dysfunctional under this placement."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
