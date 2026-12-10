@@ -1,9 +1,11 @@
 ---
-target_keyword: saturn in 12th house
 title: Effects of Saturn in the 12th House
-seo_title: 'Saturn in the 12th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Saturn in the 12th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Saturn
-description: 'Understand Saturn in the 12th house (Vyaya Bhava) in Vedic astrology with Peak Life, including its influence on loss and spirituality.'
+description: "Understand Saturn in the 12th house (Vyaya Bhava) in Vedic astrology with Peak Life, including its influence on loss and spirituality."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/saturn-in-12th-house#faq","url":"https://peaklife.me/jyotish/saturn-in-12th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Saturn in the 12th house bad for domestic happiness?","acceptedAnswer":{"@type":"Answer","text":"Yes, specifically. The text describes satisfaction confined to environments outside the home, with none available within it."}},{"@type":"Question","name":"Can Saturn in the 12th house be a good placement?","acceptedAnswer":{"@type":"Answer","text":"Yes, under one specific condition: when Saturn also rules the ascendant, the reading reverses into strength against enemies and real spiritual standing."}},{"@type":"Question","name":"Does Saturn in the 12th house affect eyesight?","acceptedAnswer":{"@type":"Answer","text":"Yes. Weak or dull eyesight is named directly in the classical verse and recurs as a documented health trend for this placement."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
