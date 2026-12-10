@@ -1,9 +1,9 @@
 ---
 title: "Taurus Ascendant: Personality and Traits"
-eyebrow: Ascendant
-description: "Taurus ascendant traits and temperament from Brihat Jataka, Chamatkara Chintamani, and Bhavartha Ratnakara: Venus rulership, the Moon exception, and Saturn as yogakaraka."
 seo_title: "Taurus Ascendant (Vrishabha Lagna): Personality, Traits & Characteristics"
-target_keyword: "taurus ascendant traits"
+eyebrow: Ascendant
+description: "Discover Taurus ascendant (Vrishabha Lagna) in Vedic astrology with Peak Life, including Venus' influence, personality, health and yogas from Brihat Jataka."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
