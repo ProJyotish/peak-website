@@ -1,9 +1,9 @@
 ---
-seo_title: 'Ketu in the 2nd House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: ketu in 2nd house
 title: Effects of Ketu in the 2nd House
+seo_title: "Ketu in the 2nd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Ketu
 description: Explore Ketu in the 2nd house (Dhana Bhava) in Vedic astrology with Peak Life to understand its effects on wealth and speech.
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
