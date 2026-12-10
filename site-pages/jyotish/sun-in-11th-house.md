@@ -4,6 +4,8 @@ seo_title: "Sun in the 11th House: Effects, Traits & Remedies (Vedic Astrology) 
 eyebrow: Sun
 description: "Learn about Sun in the 11th house (Labha Bhava) in Vedic astrology with Peak Life, covering its effects on gains and income."
 index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/sun-in-11th-house#faq","url":"https://peaklife.me/jyotish/sun-in-11th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Sun in the 11th house good for wealth and gains?","acceptedAnswer":{"@type":"Answer","text":"Yes, this is one of the Sun's strongest material placements: real institutional authority and income tied to the state or high office."}},{"@type":"Question","name":"Does Sun in the 11th house affect children?","acceptedAnswer":{"@type":"Answer","text":"Yes, the text traces this directly to the Sun's seventh aspect landing on the 5th house of children, causing distress described as Duhkham-angodbhavanam."}},{"@type":"Question","name":"Why is a malefic planet good in the 11th house?","acceptedAnswer":{"@type":"Answer","text":"Because the 11th is an Upachaya house, where a malefic's harshness burns through obstacles to gain instead of damaging personal life, unlike its effect from a Kendra or Trikona."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
