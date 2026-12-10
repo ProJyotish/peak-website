@@ -1,9 +1,11 @@
 ---
-target_keyword: moon in 12th house
 title: Effects of Moon in the 12th House
-seo_title: 'Moon in the 12th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Moon in the 12th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Moon
-description: 'Understand Moon in the 12th house (Vyaya Bhava) in Vedic astrology with Peak Life, including its influence on loss and spirituality.'
+description: "Understand Moon in the 12th house (Vyaya Bhava) in Vedic astrology with Peak Life, including its influence on loss and spirituality."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/moon-in-12th-house#faq","url":"https://peaklife.me/jyotish/moon-in-12th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Moon in the 12th house good or bad?","acceptedAnswer":{"@type":"Answer","text":"Difficult. The texts name concrete hardship directly and do not offer a softened remedy in its place."}},{"@type":"Question","name":"Does Moon in the 12th house affect marriage?","acceptedAnswer":{"@type":"Answer","text":"Yes, specifically naming diminished affection with the spouse, a real thinning of warmth rather than an absent bond."}},{"@type":"Question","name":"Does Moon in the 12th house affect health?","acceptedAnswer":{"@type":"Answer","text":"Yes, particularly the eyes, with anxiety-driven bodily pain named as a direct, stated consequence."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
