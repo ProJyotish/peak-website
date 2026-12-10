@@ -1,9 +1,9 @@
 ---
-title: "Effects of Saturn in the 6th House"
+title: Effects of Saturn in the 6th House
+seo_title: "Saturn in the 6th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Saturn
-description: "Saturn in the 6th house (Shatru Bhava) effects on enemies, health, and disputes, drawn from Chamatkara Chintaamani, Brihat Jataka, and Bhavartha Ratnakara."
-seo_title: "Saturn in the 6th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "saturn in 6th house"
+description: Explore Saturn in the 6th house (Shatru Bhava) in Vedic astrology with Peak Life to understand its effects on enemies and health.
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
