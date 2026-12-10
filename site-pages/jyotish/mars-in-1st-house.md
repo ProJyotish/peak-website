@@ -1,9 +1,9 @@
 ---
-seo_title: 'Mars in the 1st House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: mars in 1st house
 title: Effects of Mars in the 1st House
+seo_title: "Mars in the 1st House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Mars
-description: 'Discover the effects of Mars in the 1st house (Tanu Bhava) in Vedic astrology with Peak Life, including its influence on personality and health.'
+description: "Discover the effects of Mars in the 1st house (Tanu Bhava) in Vedic astrology with Peak Life, including its influence on personality and health."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
