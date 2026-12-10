@@ -1,9 +1,9 @@
 ---
-title: "Effects of Saturn in the 9th House"
+title: Effects of Saturn in the 9th House
+seo_title: "Saturn in the 9th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Saturn
-description: "Saturn in the 9th house (Dharma Sthana) effects on intellect, conduct, and spiritual life, drawn from Chamatkara Chintaamani, with the Brihat Jataka and Brihat Samhita for context."
-seo_title: "Saturn in the 9th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "saturn in 9th house"
+description: "Discover Saturn in the 9th house (Dharma Bhava) in Vedic astrology with Peak Life, including its effects on fortune and dharma."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
