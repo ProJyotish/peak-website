@@ -1,9 +1,9 @@
 ---
 title: "Sagittarius Ascendant: Personality and Traits"
+seo_title: "Sagittarius Ascendant (Dhanu Lagna): Personality Traits & Characteristics | Peak Life"
 eyebrow: Ascendant
-description: "Sagittarius ascendant traits from Brihat Jataka, Chamatkara Chintamani, and Bhavartha Ratnakara: Jupiter rulership, temperament, planet-in-lagna effects, and dasha yogas."
-seo_title: "Sagittarius Ascendant (Dhanu Lagna): Personality, Traits & Characteristics"
-target_keyword: "sagittarius ascendant traits"
+description: "Explore Sagittarius ascendant (Dhanu Lagna) in Vedic astrology with Peak Life, covering Jupiter's influence, personality, health and yogas from Brihat Jataka."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
