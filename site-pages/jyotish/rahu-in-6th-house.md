@@ -1,9 +1,11 @@
 ---
-target_keyword: rahu in 6th house
 title: Effects of Rahu in the 6th House
-seo_title: 'Rahu in the 6th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Rahu in the 6th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Rahu
 description: Explore Rahu in the 6th house (Shatru Bhava) in Vedic astrology with Peak Life to understand its effects on enemies and health.
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/rahu-in-6th-house#faq","url":"https://peaklife.me/jyotish/rahu-in-6th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Rahu in the 6th house a good placement?","acceptedAnswer":{"@type":"Answer","text":"Yes, it is one of the classically favorable placements for Rahu, associated with an unmatched steadiness of mind and real success against enemies."}},{"@type":"Question","name":"Does Rahu in the 6th house bring wealth?","acceptedAnswer":{"@type":"Answer","text":"Yes, the text promises Dhanam directly, produced through strategic intellect rather than luck, as competitors are overcome."}},{"@type":"Question","name":"When do the effects of Rahu in the 6th house fruit?","acceptedAnswer":{"@type":"Answer","text":"Primarily during the Rahu Dasa, per the Brihat Parashara Hora Shastra, with a separate pilgrimage yoga during the Mars and Rahu Dasas if Rahu sits in Pisces."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
