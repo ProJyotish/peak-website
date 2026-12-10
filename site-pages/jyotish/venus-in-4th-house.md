@@ -1,9 +1,9 @@
 ---
-title: "Effects of Venus in the 4th House"
+title: Effects of Venus in the 4th House
+seo_title: "Venus in the 4th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Venus
-description: "Venus in the 4th house effects on home, mother, and status, drawn from Chamatkara Chintamani and Brihat Jataka: status independent of public opinion, tribute-filled prosperity."
-seo_title: "Venus in the 4th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "venus in 4th house"
+description: Understand Venus in the 4th house (Chaturtha Bhava) in Vedic astrology with Peak Life and its effects on home and mother.
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
