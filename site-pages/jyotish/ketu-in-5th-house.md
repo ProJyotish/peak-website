@@ -4,6 +4,8 @@ seo_title: "Ketu in the 5th House: Effects, Traits & Remedies (Vedic Astrology) 
 eyebrow: Ketu
 description: "Discover Ketu in the 5th house (Putra Bhava) in Vedic astrology with Peak Life, covering its influence on children and intellect."
 index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/ketu-in-5th-house#faq","url":"https://peaklife.me/jyotish/ketu-in-5th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Does Ketu in the 5th house affect having children?","acceptedAnswer":{"@type":"Answer","text":"Yes, the verse states svalpa-putrah, few children, directly."}},{"@type":"Question","name":"Why does Ketu in the 5th house cause self-doubt?","acceptedAnswer":{"@type":"Answer","text":"Because a headless, detached planet sits in the house that governs the discriminating intellect (Buddhi), producing constant, rather than occasional, distress about one's own thinking."}},{"@type":"Question","name":"Is Ketu in the 5th house good for career?","acceptedAnswer":{"@type":"Answer","text":"It grants real valor and strength, but the verse frames this as strength spent in a subordinate role rather than independent authority."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
