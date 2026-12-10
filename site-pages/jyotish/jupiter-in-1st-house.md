@@ -1,9 +1,9 @@
 ---
-seo_title: 'Jupiter in the 1st House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: jupiter in 1st house
 title: Effects of Jupiter in the 1st House
+seo_title: "Jupiter in the 1st House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Jupiter
-description: 'Discover the effects of Jupiter in the 1st house (Tanu Bhava) in Vedic astrology with Peak Life, including its influence on personality and health.'
+description: "Discover the effects of Jupiter in the 1st house (Tanu Bhava) in Vedic astrology with Peak Life, including its influence on personality and health."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
