@@ -4,6 +4,8 @@ seo_title: "Sun in the 2nd House: Effects, Traits & Remedies (Vedic Astrology) |
 eyebrow: Sun
 description: Explore Sun in the 2nd house (Dhana Bhava) in Vedic astrology with Peak Life to understand its effects on wealth and speech.
 index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/sun-in-2nd-house#faq","url":"https://peaklife.me/jyotish/sun-in-2nd-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Sun in the 2nd house good for wealth?","acceptedAnswer":{"@type":"Answer","text":"Yes, the native is called bhagya-adhika, exceptionally fortunate, but the fortune is providential, not the result of chasing profit directly."}},{"@type":"Question","name":"Does Sun in the 2nd house cause marriage problems?","acceptedAnswer":{"@type":"Answer","text":"The text names domestic strife specifically through the spouse (Jaya), so yes, this placement carries a real cost at home."}},{"@type":"Question","name":"Why does direct profit-seeking fail with Sun in the 2nd house?","acceptedAnswer":{"@type":"Answer","text":"The verse calls actions taken purely for labha (mercantile gain) nishphala, fruitless, because this Sun delivers wealth as a byproduct of right conduct, not as a reward for hustle."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
