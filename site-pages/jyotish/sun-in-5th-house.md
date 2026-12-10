@@ -1,9 +1,9 @@
 ---
-title: "Effects of Sun in the 5th House"
+title: Effects of Sun in the 5th House
+seo_title: "Sun in the 5th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Sun
-description: "Sun in the 5th house (Suta-sthana) effects on intelligence, children, ethics, and health, drawn from the classical Jyotish text Chamatkara Chintaamani."
-seo_title: "Sun in the 5th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "sun in 5th house"
+description: "Discover Sun in the 5th house (Putra Bhava) in Vedic astrology with Peak Life, covering its influence on children and intellect."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
