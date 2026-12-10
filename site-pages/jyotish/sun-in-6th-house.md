@@ -1,9 +1,9 @@
 ---
-title: "Effects of Sun in the 6th House"
+title: Effects of Sun in the 6th House
+seo_title: "Sun in the 6th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Sun
-description: "Sun in the 6th house (Ripusthana) effects on defeating enemies, money drains, and travel risk, from Chamatkara Chintamani, Brihat Samhita, and Brihat Jataka."
-seo_title: "Sun in the 6th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "sun in 6th house"
+description: Explore Sun in the 6th house (Shatru Bhava) in Vedic astrology with Peak Life to understand its effects on enemies and health.
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
