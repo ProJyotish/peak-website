@@ -1,9 +1,11 @@
 ---
-target_keyword: rahu in 8th house
 title: Effects of Rahu in the 8th House
-seo_title: 'Rahu in the 8th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Rahu in the 8th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Rahu
-description: 'Understand Rahu in the 8th house (Randhra Bhava) in Vedic astrology with Peak Life, covering its influence on longevity and health.'
+description: "Understand Rahu in the 8th house (Randhra Bhava) in Vedic astrology with Peak Life, covering its influence on longevity and health."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/rahu-in-8th-house#faq","url":"https://peaklife.me/jyotish/rahu-in-8th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Does Rahu in the 8th house shorten life span?","acceptedAnswer":{"@type":"Answer","text":"The classical texts name Alpayu, a compromised term of life, directly as one of the significations of this placement."}},{"@type":"Question","name":"Why does Rahu in the 8th house bring rise and fall rather than steady loss?","acceptedAnswer":{"@type":"Answer","text":"The Chamatkara Chintaamani describes a specific pattern of being honored by kings and scholars, then meeting a sudden fall (Bhramsha), rather than a flat decline."}},{"@type":"Question","name":"Does Rahu in the 8th house affect children?","acceptedAnswer":{"@type":"Answer","text":"Yes, the Phaladeepika associates this placement with having few children, limiting the continuation of the native's lineage."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
