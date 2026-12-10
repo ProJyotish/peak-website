@@ -1,9 +1,9 @@
 ---
-title: "Effects of Saturn in the 3rd House"
+target_keyword: saturn in 3rd house
+title: Effects of Saturn in the 3rd House
+seo_title: 'Saturn in the 3rd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
 eyebrow: Saturn
-description: "Saturn in the 3rd house (Sahaj Bhava) effects on courage, temperament, and siblings, drawn from Chamatkara Chintaamani, Brihat Jataka, and Phaladeepika."
-seo_title: "Saturn in the 3rd House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "saturn in 3rd house"
+description: 'Learn about Saturn in the 3rd house (Sahaja Bhava) in Vedic astrology with Peak Life, including its influence on courage and siblings.'
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
@@ -38,5 +38,6 @@ Because Saturn rules Capricorn and Aquarius, its placement in the 3rd carries th
 
 *Chamatkara Chintaamani* by Bhatta Narayana (Shani Phala, Verse 3) for the core psychological and outcome significations. *Brihat Jataka* by Varaha Mihira, Chapter 1, for Saturn's rulership of Capricorn and Aquarius. *Phaladeepika* by Mantreswara for the general principles governing *Upachaya* house results.
 
----
+***
+
 *Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*
