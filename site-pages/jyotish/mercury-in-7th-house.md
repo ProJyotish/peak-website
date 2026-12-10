@@ -4,6 +4,8 @@ seo_title: "Mercury in the 7th House: Effects, Traits & Remedies (Vedic Astrolog
 eyebrow: Mercury
 description: "Learn about Mercury in the 7th house (Kalatra Bhava) in Vedic astrology with Peak Life, including its effects on marriage and business."
 index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/mercury-in-7th-house#faq","url":"https://peaklife.me/jyotish/mercury-in-7th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Mercury in the 7th house good for marriage?","acceptedAnswer":{"@type":"Answer","text":"Yes, it favours a peaceful, communication-driven marriage with an intelligent, youthful spouse."}},{"@type":"Question","name":"Does Mercury in the 7th house affect physical vitality?","acceptedAnswer":{"@type":"Answer","text":"Yes, the texts name reduced vitality directly, tied to Mercury's neuter nature and its lack of directional strength in this house."}},{"@type":"Question","name":"Does Mercury in the 7th house bring great wealth?","acceptedAnswer":{"@type":"Answer","text":"No. It supports intellectual and commercial success, but the classical text names a real ceiling on accumulating major wealth."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
