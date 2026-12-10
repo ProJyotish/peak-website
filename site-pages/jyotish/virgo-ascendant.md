@@ -1,9 +1,9 @@
 ---
 title: "Virgo Ascendant: Personality and Traits"
+seo_title: "Virgo Ascendant (Kanya Lagna): Personality Traits & Characteristics | Peak Life"
 eyebrow: Ascendant
-description: "Virgo ascendant personality from Brihat Jataka, Chamatkara Chintamani, and Bhavartha Ratnakara: Mercury rulership, physical traits, professions, and wealth yogas."
-seo_title: "Virgo Ascendant (Kanya Lagna): Personality, Traits & Characteristics"
-target_keyword: "virgo ascendant traits"
+description: "Explore Virgo ascendant (Kanya Lagna) in Vedic astrology with Peak Life, covering Mercury's influence, personality, health and yogas from Brihat Jataka."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
