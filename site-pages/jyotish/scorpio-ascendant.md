@@ -1,9 +1,9 @@
 ---
 title: "Scorpio Ascendant: Personality and Traits"
+seo_title: "Scorpio Ascendant (Vrischika Lagna): Personality Traits & Characteristics | Peak Life"
 eyebrow: Ascendant
-description: "Scorpio ascendant personality from Brihat Jataka, Chamatkara Chintamani, and Bhavartha Ratnakara: Mars rulership, temperament, health tendencies, and wealth yogas."
-seo_title: "Scorpio Ascendant (Vrischika Lagna): Personality, Traits & Characteristics"
-target_keyword: "scorpio ascendant traits"
+description: "Understand Scorpio ascendant (Vrishchika Lagna) in Vedic astrology with Peak Life, exploring Mars' influence, personality, health and yogas from Brihat Jataka."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
