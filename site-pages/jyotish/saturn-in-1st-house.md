@@ -1,9 +1,9 @@
 ---
-title: "Effects of Saturn in the 1st House"
+target_keyword: saturn in 1st house
+title: Effects of Saturn in the 1st House
+seo_title: 'Saturn in the 1st House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
 eyebrow: Saturn
-description: "Saturn in the 1st house (Tanu Bhava) effects on personality, wealth, health, and dignity in Capricorn, drawn from Chamatkara Chintaamani, Brihat Jataka, Bhavartha Ratnakara, and Phaladeepika."
-seo_title: "Saturn in the 1st House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "saturn in 1st house"
+description: 'Discover the effects of Saturn in the 1st house (Tanu Bhava) in Vedic astrology with Peak Life, including its influence on personality and health.'
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
@@ -38,5 +38,6 @@ Saturn rules Capricorn, and its presence there in the *Lagna* is dignified rathe
 
 *Chamatkara Chintaamani* (Bhatta Narayana), Shani in the 1st House, Verse 1. *Brihat Jataka* (Varahamihira), Chapter 1, Verse 6 for Saturn's rulership of Capricorn and Aquarius, and Verse 10 for day/night strength. *Bhavartha Ratnakara*, Chapter 12, Verse 11, for the Capricorn river-dip combination. *Phaladeepika* (Mantreswara), for the retrograde-as-exaltation principle.
 
----
+***
+
 *Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*
