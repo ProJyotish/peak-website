@@ -1,9 +1,9 @@
 ---
-seo_title: 'Ketu in the 11th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: ketu in 11th house
 title: Effects of Ketu in the 11th House
+seo_title: "Ketu in the 11th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Ketu
-description: 'Learn about Ketu in the 11th house (Labha Bhava) in Vedic astrology with Peak Life, covering its effects on gains and income.'
+description: "Learn about Ketu in the 11th house (Labha Bhava) in Vedic astrology with Peak Life, covering its effects on gains and income."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
