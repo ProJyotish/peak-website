@@ -1,9 +1,11 @@
 ---
-target_keyword: rahu in 12th house
 title: Effects of Rahu in the 12th House
-seo_title: 'Rahu in the 12th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Rahu in the 12th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Rahu
-description: 'Understand Rahu in the 12th house (Vyaya Bhava) in Vedic astrology with Peak Life, including its influence on loss and spirituality.'
+description: "Understand Rahu in the 12th house (Vyaya Bhava) in Vedic astrology with Peak Life, including its influence on loss and spirituality."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/rahu-in-12th-house#faq","url":"https://peaklife.me/jyotish/rahu-in-12th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Does Rahu in the 12th house always mean poverty?","acceptedAnswer":{"@type":"Answer","text":"The text names Deenatam, real misery or chronic poverty, as a significant risk, but the same verse promises eventual fulfillment at the conclusion of the native's efforts."}},{"@type":"Question","name":"Why does success arrive late for Rahu in the 12th house?","acceptedAnswer":{"@type":"Answer","text":"The classical text frames the earlier hardship as a purification process: material ego burns away through Anarthatam and low company before Siddhim, fulfillment, is permitted."}},{"@type":"Question","name":"What health issue is linked to Rahu in the 12th house?","acceptedAnswer":{"@type":"Answer","text":"Parshva-shulam, acute pain in the sides and ribs, is named specifically in the classical text."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
