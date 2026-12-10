@@ -1,9 +1,9 @@
 ---
-seo_title: 'Mars in the 4th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: mars in 4th house
 title: Effects of Mars in the 4th House
+seo_title: "Mars in the 4th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Mars
 description: Understand Mars in the 4th house (Chaturtha Bhava) in Vedic astrology with Peak Life and its effects on home and mother.
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
