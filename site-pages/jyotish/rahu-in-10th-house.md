@@ -1,9 +1,11 @@
 ---
-target_keyword: rahu in 10th house
 title: Effects of Rahu in the 10th House
-seo_title: 'Rahu in the 10th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Rahu in the 10th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Rahu
 description: Explore Rahu in the 10th house (Karma Bhava) in Vedic astrology with Peak Life to understand its influence on career and status.
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/rahu-in-10th-house#faq","url":"https://peaklife.me/jyotish/rahu-in-10th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Rahu in the 10th house good for career?","acceptedAnswer":{"@type":"Answer","text":"Yes, in the classical sense of worldly achievement, since the 10th is an Upachaya house. The success arrives through unconventional or ruthless means rather than clean, traditional channels."}},{"@type":"Question","name":"Does Rahu in the 10th house affect sleep and peace of mind?","acceptedAnswer":{"@type":"Answer","text":"Yes, the text names sukham nadhishete directly, meaning the native finds no restful sleep even at high status."}},{"@type":"Question","name":"How does Rahu in the 10th house differ from the Moon in the 10th house?","acceptedAnswer":{"@type":"Answer","text":"The text contrasts the two directly: the Moon offers domestic and mental peace with royal favor, while Rahu offers status through ruthless action without that peace."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
