@@ -1,9 +1,11 @@
 ---
-target_keyword: rahu in 5th house
 title: Effects of Rahu in the 5th House
-seo_title: 'Rahu in the 5th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Rahu in the 5th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Rahu
-description: 'Discover Rahu in the 5th house (Putra Bhava) in Vedic astrology with Peak Life, covering its influence on children and intellect.'
+description: "Discover Rahu in the 5th house (Putra Bhava) in Vedic astrology with Peak Life, covering its influence on children and intellect."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/rahu-in-5th-house#faq","url":"https://peaklife.me/jyotish/rahu-in-5th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Does Rahu in the 5th house delay children?","acceptedAnswer":{"@type":"Answer","text":"The text does not describe a block, but it does describe children arriving alongside real anxiety and complication rather than straightforward joy."}},{"@type":"Question","name":"Why does Rahu in the 5th house cause worry about the spouse?","acceptedAnswer":{"@type":"Answer","text":"The classical text names the mental agitation of this placement, Chitta-tapah, as specifically caused by concern over the spouse or women, not a general anxiety."}},{"@type":"Question","name":"What kind of success does Rahu in the 5th house bring?","acceptedAnswer":{"@type":"Answer","text":"Success built through unseen, unconventional means, described in the text as Prapanchana achieved through methods that stay hidden from view."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
