@@ -1,9 +1,11 @@
 ---
-target_keyword: mercury in 8th house
 title: Effects of Mercury in the 8th House
-seo_title: 'Mercury in the 8th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Mercury in the 8th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Mercury
-description: 'Understand Mercury in the 8th house (Randhra Bhava) in Vedic astrology with Peak Life, covering its influence on longevity and health.'
+description: "Understand Mercury in the 8th house (Randhra Bhava) in Vedic astrology with Peak Life, covering its influence on longevity and health."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/mercury-in-8th-house#faq","url":"https://peaklife.me/jyotish/mercury-in-8th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Does Mercury in the 8th house shorten lifespan?","acceptedAnswer":{"@type":"Answer","text":"No, this specific verse promises the opposite: a near-full, hundred-year lifespan."}},{"@type":"Question","name":"Does Mercury in the 8th house bring fame abroad?","acceptedAnswer":{"@type":"Answer","text":"Yes, the text names fame that specifically extends into foreign lands."}},{"@type":"Question","name":"Is Mercury in the 8th house a difficult placement?","acceptedAnswer":{"@type":"Answer","text":"Not by this reading. The 8th house is usually feared, but the classical verse treats Mercury here as unusually favorable."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
