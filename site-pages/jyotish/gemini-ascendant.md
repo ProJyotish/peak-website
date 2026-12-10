@@ -1,9 +1,9 @@
 ---
 title: "Gemini Ascendant: Personality and Traits"
+seo_title: "Gemini Ascendant (Mithuna Lagna): Personality, Traits & Characteristics | Peak Life"
 eyebrow: Ascendant
-description: "Gemini ascendant traits from Brihat Jataka, Chamatkara Chintamani, and Bhavartha Ratnakara: Mercury rulership, intellect and speech, and dasha-specific wealth yogas."
-seo_title: "Gemini Ascendant (Mithuna Lagna): Personality, Traits & Characteristics"
-target_keyword: "gemini ascendant traits"
+description: "Learn about Gemini ascendant (Mithuna Lagna) in Vedic astrology with Peak Life, exploring Mercury's influence, personality, health and yogas from Brihat Jataka."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
