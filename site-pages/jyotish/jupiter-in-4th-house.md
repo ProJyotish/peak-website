@@ -1,9 +1,9 @@
 ---
-seo_title: 'Jupiter in the 4th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: jupiter in 4th house
 title: Effects of Jupiter in the 4th House
+seo_title: "Jupiter in the 4th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Jupiter
 description: Understand Jupiter in the 4th house (Chaturtha Bhava) in Vedic astrology with Peak Life and its effects on home and mother.
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
