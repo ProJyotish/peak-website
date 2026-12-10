@@ -1,9 +1,9 @@
 ---
-title: "Effects of Venus in the 11th House"
+title: Effects of Venus in the 11th House
+seo_title: "Venus in the 11th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Venus
-description: "Venus in the 11th house effects on gains, status, and wealth, drawn from Chamatkara Chintamani: beauty, virtue, fame, and honesty named together in a single classical verse."
-seo_title: "Venus in the 11th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "venus in 11th house"
+description: "Learn about Venus in the 11th house (Labha Bhava) in Vedic astrology with Peak Life, covering its effects on gains and income."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
