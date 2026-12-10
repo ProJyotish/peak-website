@@ -1,9 +1,9 @@
 ---
-seo_title: 'Mercury in the 12th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: mercury in 12th house
 title: Effects of Mercury in the 12th House
+seo_title: "Mercury in the 12th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Mercury
-description: 'Understand Mercury in the 12th house (Vyaya Bhava) in Vedic astrology with Peak Life, including its influence on loss and spirituality.'
+description: "Understand Mercury in the 12th house (Vyaya Bhava) in Vedic astrology with Peak Life, including its influence on loss and spirituality."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
