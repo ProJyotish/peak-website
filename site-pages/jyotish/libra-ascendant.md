@@ -1,9 +1,9 @@
 ---
 title: "Libra Ascendant: Personality and Traits"
+seo_title: "Libra Ascendant (Tula Lagna): Personality Traits & Characteristics | Peak Life"
 eyebrow: Ascendant
-description: "Libra ascendant traits from Brihat Jataka and Chamatkara Chintamani: planet-by-planet effects in the lagna, health tendencies, and Bhavartha Ratnakara wealth yogas."
-seo_title: "Libra Ascendant (Tula Lagna): Personality, Traits & Characteristics"
-target_keyword: "libra ascendant traits"
+description: "Learn about Libra ascendant (Tula Lagna) in Vedic astrology with Peak Life, including Venus' influence, personality, health and yogas from Brihat Jataka."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
