@@ -1,9 +1,9 @@
 ---
-title: "Effects of Venus in the 7th House"
+title: Effects of Venus in the 7th House
+seo_title: "Venus in the 7th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Venus
-description: "Venus in the 7th house effects on marriage, magnetism, and career, drawn from Chamatkara Chintamani and Bhavartha Ratnakara: a gem of a spouse and a life that will not sit still."
-seo_title: "Venus in the 7th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "venus in 7th house"
+description: "Learn about Venus in the 7th house (Kalatra Bhava) in Vedic astrology with Peak Life, including its effects on marriage and business."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
