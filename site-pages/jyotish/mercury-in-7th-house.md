@@ -1,9 +1,9 @@
 ---
-seo_title: 'Mercury in the 7th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: mercury in 7th house
 title: Effects of Mercury in the 7th House
+seo_title: "Mercury in the 7th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Mercury
-description: 'Learn about Mercury in the 7th house (Kalatra Bhava) in Vedic astrology with Peak Life, including its effects on marriage and business.'
+description: "Learn about Mercury in the 7th house (Kalatra Bhava) in Vedic astrology with Peak Life, including its effects on marriage and business."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
