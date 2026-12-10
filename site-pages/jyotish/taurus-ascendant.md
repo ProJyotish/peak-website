@@ -1,6 +1,6 @@
 ---
 title: "Taurus Ascendant: Personality and Traits"
-seo_title: "Taurus Ascendant (Vrishabha Lagna): Personality, Traits & Characteristics"
+seo_title: "Taurus Ascendant (Vrishabha Lagna): Personality Traits & Characteristics | Peak Life"
 eyebrow: Ascendant
 description: "Discover Taurus ascendant (Vrishabha Lagna) in Vedic astrology with Peak Life, including Venus' influence, personality, health and yogas from Brihat Jataka."
 index: true
