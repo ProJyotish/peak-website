@@ -1,9 +1,9 @@
 ---
-title: "Effects of Sun in the 2nd House"
+title: Effects of Sun in the 2nd House
+seo_title: "Sun in the 2nd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Sun
-description: "Sun in the 2nd house (Dhana Bhava) effects on wealth, family strife, and speech, drawn from classical Jyotish texts: Chamatkara Chintaamani, Brihat Jataka, and Brihat Samhita."
-seo_title: "Sun in the 2nd House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "sun in 2nd house"
+description: Explore Sun in the 2nd house (Dhana Bhava) in Vedic astrology with Peak Life to understand its effects on wealth and speech.
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
