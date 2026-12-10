@@ -1,9 +1,9 @@
 ---
-title: "Effects of Sun in the 4th House"
+title: Effects of Sun in the 4th House
+seo_title: "Sun in the 4th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Sun
-description: "Sun in the 4th house (Caturtha Bhava) effects on home, family conflict, foreign residence, and inner peace, drawn from the classical texts Chamatkara Chintamani and Brihat Jataka."
-seo_title: "Sun in the 4th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "sun in 4th house"
+description: Understand Sun in the 4th house (Chaturtha Bhava) in Vedic astrology with Peak Life and its effects on home and mother.
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
