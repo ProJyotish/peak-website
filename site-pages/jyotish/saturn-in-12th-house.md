@@ -1,9 +1,9 @@
 ---
-title: "Effects of Saturn in the 12th House"
+target_keyword: saturn in 12th house
+title: Effects of Saturn in the 12th House
+seo_title: 'Saturn in the 12th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
 eyebrow: Saturn
-description: "Saturn in the 12th house (Vyaya Bhava) effects on loss, temperament, and spiritual standing, drawn from Chamatkara Chintaamani, Brihat Jataka, Bhavartha Ratnakara, and Phaladeepika."
-seo_title: "Saturn in the 12th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "saturn in 12th house"
+description: 'Understand Saturn in the 12th house (Vyaya Bhava) in Vedic astrology with Peak Life, including its influence on loss and spirituality.'
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
@@ -38,5 +38,6 @@ The *Mandanetrah* risk to the eyes recurs as a documented trend rather than an i
 
 *Chamatkara Chintaamani*, Shani Section, Verse 12, for the personality traits, the public-versus-domestic split, and the *Lagnapa* exception. *Brihat Jataka*, Chapter 1, for Saturn's rulership of Capricorn and Aquarius and the 12th house's anatomical correspondence to the feet. *Bhavartha Ratnakara*, for the definition of *Vyaya Bhava* as the house of loss. *Phaladeepika*, Chapter 14, for the 12th house's association with chronic disease.
 
----
+***
+
 *Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*
