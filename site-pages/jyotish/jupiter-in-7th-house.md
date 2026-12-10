@@ -1,9 +1,9 @@
 ---
-seo_title: 'Jupiter in the 7th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: jupiter in 7th house
 title: Effects of Jupiter in the 7th House
+seo_title: "Jupiter in the 7th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Jupiter
-description: 'Learn about Jupiter in the 7th house (Kalatra Bhava) in Vedic astrology with Peak Life, including its effects on marriage and business.'
+description: "Learn about Jupiter in the 7th house (Kalatra Bhava) in Vedic astrology with Peak Life, including its effects on marriage and business."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
