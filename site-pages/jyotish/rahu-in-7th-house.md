@@ -1,9 +1,11 @@
 ---
-target_keyword: rahu in 7th house
 title: Effects of Rahu in the 7th House
-seo_title: 'Rahu in the 7th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Rahu in the 7th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Rahu
-description: 'Learn about Rahu in the 7th house (Kalatra Bhava) in Vedic astrology with Peak Life, including its effects on marriage and business.'
+description: "Learn about Rahu in the 7th house (Kalatra Bhava) in Vedic astrology with Peak Life, including its effects on marriage and business."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/rahu-in-7th-house#faq","url":"https://peaklife.me/jyotish/rahu-in-7th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Rahu in the 7th house bad for marriage?","acceptedAnswer":{"@type":"Answer","text":"The classical text is direct about it, naming destruction, separation, and public scandal as the primary marital risks of this placement."}},{"@type":"Question","name":"Does Rahu in the 7th house help against rivals?","acceptedAnswer":{"@type":"Answer","text":"Yes, because Rahu in the 7th places Ketu in the 1st, the text associates this axis with genuinely overcoming enemies, though it costs the native's own peace of mind."}},{"@type":"Question","name":"What health issues does Rahu in the 7th house point to?","acceptedAnswer":{"@type":"Answer","text":"The text names dhatu-paka (tissue decay affecting reproductive vitality) and chandra-mardi (fluid imbalance and psychological restlessness)."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
