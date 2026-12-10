@@ -1,9 +1,9 @@
 ---
-seo_title: 'Ketu in the 5th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: ketu in 5th house
 title: Effects of Ketu in the 5th House
+seo_title: "Ketu in the 5th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Ketu
-description: 'Discover Ketu in the 5th house (Putra Bhava) in Vedic astrology with Peak Life, covering its influence on children and intellect.'
+description: "Discover Ketu in the 5th house (Putra Bhava) in Vedic astrology with Peak Life, covering its influence on children and intellect."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
