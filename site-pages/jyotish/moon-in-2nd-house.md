@@ -1,9 +1,11 @@
 ---
-target_keyword: moon in 2nd house
 title: Effects of Moon in the 2nd House
-seo_title: 'Moon in the 2nd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Moon in the 2nd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Moon
 description: Explore Moon in the 2nd house (Dhana Bhava) in Vedic astrology with Peak Life to understand its effects on wealth and speech.
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/moon-in-2nd-house#faq","url":"https://peaklife.me/jyotish/moon-in-2nd-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Moon in the 2nd house good for wealth?","acceptedAnswer":{"@type":"Answer","text":"Generally yes, giving steady rather than dramatic gains, per Chamatkara Chintaamani."}},{"@type":"Question","name":"Does Moon in the 2nd house affect family relationships?","acceptedAnswer":{"@type":"Answer","text":"Yes, the text names a specific weakness in the bond to one's own Kutumba (family unit), despite personal comfort being high."}},{"@type":"Question","name":"What is the Dhana Yoga for Moon in the 2nd house?","acceptedAnswer":{"@type":"Answer","text":"A Virgo (Kanya) Lagna-specific combination: Moon and Venus in Libra, Jupiter and Mercury in Pisces, fruiting in the Jupiter Dasha."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
