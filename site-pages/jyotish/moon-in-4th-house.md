@@ -1,9 +1,11 @@
 ---
-target_keyword: moon in 4th house
 title: Effects of Moon in the 4th House
-seo_title: 'Moon in the 4th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Moon in the 4th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Moon
 description: Understand Moon in the 4th house (Chaturtha Bhava) in Vedic astrology with Peak Life and its effects on home and mother.
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/moon-in-4th-house#faq","url":"https://peaklife.me/jyotish/moon-in-4th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Moon in the 4th house good or bad?","acceptedAnswer":{"@type":"Answer","text":"Good overall, but the text is explicit that its best results are delayed to later life, not present from the start."}},{"@type":"Question","name":"Does Moon in the 4th house affect health?","acceptedAnswer":{"@type":"Answer","text":"Yes. The 4th maps to the heart, so emotional contentment or distress tends to surface physically in that region."}},{"@type":"Question","name":"Does Moon in the 4th house bring career success?","acceptedAnswer":{"@type":"Answer","text":"Yes, specifically authority near the seat of power, described as permanent once it arrives."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
