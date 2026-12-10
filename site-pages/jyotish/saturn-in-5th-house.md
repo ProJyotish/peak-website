@@ -1,9 +1,9 @@
 ---
-title: "Effects of Saturn in the 5th House"
+title: Effects of Saturn in the 5th House
+seo_title: "Saturn in the 5th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Saturn
-description: "Saturn in the 5th house (Suta Bhava) effects on children, intellect, and fortune, drawn from Chamatkara Chintaamani, Brihat Jataka, and Bhavartha Ratnakara."
-seo_title: "Saturn in the 5th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "saturn in 5th house"
+description: "Discover Saturn in the 5th house (Putra Bhava) in Vedic astrology with Peak Life, covering its influence on children and intellect."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
