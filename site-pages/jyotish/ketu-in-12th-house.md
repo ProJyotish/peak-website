@@ -1,9 +1,9 @@
 ---
-seo_title: 'Ketu in the 12th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: ketu in 12th house
 title: Effects of Ketu in the 12th House
+seo_title: "Ketu in the 12th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Ketu
-description: 'Understand Ketu in the 12th house (Vyaya Bhava) in Vedic astrology with Peak Life, including its influence on loss and spirituality.'
+description: "Understand Ketu in the 12th house (Vyaya Bhava) in Vedic astrology with Peak Life, including its influence on loss and spirituality."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
