@@ -1,9 +1,11 @@
 ---
-target_keyword: saturn in 2nd house
 title: Effects of Saturn in the 2nd House
-seo_title: 'Saturn in the 2nd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Saturn in the 2nd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Saturn
 description: Explore Saturn in the 2nd house (Dhana Bhava) in Vedic astrology with Peak Life to understand its effects on wealth and speech.
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/saturn-in-2nd-house#faq","url":"https://peaklife.me/jyotish/saturn-in-2nd-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Saturn in the 2nd house bad for wealth?","acceptedAnswer":{"@type":"Answer","text":"Not bad exactly, but slow. Wealth arrives through labor and base metals rather than refinement, and can be restricted outright by the \"combinations for poverty\" the texts name."}},{"@type":"Question","name":"Does Saturn in the 2nd house affect speech?","acceptedAnswer":{"@type":"Answer","text":"Yes, directly. The classical text describes habitually bitter speech, even toward friends, rather than occasional bluntness."}},{"@type":"Question","name":"Does Saturn in the 2nd house cause family problems?","acceptedAnswer":{"@type":"Answer","text":"The texts state a specific deprivation of happiness from the family and a lack of domestic comfort, distinct from the speech and wealth effects."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
