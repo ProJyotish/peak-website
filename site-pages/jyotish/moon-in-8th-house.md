@@ -1,9 +1,11 @@
 ---
-target_keyword: moon in 8th house
 title: Effects of Moon in the 8th House
-seo_title: 'Moon in the 8th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Moon in the 8th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Moon
-description: 'Understand Moon in the 8th house (Randhra Bhava) in Vedic astrology with Peak Life, covering its influence on longevity and health.'
+description: "Understand Moon in the 8th house (Randhra Bhava) in Vedic astrology with Peak Life, covering its influence on longevity and health."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/moon-in-8th-house#faq","url":"https://peaklife.me/jyotish/moon-in-8th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Moon in the 8th house good or bad?","acceptedAnswer":{"@type":"Answer","text":"Difficult. The texts name it Kleshakrit, the cause of distress, though a productive channel through medicine and healing is also named."}},{"@type":"Question","name":"Does Moon in the 8th house affect health?","acceptedAnswer":{"@type":"Answer","text":"Yes, specifically chronic disease and water-related danger, though timing may be delayed until a later period of life."}},{"@type":"Question","name":"Does Moon in the 8th house suit medical careers?","acceptedAnswer":{"@type":"Answer","text":"Yes, directly. The text names domestic medical practice and the preparation of remedies as this placement's channel."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
