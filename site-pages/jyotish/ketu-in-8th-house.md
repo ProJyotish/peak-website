@@ -1,9 +1,9 @@
 ---
-seo_title: 'Ketu in the 8th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: ketu in 8th house
 title: Effects of Ketu in the 8th House
+seo_title: "Ketu in the 8th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Ketu
-description: 'Understand Ketu in the 8th house (Randhra Bhava) in Vedic astrology with Peak Life, covering its influence on longevity and health.'
+description: "Understand Ketu in the 8th house (Randhra Bhava) in Vedic astrology with Peak Life, covering its influence on longevity and health."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
