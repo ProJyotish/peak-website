@@ -4,6 +4,8 @@ seo_title: "Mercury in the 10th House: Effects, Traits & Remedies (Vedic Astrolo
 eyebrow: Mercury
 description: Explore Mercury in the 10th house (Karma Bhava) in Vedic astrology with Peak Life to understand its influence on career and status.
 index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/mercury-in-10th-house#faq","url":"https://peaklife.me/jyotish/mercury-in-10th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Mercury in the 10th house good for career?","acceptedAnswer":{"@type":"Answer","text":"Yes, it favours administration, scholarship, writing, and trade, built on measured speech rather than raw ambition."}},{"@type":"Question","name":"Does Mercury in the 10th house bring inherited wealth?","acceptedAnswer":{"@type":"Answer","text":"Yes, but actively managed and expanded, not passively received."}},{"@type":"Question","name":"How is Mercury in the 10th house different from the Sun or Moon there?","acceptedAnswer":{"@type":"Answer","text":"It reaches similar standing without the Sun's exhaustion and separation, or the Moon's focus on pleasure, favoring durable, ethics-based authority instead."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
