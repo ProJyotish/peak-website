@@ -4,6 +4,8 @@ seo_title: "Sun in the 10th House: Effects, Traits & Remedies (Vedic Astrology) 
 eyebrow: Sun
 description: Explore Sun in the 10th house (Karma Bhava) in Vedic astrology with Peak Life to understand its influence on career and status.
 index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/sun-in-10th-house#faq","url":"https://peaklife.me/jyotish/sun-in-10th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Sun in the 10th house good for career?","acceptedAnswer":{"@type":"Answer","text":"Yes, this is one of the strongest placements for the Sun: the classical texts converge on wealth, fame, and Rajatulya, king-equivalent status."}},{"@type":"Question","name":"Does Sun in the 10th house affect the mother?","acceptedAnswer":{"@type":"Answer","text":"Yes, the text names it directly as Yatanam, acute suffering, tied to the timing of the native's own professional rise."}},{"@type":"Question","name":"Does Sun in the 10th house cause isolation?","acceptedAnswer":{"@type":"Answer","text":"Yes, Viprayogah names separation from close friends and loved ones, a direct consequence of the mental fatigue of holding high office."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
