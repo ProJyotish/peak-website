@@ -4,6 +4,8 @@ seo_title: "Jupiter in the 3rd House: Effects, Traits & Remedies (Vedic Astrolog
 eyebrow: Jupiter
 description: "Learn about Jupiter in the 3rd house (Sahaja Bhava) in Vedic astrology with Peak Life, including its influence on courage and siblings."
 index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/jupiter-in-3rd-house#faq","url":"https://peaklife.me/jyotish/jupiter-in-3rd-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Jupiter in the 3rd house good or bad?","acceptedAnswer":{"@type":"Answer","text":"The classical texts call it explicitly \"Mixed\": genuine warmth with siblings and real writing talent, offset by a chronic sense of inferiority and wealth that lags behind the native's visible luck."}},{"@type":"Question","name":"Does Jupiter in the 3rd house affect friendships?","acceptedAnswer":{"@type":"Answer","text":"Yes, the texts draw a hard line between many superficial associates and very few true friends."}},{"@type":"Question","name":"Is Jupiter in the 3rd house good for writing careers?","acceptedAnswer":{"@type":"Answer","text":"Yes, Jupiter as Vachaspati (Lord of Speech) in the house of communication is directly linked to authorship, per the Phaladeepika."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
