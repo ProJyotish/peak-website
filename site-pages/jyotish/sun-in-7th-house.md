@@ -4,6 +4,8 @@ seo_title: "Sun in the 7th House: Effects, Traits & Remedies (Vedic Astrology) |
 eyebrow: Sun
 description: "Learn about Sun in the 7th house (Kalatra Bhava) in Vedic astrology with Peak Life, including its effects on marriage and business."
 index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/sun-in-7th-house#faq","url":"https://peaklife.me/jyotish/sun-in-7th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Sun in the 7th house bad for marriage?","acceptedAnswer":{"@type":"Answer","text":"The classical text is direct about it: Priya-tapanam names real hardship for the spouse, and Chinta names ongoing worry over the relationship."}},{"@type":"Question","name":"Why does Sun in the 7th house cause insomnia?","acceptedAnswer":{"@type":"Answer","text":"The text ties sleeplessness (na eti nidram) directly to a competitive mindset (pratispardhaya), a mind too occupied with rivalry to rest."}},{"@type":"Question","name":"Is Sun in the 7th house good for business?","acceptedAnswer":{"@type":"Answer","text":"Not for direct trade specifically: the text calls the returns from buying and selling tuccha-labdhih, meager, even with real effort."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
