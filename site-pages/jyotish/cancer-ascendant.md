@@ -1,9 +1,9 @@
 ---
-seo_title: 'Cancer Ascendant (Karka Lagna): Personality, Traits & Characteristics'
-target_keyword: cancer ascendant traits
-title: 'Cancer Ascendant: Personality and Traits'
+title: "Cancer Ascendant: Personality and Traits"
+seo_title: "Cancer Ascendant (Karka Lagna): Personality Traits & Characteristics | Peak Life"
 eyebrow: Ascendant
-description: 'Understand Cancer ascendant (Karka Lagna) in Vedic astrology with Peak Life, covering the Moon''s influence, personality, health and yogas from Brihat Jataka.'
+description: "Understand Cancer ascendant (Karka Lagna) in Vedic astrology with Peak Life, covering the Moon's influence, personality, health and yogas from Brihat Jataka."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
