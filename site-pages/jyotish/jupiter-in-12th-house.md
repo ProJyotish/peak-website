@@ -1,9 +1,9 @@
 ---
-seo_title: 'Jupiter in the 12th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: jupiter in 12th house
 title: Effects of Jupiter in the 12th House
+seo_title: "Jupiter in the 12th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Jupiter
-description: 'Understand Jupiter in the 12th house (Vyaya Bhava) in Vedic astrology with Peak Life, including its influence on loss and spirituality.'
+description: "Understand Jupiter in the 12th house (Vyaya Bhava) in Vedic astrology with Peak Life, including its influence on loss and spirituality."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
