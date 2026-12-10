@@ -1,9 +1,9 @@
 ---
-title: "Effects of Venus in the 6th House"
+title: Effects of Venus in the 6th House
+seo_title: "Venus in the 6th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Venus
-description: "Venus in the 6th house effects on enemies, health, and marriage, drawn from Chamatkara Chintamani, Brihat Jataka, and Phaladeepika: a benefic under strain in a difficult house."
-seo_title: "Venus in the 6th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "venus in 6th house"
+description: Explore Venus in the 6th house (Shatru Bhava) in Vedic astrology with Peak Life to understand its effects on enemies and health.
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
