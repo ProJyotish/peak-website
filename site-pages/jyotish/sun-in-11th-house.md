@@ -1,9 +1,9 @@
 ---
-title: "Effects of Sun in the 11th House"
+title: Effects of Sun in the 11th House
+seo_title: "Sun in the 11th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Sun
-description: "Sun in the 11th house (Ekadasha Bhava) effects on gains, authority, and distress to children, from Chamatkara Chintaamani, Phaladeepika, and Brihat Parashara Hora Shastra."
-seo_title: "Sun in the 11th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "sun in 11th house"
+description: "Learn about Sun in the 11th house (Labha Bhava) in Vedic astrology with Peak Life, covering its effects on gains and income."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
