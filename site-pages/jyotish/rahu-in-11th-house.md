@@ -1,9 +1,11 @@
 ---
-target_keyword: rahu in 11th house
 title: Effects of Rahu in the 11th House
-seo_title: 'Rahu in the 11th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Rahu in the 11th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Rahu
-description: 'Learn about Rahu in the 11th house (Labha Bhava) in Vedic astrology with Peak Life, covering its effects on gains and income.'
+description: "Learn about Rahu in the 11th house (Labha Bhava) in Vedic astrology with Peak Life, covering its effects on gains and income."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/rahu-in-11th-house#faq","url":"https://peaklife.me/jyotish/rahu-in-11th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Does Rahu in the 11th house bring foreign income or travel?","acceptedAnswer":{"@type":"Answer","text":"Yes, the classical text is explicit that the native \"always gains wealth from foreigners\" and treats going abroad as close to inevitable."}},{"@type":"Question","name":"Is Rahu in the 11th house good for family relationships?","acceptedAnswer":{"@type":"Answer","text":"It is mixed. Children bring genuine happiness under this placement, but dealings with wider kin are colored by a cunning, rogue-like streak the text names directly."}},{"@type":"Question","name":"What is the pilgrimage yoga for Rahu in the 11th house?","acceptedAnswer":{"@type":"Answer","text":"Rahu in Pisces with Saturn, Mercury, and Mars in Capricorn, producing holy dips in rivers like the Ganga during the Mars and Rahu Dasas."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
