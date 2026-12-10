@@ -1,9 +1,9 @@
 ---
-title: "Effects of Saturn in the 2nd House"
+target_keyword: saturn in 2nd house
+title: Effects of Saturn in the 2nd House
+seo_title: 'Saturn in the 2nd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
 eyebrow: Saturn
-description: "Saturn in the 2nd house (Dhana Bhava) effects on wealth, speech, and family happiness, drawn from Chamatkara Chintaamani, Brihat Jataka, and Bhavartha Ratnakara."
-seo_title: "Saturn in the 2nd House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "saturn in 2nd house"
+description: Explore Saturn in the 2nd house (Dhana Bhava) in Vedic astrology with Peak Life to understand its effects on wealth and speech.
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
@@ -34,5 +34,6 @@ The text is specific: the native "speaks bitter words even to a friend" (*samam 
 
 *Chamatkara Chintaamani*, Results of Saturn, Verses 1 and 2, for the wealth, speech, and family significations. *Brihat Jataka*, Chapter 1, Stanza 3, for the second house's anatomical correspondence to the face. *Bhavartha Ratnakara*, Chapter 2, for the combinations restricting liquid wealth.
 
----
+***
+
 *Written by Abhimanyu Singh Rana, trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light), founder of PeakLife.*
