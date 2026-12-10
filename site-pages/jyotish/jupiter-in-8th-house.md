@@ -1,9 +1,9 @@
 ---
-seo_title: 'Jupiter in the 8th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: jupiter in 8th house
 title: Effects of Jupiter in the 8th House
+seo_title: "Jupiter in the 8th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Jupiter
-description: 'Understand Jupiter in the 8th house (Randhra Bhava) in Vedic astrology with Peak Life, covering its influence on longevity and health.'
+description: "Understand Jupiter in the 8th house (Randhra Bhava) in Vedic astrology with Peak Life, covering its influence on longevity and health."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
