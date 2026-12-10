@@ -1,9 +1,9 @@
 ---
-seo_title: 'Ketu in the 1st House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: ketu in 1st house
 title: Effects of Ketu in the 1st House
+seo_title: "Ketu in the 1st House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Ketu
-description: 'Discover the effects of Ketu in the 1st house (Tanu Bhava) in Vedic astrology with Peak Life, including its influence on personality and health.'
+description: "Discover the effects of Ketu in the 1st house (Tanu Bhava) in Vedic astrology with Peak Life, including its influence on personality and health."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
