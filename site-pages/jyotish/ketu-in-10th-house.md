@@ -1,9 +1,9 @@
 ---
-seo_title: 'Ketu in the 10th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: ketu in 10th house
 title: Effects of Ketu in the 10th House
+seo_title: "Ketu in the 10th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Ketu
 description: Explore Ketu in the 10th house (Karma Bhava) in Vedic astrology with Peak Life to understand its influence on career and status.
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
