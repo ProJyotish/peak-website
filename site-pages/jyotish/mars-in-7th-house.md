@@ -4,6 +4,8 @@ seo_title: "Mars in the 7th House: Effects, Traits & Remedies (Vedic Astrology) 
 eyebrow: Mars
 description: "Learn about Mars in the 7th house (Kalatra Bhava) in Vedic astrology with Peak Life, including its effects on marriage and business."
 index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/mars-in-7th-house#faq","url":"https://peaklife.me/jyotish/mars-in-7th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Mars in the 7th house good or bad for marriage?","acceptedAnswer":{"@type":"Answer","text":"Poor by the text's own account. Dampatighnah names direct damage to the couple's harmony, with repeated setbacks rather than stability."}},{"@type":"Question","name":"Does Mars in the 7th house cause Mangal Dosha?","acceptedAnswer":{"@type":"Answer","text":"Yes, this is one of the classical Mangal Dosha houses, and the described effect (damage to the couple's harmony) matches the substance of the dosha even without the source using that exact term."}},{"@type":"Question","name":"Does Mars in the 7th house help in business?","acceptedAnswer":{"@type":"Answer","text":"Yes, it gives a real edge over competitors, though the struggle in trade itself never fully resolves."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
