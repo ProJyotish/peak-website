@@ -1,11 +1,10 @@
 ---
-seo_title: 'Venus in the 10th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: venus in 10th house
 title: Effects of Venus in the 10th House
+seo_title: "Venus in the 10th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Venus
-description: 'Venus in the 10th house effects on career, status, and public visibility, drawn from Chamatkara Chintamani, Phaladeepika, and Brihat Samhita: gold, honor, and daily friction.'
+description: Explore Venus in the 10th house (Karma Bhava) in Vedic astrology with Peak Life to understand its influence on career and status.
 index: true
-head: |-
+head: |
   venus
   10th house
   career
