@@ -1,9 +1,9 @@
 ---
-title: "Effects of Venus in the 2nd House"
+title: Effects of Venus in the 2nd House
+seo_title: "Venus in the 2nd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Venus
-description: "Venus in the 2nd house (Dhana Bhava) effects on face, speech, family wealth, and status, drawn from Chamatkara Chintamani, Brihat Jataka, and Bhavartha Ratnakara."
-seo_title: "Venus in the 2nd House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "venus in 2nd house"
+description: Explore Venus in the 2nd house (Dhana Bhava) in Vedic astrology with Peak Life to understand its effects on wealth and speech.
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
