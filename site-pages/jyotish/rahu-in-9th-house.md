@@ -1,9 +1,11 @@
 ---
-target_keyword: rahu in 9th house
 title: Effects of Rahu in the 9th House
-seo_title: 'Rahu in the 9th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Rahu in the 9th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Rahu
-description: 'Discover Rahu in the 9th house (Dharma Bhava) in Vedic astrology with Peak Life, including its effects on fortune and dharma.'
+description: "Discover Rahu in the 9th house (Dharma Bhava) in Vedic astrology with Peak Life, including its effects on fortune and dharma."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/rahu-in-9th-house#faq","url":"https://peaklife.me/jyotish/rahu-in-9th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Rahu in the 9th house good for dharma and fortune?","acceptedAnswer":{"@type":"Answer","text":"Yes, the classical text is explicit that this placement produces a genuinely wise, philosophically resolute character rather than the disruption Rahu usually brings."}},{"@type":"Question","name":"Does Rahu in the 9th house make someone a bad family member?","acceptedAnswer":{"@type":"Answer","text":"No, the opposite. The text names the native as a dedicated protector and sustainer of kin, unusual for a naturally separating planet."}},{"@type":"Question","name":"What kind of spirituality does Rahu in the 9th house bring?","acceptedAnswer":{"@type":"Answer","text":"A curiosity-driven, unconventional devotion, marked by a fondness for wonders and active kindness toward deities and holy pilgrimage sites rather than strict orthodoxy."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
