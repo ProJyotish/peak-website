@@ -1,9 +1,9 @@
 ---
-seo_title: 'Mercury in the 11th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: mercury in 11th house
 title: Effects of Mercury in the 11th House
+seo_title: "Mercury in the 11th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Mercury
-description: 'Learn about Mercury in the 11th house (Labha Bhava) in Vedic astrology with Peak Life, covering its effects on gains and income.'
+description: "Learn about Mercury in the 11th house (Labha Bhava) in Vedic astrology with Peak Life, covering its effects on gains and income."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
