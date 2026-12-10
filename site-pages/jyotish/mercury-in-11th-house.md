@@ -4,6 +4,8 @@ seo_title: "Mercury in the 11th House: Effects, Traits & Remedies (Vedic Astrolo
 eyebrow: Mercury
 description: "Learn about Mercury in the 11th house (Labha Bhava) in Vedic astrology with Peak Life, covering its effects on gains and income."
 index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/mercury-in-11th-house#faq","url":"https://peaklife.me/jyotish/mercury-in-11th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Does Mercury in the 11th house help pay off debt?","acceptedAnswer":{"@type":"Answer","text":"Yes, the text treats it as close to a precondition for fully liquidating debt and reaching Anrynyam, freedom from debt."}},{"@type":"Question","name":"Does Mercury in the 11th house make someone charming?","acceptedAnswer":{"@type":"Answer","text":"Yes, the charm here is described as intelligence itself, made externally visible through wit and social ease."}},{"@type":"Question","name":"Does Mercury in the 11th house lead to greed?","acceptedAnswer":{"@type":"Answer","text":"No, the opposite. It resolves toward Tyakta-trishna, contentment once material desire is genuinely satisfied."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
