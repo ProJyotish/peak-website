@@ -1,9 +1,9 @@
 ---
-title: "Effects of Sun in the 7th House"
+title: Effects of Sun in the 7th House
+seo_title: "Sun in the 7th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Sun
-description: "Sun in the 7th house (Saptamabhava) effects on marriage strain, insomnia, and trade, drawn from Chamatkara Chintamani, Brihat Samhita, Brihat Jataka, and Phaladeepika."
-seo_title: "Sun in the 7th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "sun in 7th house"
+description: "Learn about Sun in the 7th house (Kalatra Bhava) in Vedic astrology with Peak Life, including its effects on marriage and business."
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
