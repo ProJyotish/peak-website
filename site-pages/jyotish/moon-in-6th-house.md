@@ -1,9 +1,11 @@
 ---
-target_keyword: moon in 6th house
 title: Effects of Moon in the 6th House
-seo_title: 'Moon in the 6th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life'
+seo_title: "Moon in the 6th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Moon
 description: Explore Moon in the 6th house (Shatru Bhava) in Vedic astrology with Peak Life to understand its effects on enemies and health.
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/moon-in-6th-house#faq","url":"https://peaklife.me/jyotish/moon-in-6th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Moon in the 6th house good or bad?","acceptedAnswer":{"@type":"Answer","text":"Good for worldly power and victory over rivals, but the text is explicit that it costs the native inner peace."}},{"@type":"Question","name":"Does Moon in the 6th house affect health?","acceptedAnswer":{"@type":"Answer","text":"Yes, health here is tied directly to the native's ability to stay \"radiant\" under conflict."}},{"@type":"Question","name":"Does Moon in the 6th house bring victory over enemies?","acceptedAnswer":{"@type":"Answer","text":"Yes, repeatedly, per the term Bhuyo used in Chamatkara Chintaamani."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
