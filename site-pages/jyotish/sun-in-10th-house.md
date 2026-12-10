@@ -1,9 +1,9 @@
 ---
-title: "Effects of Sun in the 10th House"
+title: Effects of Sun in the 10th House
+seo_title: "Sun in the 10th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Sun
-description: "Sun in the 10th house (Karmasthana) effects on career authority, status, and maternal strain, from Chamatkara Chintaamani, Phaladeepika, and Bhavartha Ratnakara."
-seo_title: "Sun in the 10th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "sun in 10th house"
+description: Explore Sun in the 10th house (Karma Bhava) in Vedic astrology with Peak Life to understand its influence on career and status.
+index: true
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
