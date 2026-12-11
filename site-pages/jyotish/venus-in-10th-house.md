@@ -43,6 +43,10 @@ schema: |
           "availableLanguage": ["English"]
         },
         "sameAs": [
+          "https://www.instagram.com/peaklife.me/",
+          "https://www.linkedin.com/company/peaklife-me",
+          "https://play.google.com/store/apps/details?id=me.peaklife",
+          "https://apps.apple.com/us/app/peak-life-ai-vedic-astrology/id6770478473",
           "https://www.pinpointjyotish.com/"
         ]
       },
@@ -62,7 +66,11 @@ schema: |
         "alternateName": "Peak Life",
         "url": "https://peaklife.me/",
         "applicationCategory": "LifestyleApplication",
-        "operatingSystem": "Android, Web browser",
+        "operatingSystem": "Android, iOS, Web browser",
+        "installUrl": [
+          "https://play.google.com/store/apps/details?id=me.peaklife",
+          "https://apps.apple.com/us/app/peak-life-ai-vedic-astrology/id6770478473"
+        ],
         "description": "Peak is an AI astrology app built on Jyotisha (Vedic astrology). It brings your birth chart, current timing, questions and goals together to give daily guidance, instant answers and goal planning.",
         "image": "https://peaklife.me/home/og.png",
         "featureList": [

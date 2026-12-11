@@ -16,11 +16,11 @@ export const SITE = {
   address: "India",
   social: {
     linkedin: "https://www.linkedin.com/company/peaklife-me",
-    instagram: "https://www.instagram.com/peaklife_me/",
+    instagram: "https://www.instagram.com/peaklife.me/",
   },
   stores: {
     android: "https://play.google.com/store/apps/details?id=me.peaklife",
-    ios: null as string | null,
+    ios: "https://apps.apple.com/us/app/peak-life-ai-vedic-astrology/id6770478473",
     /** AppsFlyer OneLink template (long-link base, not a short link — short links drop their preset params when overridden). */
     onelink: "https://link.peaklife.me/28F6",
   },

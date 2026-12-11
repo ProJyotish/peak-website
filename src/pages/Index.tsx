@@ -6,7 +6,7 @@ import { StoreBadges } from "@/components/site/StoreBadges";
 import { SeoHead } from "@/components/site/SeoHead";
 import { HOME } from "@/lib/homeCopy";
 import { ROUTES } from "@/lib/routes";
-import { productSeoKeywords } from "@/lib/seo";
+import { peakJsonLd, productSeoKeywords } from "@/lib/seo";
 import { SITE } from "@/lib/site";
 import { androidLink, withUtm } from "@/lib/utm";
 import "@/styles/peak-home.css";
@@ -135,15 +135,7 @@ const Index = () => {
               acceptedAnswer: { "@type": "Answer", text: item.a },
             })),
           },
-          {
-            "@context": "https://schema.org",
-            "@type": "SoftwareApplication",
-            name: "Peak",
-            applicationCategory: "LifestyleApplication",
-            operatingSystem: "Android, Web",
-            url: SITE.peakUrl + "/",
-            publisher: { "@type": "Organization", name: SITE.legalName },
-          },
+          ...peakJsonLd(),
         ]}
       />
       <header className={navStuck ? "nav is-stuck" : "nav"}>

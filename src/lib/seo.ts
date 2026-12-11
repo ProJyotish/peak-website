@@ -50,3 +50,38 @@ export function keywordsToString(keywords: string[]): string {
 export function productSeoKeywords(...pageTerms: string[]): string[] {
   return [...PRODUCT_SEO_KEYWORDS, ...pageTerms];
 }
+
+const organizationId = `${SITE.peakUrl}/#organization`;
+
+/** Play, App Store, and PeakLife profiles. Social profiles sit beside the store links in `sameAs`. */
+export const SITE_SAME_AS = [
+  SITE.social.instagram,
+  SITE.social.linkedin,
+  SITE.stores.android,
+  SITE.stores.ios,
+] as const;
+
+/** Organization + SoftwareApplication JSON-LD for the marketing site. */
+export function peakJsonLd(): unknown[] {
+  return [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": organizationId,
+      name: SITE.name,
+      legalName: SITE.legalName,
+      url: `${SITE.peakUrl}/`,
+      sameAs: [...SITE_SAME_AS],
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      name: SITE.name,
+      applicationCategory: "LifestyleApplication",
+      operatingSystem: "Android, iOS, Web",
+      url: `${SITE.peakUrl}/`,
+      installUrl: [SITE.stores.android, SITE.stores.ios],
+      publisher: { "@id": organizationId },
+    },
+  ];
+}
