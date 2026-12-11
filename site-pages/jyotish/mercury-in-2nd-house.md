@@ -1,9 +1,11 @@
 ---
-seo_title: 'Mercury in the 2nd House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: mercury in 2nd house
 title: Effects of Mercury in the 2nd House
+seo_title: "Mercury in the 2nd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Mercury
 description: Explore Mercury in the 2nd house (Dhana Bhava) in Vedic astrology with Peak Life to understand its effects on wealth and speech.
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/mercury-in-2nd-house#faq","url":"https://peaklife.me/jyotish/mercury-in-2nd-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Does Mercury in the 2nd house give wealth?","acceptedAnswer":{"@type":"Answer","text":"Yes, but earned through trade, advisory work, or intellectual labor, not inheritance, and enjoyed strategically rather than hoarded."}},{"@type":"Question","name":"Does Mercury in the 2nd house affect siblings?","acceptedAnswer":{"@type":"Answer","text":"Yes, the text ties the native's domestic stability directly to a supportive relationship with younger siblings."}},{"@type":"Question","name":"When is Mercury in the 2nd house strongest?","acceptedAnswer":{"@type":"Answer","text":"Within specific degree ranges of the sign, 18 to 25 degrees in odd signs and 5 to 12 degrees in even signs, or in its own Navamsa."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

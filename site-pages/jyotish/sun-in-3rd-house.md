@@ -1,9 +1,11 @@
 ---
-title: "Effects of Sun in the 3rd House"
+title: Effects of Sun in the 3rd House
+seo_title: "Sun in the 3rd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Sun
-description: "Sun in the 3rd house (Tritiya Bhava) effects on courage, siblings, enemies, and pilgrimage, drawn from the classical Jyotish text Chamatkara Chintaamani."
-seo_title: "Sun in the 3rd House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "sun in 3rd house"
+description: "Learn about Sun in the 3rd house (Sahaja Bhava) in Vedic astrology with Peak Life, including its influence on courage and siblings."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/sun-in-3rd-house#faq","url":"https://peaklife.me/jyotish/sun-in-3rd-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Sun in the 3rd house good for career and authority?","acceptedAnswer":{"@type":"Answer","text":"Yes, this is one of the stronger placements for the Sun: it consistently supports subduing rivals and earning favor from those in power."}},{"@type":"Question","name":"Does Sun in the 3rd house affect siblings?","acceptedAnswer":{"@type":"Answer","text":"Yes, the text names sibling friction directly (Sodaraistapyate), even as the native's own standing rises."}},{"@type":"Question","name":"Does Sun in the 3rd house support spiritual practice?","acceptedAnswer":{"@type":"Answer","text":"Yes, it inclines the native toward pilgrimage and holy travel (Tirthachari) rather than idle wandering."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

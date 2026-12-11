@@ -1,9 +1,11 @@
 ---
-seo_title: 'Mercury in the 5th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: mercury in 5th house
 title: Effects of Mercury in the 5th House
+seo_title: "Mercury in the 5th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Mercury
-description: 'Discover Mercury in the 5th house (Putra Bhava) in Vedic astrology with Peak Life, covering its influence on children and intellect.'
+description: "Discover Mercury in the 5th house (Putra Bhava) in Vedic astrology with Peak Life, covering its influence on children and intellect."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/mercury-in-5th-house#faq","url":"https://peaklife.me/jyotish/mercury-in-5th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Does Mercury in the 5th house delay children?","acceptedAnswer":{"@type":"Answer","text":"The text suggests instability early in the reproductive window rather than a permanent block on progeny."}},{"@type":"Question","name":"Does Mercury in the 5th house make someone wealthy?","acceptedAnswer":{"@type":"Answer","text":"Yes, but through negotiation, counsel, and communication rather than inheritance or manual labor."}},{"@type":"Question","name":"What health issues does Mercury in the 5th house point to?","acceptedAnswer":{"@type":"Answer","text":"Digestive and internal disorders (Kroda-roga), tied to the belly and navel in the classical body mapping."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

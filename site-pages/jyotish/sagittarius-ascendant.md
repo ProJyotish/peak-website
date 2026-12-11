@@ -1,9 +1,11 @@
 ---
 title: "Sagittarius Ascendant: Personality and Traits"
+seo_title: "Sagittarius Ascendant (Dhanu Lagna): Personality Traits & Characteristics | Peak Life"
 eyebrow: Ascendant
-description: "Sagittarius ascendant traits from Brihat Jataka, Chamatkara Chintamani, and Bhavartha Ratnakara: Jupiter rulership, temperament, planet-in-lagna effects, and dasha yogas."
-seo_title: "Sagittarius Ascendant (Dhanu Lagna): Personality, Traits & Characteristics"
-target_keyword: "sagittarius ascendant traits"
+description: "Explore Sagittarius ascendant (Dhanu Lagna) in Vedic astrology with Peak Life, covering Jupiter's influence, personality, health and yogas from Brihat Jataka."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/sagittarius-ascendant#faq","url":"https://peaklife.me/jyotish/sagittarius-ascendant","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"What are the personality traits of a Sagittarius ascendant?","acceptedAnswer":{"@type":"Answer","text":"A Sagittarius ascendant is philosophical and scholarly, ruled by Jupiter, with a slow, hard-won path to success shaped by the sign's feet-first rising."}},{"@type":"Question","name":"Is the Moon a good placement for a Sagittarius ascendant?","acceptedAnswer":{"@type":"Answer","text":"No, despite the general rule elsewhere. For Dhanu specifically, the Moon in the first house is not auspicious and afflicts wealth combinations in the chart."}},{"@type":"Question","name":"Which dasha brings wealth for a Sagittarius ascendant?","acceptedAnswer":{"@type":"Answer","text":"The Venus dasa is named directly for wealth accumulation, and the Mercury and Jupiter dasas also turn fortunate under a Mars-Venus-Jupiter configuration."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

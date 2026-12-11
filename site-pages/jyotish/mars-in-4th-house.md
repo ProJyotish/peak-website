@@ -1,9 +1,11 @@
 ---
-seo_title: 'Mars in the 4th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: mars in 4th house
 title: Effects of Mars in the 4th House
+seo_title: "Mars in the 4th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Mars
 description: Understand Mars in the 4th house (Chaturtha Bhava) in Vedic astrology with Peak Life and its effects on home and mother.
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/mars-in-4th-house#faq","url":"https://peaklife.me/jyotish/mars-in-4th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Mars in the 4th house good or bad for home life?","acceptedAnswer":{"@type":"Answer","text":"Mixed. Material gains from property and authority are real, but domestic and social happiness are explicitly denied."}},{"@type":"Question","name":"Does Mars in the 4th house affect family relationships?","acceptedAnswer":{"@type":"Answer","text":"Yes, the text names Bandhu-viyoga, separation from kin, directly."}},{"@type":"Question","name":"Does Mars in the 4th house bring property or material gains?","acceptedAnswer":{"@type":"Answer","text":"Yes: land (Bhumi), fine clothing (Vastra), and favor from authority (Bhumipala-Kripa) are all named."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

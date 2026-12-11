@@ -1,9 +1,11 @@
 ---
-seo_title: 'Mars in the 6th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: mars in 6th house
 title: Effects of Mars in the 6th House
+seo_title: "Mars in the 6th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Mars
 description: Explore Mars in the 6th house (Shatru Bhava) in Vedic astrology with Peak Life to understand its effects on enemies and health.
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/mars-in-6th-house#faq","url":"https://peaklife.me/jyotish/mars-in-6th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Mars in the 6th house good or bad?","acceptedAnswer":{"@type":"Answer","text":"Largely good for the native's own position: decisive wins over enemies and eventual wealth, though the maternal uncle does not share in that fortune."}},{"@type":"Question","name":"Does Mars in the 6th house affect health?","acceptedAnswer":{"@type":"Answer","text":"The house governs disease generally, but no verse-specific Mars result survives in the source material; only a general principle about malefic strength in this type of house applies."}},{"@type":"Question","name":"Does Mars in the 6th house bring wealth or losses?","acceptedAnswer":{"@type":"Answer","text":"Both, in sequence: wealth dissolves first, then returns in abundance."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

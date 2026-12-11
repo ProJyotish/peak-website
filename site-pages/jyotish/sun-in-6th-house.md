@@ -1,9 +1,11 @@
 ---
-title: "Effects of Sun in the 6th House"
+title: Effects of Sun in the 6th House
+seo_title: "Sun in the 6th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Sun
-description: "Sun in the 6th house (Ripusthana) effects on defeating enemies, money drains, and travel risk, from Chamatkara Chintamani, Brihat Samhita, and Brihat Jataka."
-seo_title: "Sun in the 6th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "sun in 6th house"
+description: Explore Sun in the 6th house (Shatru Bhava) in Vedic astrology with Peak Life to understand its effects on enemies and health.
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/sun-in-6th-house#faq","url":"https://peaklife.me/jyotish/sun-in-6th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Sun in the 6th house good for defeating enemies?","acceptedAnswer":{"@type":"Answer","text":"Yes, this is one of the Sun's naturally strong houses: Ripudhwamsakrid names a consistent, repeatable capacity to overcome rivals."}},{"@type":"Question","name":"Does Sun in the 6th house cause financial loss?","acceptedAnswer":{"@type":"Answer","text":"The text names two specific drains, expenditure through government dealings and through friends, alongside risk to the maternal family."}},{"@type":"Question","name":"Does dignity of the Sun matter for this placement?","acceptedAnswer":{"@type":"Answer","text":"Yes, strength across the Shadvarga divisional charts sharpens the victories and eases the emotional cost named as Vishadam."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

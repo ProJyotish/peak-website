@@ -1,9 +1,11 @@
 ---
-seo_title: 'Jupiter in the 7th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: jupiter in 7th house
 title: Effects of Jupiter in the 7th House
+seo_title: "Jupiter in the 7th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Jupiter
-description: 'Learn about Jupiter in the 7th house (Kalatra Bhava) in Vedic astrology with Peak Life, including its effects on marriage and business.'
+description: "Learn about Jupiter in the 7th house (Kalatra Bhava) in Vedic astrology with Peak Life, including its effects on marriage and business."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/jupiter-in-7th-house#faq","url":"https://peaklife.me/jyotish/jupiter-in-7th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Jupiter in the 7th house good for marriage?","acceptedAnswer":{"@type":"Answer","text":"Yes, generally: the texts describe an excellent spouse and marriage as a genuine source of status and joy."}},{"@type":"Question","name":"Is Jupiter in the 7th house good for business or trade?","acceptedAnswer":{"@type":"Answer","text":"Yes, particularly foreign transactions and business conducted on ethical, scholarly terms."}},{"@type":"Question","name":"What can weaken Jupiter in the 7th house?","acceptedAnswer":{"@type":"Answer","text":"A degree-based condition called Riksha sandhi, where Jupiter falls in the final degrees of Cancer, Scorpio, or Pisces, which can fracture the placement's usual stability."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

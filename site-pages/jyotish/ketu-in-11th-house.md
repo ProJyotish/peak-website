@@ -1,9 +1,11 @@
 ---
-seo_title: 'Ketu in the 11th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: ketu in 11th house
 title: Effects of Ketu in the 11th House
+seo_title: "Ketu in the 11th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Ketu
-description: 'Learn about Ketu in the 11th house (Labha Bhava) in Vedic astrology with Peak Life, covering its effects on gains and income.'
+description: "Learn about Ketu in the 11th house (Labha Bhava) in Vedic astrology with Peak Life, covering its effects on gains and income."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/ketu-in-11th-house#faq","url":"https://peaklife.me/jyotish/ketu-in-11th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Ketu in the 11th house a good placement for wealth?","acceptedAnswer":{"@type":"Answer","text":"Yes, the Chamatkara Chintaamani names Sarva-Labha, comprehensive gain, and Subhagya, stable fortune, directly."}},{"@type":"Question","name":"Does Ketu in the 11th house affect marriage?","acceptedAnswer":{"@type":"Answer","text":"Yes, the same verse names affliction to the spouse (Dare pidyate) alongside the material gains."}},{"@type":"Question","name":"Does Ketu in the 11th house affect children?","acceptedAnswer":{"@type":"Answer","text":"Yes, children are described as Santatih Durbhaga, unfortunate, facing real hardship."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

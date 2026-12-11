@@ -1,9 +1,11 @@
 ---
-seo_title: 'Ketu in the 10th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: ketu in 10th house
 title: Effects of Ketu in the 10th House
+seo_title: "Ketu in the 10th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Ketu
 description: Explore Ketu in the 10th house (Karma Bhava) in Vedic astrology with Peak Life to understand its influence on career and status.
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/ketu-in-10th-house#faq","url":"https://peaklife.me/jyotish/ketu-in-10th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Does Ketu in the 10th house harm career?","acceptedAnswer":{"@type":"Answer","text":"It complicates rather than blocks it: success is described as a burden (Kashtabhaje), felt as oppressive even when productive."}},{"@type":"Question","name":"Which signs let Ketu in the 10th house destroy enemies?","acceptedAnswer":{"@type":"Answer","text":"Aries, Taurus, Scorpio, and Virgo, per the Chamatkara Chintaamani, Verse 10, subject to the strength of the Shadvarga divisions."}},{"@type":"Question","name":"Does Ketu in the 10th house affect the relationship with the father?","acceptedAnswer":{"@type":"Answer","text":"Yes, Pitur-no sukhi states directly that the native does not receive happiness from the father."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

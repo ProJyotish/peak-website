@@ -1,9 +1,11 @@
 ---
-seo_title: 'Ketu in the 8th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: ketu in 8th house
 title: Effects of Ketu in the 8th House
+seo_title: "Ketu in the 8th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Ketu
-description: 'Understand Ketu in the 8th house (Randhra Bhava) in Vedic astrology with Peak Life, covering its influence on longevity and health.'
+description: "Understand Ketu in the 8th house (Randhra Bhava) in Vedic astrology with Peak Life, covering its influence on longevity and health."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/ketu-in-8th-house#faq","url":"https://peaklife.me/jyotish/ketu-in-8th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Ketu in the 8th house always bad for health?","acceptedAnswer":{"@type":"Answer","text":"The verse names rectal and hemorrhoidal trouble as the standard result, without a stated health-specific exception outside of Virgo's general mitigation."}},{"@type":"Question","name":"Which signs reverse Ketu in the 8th house into wealth gain?","acceptedAnswer":{"@type":"Answer","text":"Scorpio, Virgo, Aries, and Gemini, per the Chamatkara Chintaamani, Verse 8."}},{"@type":"Question","name":"Does Ketu in the 8th house cause poverty?","acceptedAnswer":{"@type":"Answer","text":"Not poverty outright; the text names Svadravyasyarodhaḥ, a stoppage or freezing of one's own wealth, rather than its destruction."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

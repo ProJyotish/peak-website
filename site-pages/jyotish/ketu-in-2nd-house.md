@@ -1,9 +1,11 @@
 ---
-seo_title: 'Ketu in the 2nd House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: ketu in 2nd house
 title: Effects of Ketu in the 2nd House
+seo_title: "Ketu in the 2nd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Ketu
 description: Explore Ketu in the 2nd house (Dhana Bhava) in Vedic astrology with Peak Life to understand its effects on wealth and speech.
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/ketu-in-2nd-house#faq","url":"https://peaklife.me/jyotish/ketu-in-2nd-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Does Ketu in the 2nd house cause poverty?","acceptedAnswer":{"@type":"Answer","text":"Not poverty exactly; the text describes poor retention of wealth and grain rather than outright destitution, unless dignity is present."}},{"@type":"Question","name":"Does Ketu in the 2nd house affect family relationships?","acceptedAnswer":{"@type":"Answer","text":"Yes, the Chamatkara Chintaamani names family opposition (kutumbad virodha) directly."}},{"@type":"Question","name":"Is there a remedy or reversal for Ketu in the 2nd house?","acceptedAnswer":{"@type":"Answer","text":"Yes, the verse itself states that Ketu in its own sign or a benefic's sign produces ati-saukhyam, great happiness, instead."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

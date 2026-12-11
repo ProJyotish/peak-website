@@ -1,9 +1,11 @@
 ---
-seo_title: 'Mars in the 3rd House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: mars in 3rd house
 title: Effects of Mars in the 3rd House
+seo_title: "Mars in the 3rd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Mars
-description: 'Learn about Mars in the 3rd house (Sahaja Bhava) in Vedic astrology with Peak Life, including its influence on courage and siblings.'
+description: "Learn about Mars in the 3rd house (Sahaja Bhava) in Vedic astrology with Peak Life, including its influence on courage and siblings."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/mars-in-3rd-house#faq","url":"https://peaklife.me/jyotish/mars-in-3rd-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Mars in the 3rd house good or bad?","acceptedAnswer":{"@type":"Answer","text":"Largely good. Mars is the natural significator of this house, and the placement builds real courage and self-earned wealth, though it costs the native something in sibling relationships."}},{"@type":"Question","name":"Does Mars in the 3rd house affect siblings?","acceptedAnswer":{"@type":"Answer","text":"Yes, the text names Sahottha-vyatha, distress from siblings, directly as the cost of this placement."}},{"@type":"Question","name":"Does Mars in the 3rd house bring wealth?","acceptedAnswer":{"@type":"Answer","text":"Yes, Bahu-lakshmi, wealth earned through personal exertion rather than inheritance."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

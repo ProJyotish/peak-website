@@ -1,9 +1,11 @@
 ---
-seo_title: 'Mercury in the 12th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: mercury in 12th house
 title: Effects of Mercury in the 12th House
+seo_title: "Mercury in the 12th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Mercury
-description: 'Understand Mercury in the 12th house (Vyaya Bhava) in Vedic astrology with Peak Life, including its influence on loss and spirituality.'
+description: "Understand Mercury in the 12th house (Vyaya Bhava) in Vedic astrology with Peak Life, including its influence on loss and spirituality."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/mercury-in-12th-house#faq","url":"https://peaklife.me/jyotish/mercury-in-12th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Mercury in the 12th house a good placement?","acceptedAnswer":{"@type":"Answer","text":"No, the classical text is direct that it corrupts Mercury's usual sharpness into craftiness and undermines both social standing and wealth."}},{"@type":"Question","name":"Does Mercury in the 12th house cause eye problems?","acceptedAnswer":{"@type":"Answer","text":"No, the text explicitly assigns that specific affliction to the Sun in the 12th house, not to Mercury."}},{"@type":"Question","name":"Does wealth accumulate with Mercury in the 12th house?","acceptedAnswer":{"@type":"Answer","text":"It can accumulate, but the text says it tends to be enjoyed by others rather than by the native."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

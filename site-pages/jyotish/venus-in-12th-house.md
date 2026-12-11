@@ -1,9 +1,11 @@
 ---
-title: "Effects of Venus in the 12th House"
+title: Effects of Venus in the 12th House
+seo_title: "Venus in the 12th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Venus
-description: "Venus in the 12th house effects on relationships, wealth, and moksha, drawn from Chamatkara Chintamani, Bhavartha Ratnakara, and Brihat Jataka: pleasure that spends reputation."
-seo_title: "Venus in the 12th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "venus in 12th house"
+description: "Understand Venus in the 12th house (Vyaya Bhava) in Vedic astrology with Peak Life, including its influence on loss and spirituality."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/venus-in-12th-house#faq","url":"https://peaklife.me/jyotish/venus-in-12th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Venus in the 12th house bad for reputation?","acceptedAnswer":{"@type":"Answer","text":"It carries a real cost. The classical text names a decline in both virtue and fame as direct results of this placement."}},{"@type":"Question","name":"Does Venus in the 12th house harm friendships?","acceptedAnswer":{"@type":"Answer","text":"Yes, the source specifically names enmity with friends as a shadow side of the private pleasure this placement provides."}},{"@type":"Question","name":"Does Venus in the 12th house bring wealth?","acceptedAnswer":{"@type":"Answer","text":"It can, especially for Mesha (Aries) Lagna natives during the Venus Dasha, though the same placement also carries a real risk of wasteful loss."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

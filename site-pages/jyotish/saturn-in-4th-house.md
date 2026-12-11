@@ -1,9 +1,11 @@
 ---
-title: "Effects of Saturn in the 4th House"
+title: Effects of Saturn in the 4th House
+seo_title: "Saturn in the 4th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Saturn
-description: "Saturn in the 4th house (Chaturtha Bhava) effects on home, parents, and property, drawn from Chamatkara Chintaamani and Brihat Jataka."
-seo_title: "Saturn in the 4th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "saturn in 4th house"
+description: Understand Saturn in the 4th house (Chaturtha Bhava) in Vedic astrology with Peak Life and its effects on home and mother.
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/saturn-in-4th-house#faq","url":"https://peaklife.me/jyotish/saturn-in-4th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Does Saturn in the 4th house mean loss of property?","acceptedAnswer":{"@type":"Answer","text":"The text points to loss, damage, or decline specifically in vehicles and the house (hanayo), and to distance from the ancestral estate rather than a single dramatic loss."}},{"@type":"Question","name":"Does Saturn in the 4th house affect the mother and father?","acceptedAnswer":{"@type":"Answer","text":"Yes, and specifically: the native is named as the source of the parents' distress, not the other way around."}},{"@type":"Question","name":"Is Saturn in the 4th house bad for health?","acceptedAnswer":{"@type":"Answer","text":"It leans toward Vata, wind-based or neurological trouble, often felt in the chest, per the classical mapping of this house to the heart of the Kalapurusha."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

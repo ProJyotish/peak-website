@@ -1,9 +1,11 @@
 ---
-seo_title: 'Mars in the 1st House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: mars in 1st house
 title: Effects of Mars in the 1st House
+seo_title: "Mars in the 1st House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Mars
-description: 'Discover the effects of Mars in the 1st house (Tanu Bhava) in Vedic astrology with Peak Life, including its influence on personality and health.'
+description: "Discover the effects of Mars in the 1st house (Tanu Bhava) in Vedic astrology with Peak Life, including its influence on personality and health."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/mars-in-1st-house#faq","url":"https://peaklife.me/jyotish/mars-in-1st-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Mars in the 1st house good or bad?","acceptedAnswer":{"@type":"Answer","text":"Neither. It gives real courage and presence, paired with chronic health risk and domestic friction."}},{"@type":"Question","name":"Does Mars in the 1st house cause Mangal Dosha?","acceptedAnswer":{"@type":"Answer","text":"The 1st house is one of the traditional Dosha houses, and the text's own description of Mars aspecting the 7th and striking the spouse (Kalatradi-ghatah) is the same effect Mangal Dosha describes, even though the source doesn't use that term."}},{"@type":"Question","name":"What is the yoga for fortune with Mars in the 1st house?","acceptedAnswer":{"@type":"Answer","text":"Mars joined by Venus in the Lagna, with Jupiter in Capricorn, brings fortune specifically in Mercury and Jupiter Dasas."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

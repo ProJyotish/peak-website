@@ -1,9 +1,11 @@
 ---
-seo_title: 'Jupiter in the 4th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: jupiter in 4th house
 title: Effects of Jupiter in the 4th House
+seo_title: "Jupiter in the 4th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Jupiter
 description: Understand Jupiter in the 4th house (Chaturtha Bhava) in Vedic astrology with Peak Life and its effects on home and mother.
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/jupiter-in-4th-house#faq","url":"https://peaklife.me/jyotish/jupiter-in-4th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Jupiter in the 4th house good for property?","acceptedAnswer":{"@type":"Answer","text":"Yes, the classical texts link this placement to land ownership, quality construction, and lasting domestic comfort."}},{"@type":"Question","name":"Does Jupiter in the 4th house affect the mother?","acceptedAnswer":{"@type":"Answer","text":"Yes, generally favorably: the mother is described as pious and learned, and the relationship is supportive."}},{"@type":"Question","name":"Is Jupiter in the 4th house good for education?","acceptedAnswer":{"@type":"Answer","text":"Yes, this is one of the placement's strongest domains, tied directly to Vedic learning and mastery of scriptural knowledge."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

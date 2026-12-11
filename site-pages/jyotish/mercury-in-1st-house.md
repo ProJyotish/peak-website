@@ -1,9 +1,11 @@
 ---
-seo_title: 'Mercury in the 1st House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: mercury in 1st house
 title: Effects of Mercury in the 1st House
+seo_title: "Mercury in the 1st House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Mercury
-description: 'Discover the effects of Mercury in the 1st house (Tanu Bhava) in Vedic astrology with Peak Life, including its influence on personality and health.'
+description: "Discover the effects of Mercury in the 1st house (Tanu Bhava) in Vedic astrology with Peak Life, including its influence on personality and health."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/mercury-in-1st-house#faq","url":"https://peaklife.me/jyotish/mercury-in-1st-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Mercury in the 1st house good or bad?","acceptedAnswer":{"@type":"Answer","text":"Largely auspicious: it sharpens intellect and speech and actively protects the chart from other afflictions."}},{"@type":"Question","name":"Does Mercury in the 1st house affect health?","acceptedAnswer":{"@type":"Answer","text":"Yes, directly. It grants medical aptitude but also makes the native's own ailments unusually hard to diagnose."}},{"@type":"Question","name":"When does Mercury in the 1st house give its strongest results?","acceptedAnswer":{"@type":"Answer","text":"When the lagna falls in Gemini or Virgo, Mercury's own signs, giving it both directional and sign strength."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

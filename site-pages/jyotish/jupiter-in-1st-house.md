@@ -1,9 +1,11 @@
 ---
-seo_title: 'Jupiter in the 1st House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: jupiter in 1st house
 title: Effects of Jupiter in the 1st House
+seo_title: "Jupiter in the 1st House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Jupiter
-description: 'Discover the effects of Jupiter in the 1st house (Tanu Bhava) in Vedic astrology with Peak Life, including its influence on personality and health.'
+description: "Discover the effects of Jupiter in the 1st house (Tanu Bhava) in Vedic astrology with Peak Life, including its influence on personality and health."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/jupiter-in-1st-house#faq","url":"https://peaklife.me/jyotish/jupiter-in-1st-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Jupiter in the 1st house good or bad?","acceptedAnswer":{"@type":"Answer","text":"It is one of Jupiter's more favorable placements: a dignified, virtuous presence, with reduced physical stamina as the main caveat."}},{"@type":"Question","name":"Does Jupiter in the 1st house give wealth?","acceptedAnswer":{"@type":"Answer","text":"Yes, though the texts frame it as wealth used for noble purposes rather than personal accumulation, with specific Dasha combinations triggering stronger Dhana Yoga."}},{"@type":"Question","name":"What health issues does Jupiter in the 1st house cause?","acceptedAnswer":{"@type":"Answer","text":"The classical texts are largely silent on disease here, read as protective, but flag reduced physical stamina (Alpa-veerya) as the placement's one limit."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

@@ -1,9 +1,11 @@
 ---
-seo_title: 'Ketu in the 9th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: ketu in 9th house
 title: Effects of Ketu in the 9th House
+seo_title: "Ketu in the 9th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Ketu
-description: 'Discover Ketu in the 9th house (Dharma Bhava) in Vedic astrology with Peak Life, including its effects on fortune and dharma.'
+description: "Discover Ketu in the 9th house (Dharma Bhava) in Vedic astrology with Peak Life, including its effects on fortune and dharma."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/ketu-in-9th-house#faq","url":"https://peaklife.me/jyotish/ketu-in-9th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Does Ketu in the 9th house bring good fortune?","acceptedAnswer":{"@type":"Answer","text":"Yes, but specifically through foreigners and non-traditional channels, per Mlechchato-bhagya-vriddhi, rather than orthodox or domestic sources."}},{"@type":"Question","name":"What is the remedy for Ketu in the 9th house?","acceptedAnswer":{"@type":"Answer","text":"The verse itself names Tapas (penance) and Dana (charity) as the route to converting sibling pain and health trouble into joy."}},{"@type":"Question","name":"Does Ketu in the 9th house affect siblings?","acceptedAnswer":{"@type":"Answer","text":"Yes, Sahottha-vyatham names real distress for siblings directly."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

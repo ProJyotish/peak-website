@@ -1,9 +1,11 @@
 ---
-title: "Effects of Venus in the 6th House"
+title: Effects of Venus in the 6th House
+seo_title: "Venus in the 6th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Venus
-description: "Venus in the 6th house effects on enemies, health, and marriage, drawn from Chamatkara Chintamani, Brihat Jataka, and Phaladeepika: a benefic under strain in a difficult house."
-seo_title: "Venus in the 6th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "venus in 6th house"
+description: Explore Venus in the 6th house (Shatru Bhava) in Vedic astrology with Peak Life to understand its effects on enemies and health.
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/venus-in-6th-house#faq","url":"https://peaklife.me/jyotish/venus-in-6th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Venus in the 6th house bad for marriage?","acceptedAnswer":{"@type":"Answer","text":"It is a genuine strain. The source classifies this as a Dusthana placement that weakens Venus's role as the significator of marriage and domestic happiness."}},{"@type":"Question","name":"Does Venus in the 6th house create powerful enemies?","acceptedAnswer":{"@type":"Answer","text":"The enemies described are refined and sophisticated rather than powerful in a crude sense, and the native has the diplomatic tools to manage them."}},{"@type":"Question","name":"What health issues does Venus in the 6th house indicate?","acceptedAnswer":{"@type":"Answer","text":"The classical mapping points to the navel region specifically, distinct from the belly or bladder associations of neighboring houses."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

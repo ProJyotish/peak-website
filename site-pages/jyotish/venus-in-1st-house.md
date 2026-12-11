@@ -1,9 +1,11 @@
 ---
-title: "Effects of Venus in the 1st House"
+title: Effects of Venus in the 1st House
+seo_title: "Venus in the 1st House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Venus
-description: "Venus in the 1st house (Tanu Bhava) effects on body, conduct, and romantic pleasure, drawn from classical Jyotish texts: Chamatkara Chintamani and Bhavartha Ratnakara."
-seo_title: "Venus in the 1st House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "venus in 1st house"
+description: "Discover the effects of Venus in the 1st house (Tanu Bhava) in Vedic astrology with Peak Life, including its influence on personality and health."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/venus-in-1st-house#faq","url":"https://peaklife.me/jyotish/venus-in-1st-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Venus in the 1st house good or bad?","acceptedAnswer":{"@type":"Answer","text":"Overwhelmingly good. The classical text applies the word \"excellent\" to the native's body, conduct, happiness, and pleasure alike, with no complicating clause in the base verse."}},{"@type":"Question","name":"Does Venus in the 1st house affect marriage or relationships?","acceptedAnswer":{"@type":"Answer","text":"It affects romantic and sensory life broadly, giving the native real enjoyment and association with partners, though the source verse does not speak to marriage specifically."}},{"@type":"Question","name":"What happens when Mars joins Venus in the 1st house?","acceptedAnswer":{"@type":"Answer","text":"The temperament usually turns hotter and more combustible, unless Jupiter sits in Capricorn at the same time, which redirects that heat into fortunate Mercury and Jupiter Dashas instead."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

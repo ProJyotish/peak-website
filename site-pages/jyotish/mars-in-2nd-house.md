@@ -1,9 +1,11 @@
 ---
-seo_title: 'Mars in the 2nd House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: mars in 2nd house
 title: Effects of Mars in the 2nd House
+seo_title: "Mars in the 2nd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Mars
 description: Explore Mars in the 2nd house (Dhana Bhava) in Vedic astrology with Peak Life to understand its effects on wealth and speech.
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/mars-in-2nd-house#faq","url":"https://peaklife.me/jyotish/mars-in-2nd-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Mars in the 2nd house good or bad for wealth?","acceptedAnswer":{"@type":"Answer","text":"Mixed by default: wealth is acquired but poorly used, though this reverses when Mars sits in its own sign."}},{"@type":"Question","name":"Does Mars in the 2nd house affect family life?","acceptedAnswer":{"@type":"Answer","text":"Yes, the source names Kutumba (family) directly and ties it to harsh speech and disputes over shared resources."}},{"@type":"Question","name":"Can Mars in the 2nd house be beneficial?","acceptedAnswer":{"@type":"Answer","text":"Yes, specifically when Mars occupies Aries or Scorpio, its own signs, gaining Baahu-viryam to protect rather than deplete family and wealth."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

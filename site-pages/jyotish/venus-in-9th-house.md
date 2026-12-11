@@ -1,9 +1,11 @@
 ---
-title: "Effects of Venus in the 9th House"
+title: Effects of Venus in the 9th House
+seo_title: "Venus in the 9th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Venus
-description: "Venus in the 9th house effects on fortune, dharma, and family, drawn from Chamatkara Chintamani, Bhavartha Ratnakara, and Phaladeepika: one of the cleanest placements in Jyotish."
-seo_title: "Venus in the 9th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "venus in 9th house"
+description: "Discover Venus in the 9th house (Dharma Bhava) in Vedic astrology with Peak Life, including its effects on fortune and dharma."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/venus-in-9th-house#faq","url":"https://peaklife.me/jyotish/venus-in-9th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Venus in the 9th house good luck?","acceptedAnswer":{"@type":"Answer","text":"Yes, this is one of the most unreservedly favorable placements the classical texts describe, with no qualifying exception noted in the base verse."}},{"@type":"Question","name":"Does Venus in the 9th house affect health?","acceptedAnswer":{"@type":"Answer","text":"It supports it. The text describes a stable, comfortable physical constitution as part of this placement's core results."}},{"@type":"Question","name":"When does Venus in the 9th house bring wealth?","acceptedAnswer":{"@type":"Answer","text":"The Venus Dasha is specifically named for steady, auspicious growth in wealth and standing."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

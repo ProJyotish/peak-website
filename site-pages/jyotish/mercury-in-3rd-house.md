@@ -1,9 +1,11 @@
 ---
-seo_title: 'Mercury in the 3rd House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: mercury in 3rd house
 title: Effects of Mercury in the 3rd House
+seo_title: "Mercury in the 3rd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Mercury
-description: 'Learn about Mercury in the 3rd house (Sahaja Bhava) in Vedic astrology with Peak Life, including its influence on courage and siblings.'
+description: "Learn about Mercury in the 3rd house (Sahaja Bhava) in Vedic astrology with Peak Life, including its influence on courage and siblings."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/mercury-in-3rd-house#faq","url":"https://peaklife.me/jyotish/mercury-in-3rd-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Does Mercury in the 3rd house make someone good at trade?","acceptedAnswer":{"@type":"Answer","text":"Yes, the verse ties the native directly to the merchant class and habitual commercial conduct."}},{"@type":"Question","name":"Does Mercury in the 3rd house affect siblings?","acceptedAnswer":{"@type":"Answer","text":"Yes, stability is explicitly described as dependent on younger siblings, like a vine leaning on support."}},{"@type":"Question","name":"Does Mercury in the 3rd house always lead to renunciation?","acceptedAnswer":{"@type":"Answer","text":"No. The text names two possible extremes, extreme material enjoyment or renunciation, not a guaranteed outcome either way."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

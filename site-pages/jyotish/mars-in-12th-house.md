@@ -1,9 +1,11 @@
 ---
-seo_title: 'Mars in the 12th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: mars in 12th house
 title: Effects of Mars in the 12th House
+seo_title: "Mars in the 12th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Mars
-description: 'Understand Mars in the 12th house (Vyaya Bhava) in Vedic astrology with Peak Life, including its influence on loss and spirituality.'
+description: "Understand Mars in the 12th house (Vyaya Bhava) in Vedic astrology with Peak Life, including its influence on loss and spirituality."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/mars-in-12th-house#faq","url":"https://peaklife.me/jyotish/mars-in-12th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Mars in the 12th house good or bad?","acceptedAnswer":{"@type":"Answer","text":"Poor by the text's own account. This is one of the more difficult placements in the Mangal material, with no dignity clause or exception yoga recorded for it."}},{"@type":"Question","name":"Does Mars in the 12th house affect health?","acceptedAnswer":{"@type":"Answer","text":"Yes, specifically the eyes, and real risk of injury from iron implements or weapons."}},{"@type":"Question","name":"Does Mars in the 12th house affect reputation?","acceptedAnswer":{"@type":"Answer","text":"Yes, the text names exposure to false rumors and scandal directly."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

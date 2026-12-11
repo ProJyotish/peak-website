@@ -1,9 +1,11 @@
 ---
-title: "Effects of Sun in the 8th House"
+title: Effects of Sun in the 8th House
+seo_title: "Sun in the 8th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Sun
-description: "Sun in the 8th house (Randhra Bhava) effects on wealth loss, unconventional relationships, and hidden health risks, from the classical text Chamatkara Chintamani."
-seo_title: "Sun in the 8th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "sun in 8th house"
+description: "Understand Sun in the 8th house (Randhra Bhava) in Vedic astrology with Peak Life, covering its influence on longevity and health."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/sun-in-8th-house#faq","url":"https://peaklife.me/jyotish/sun-in-8th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Sun in the 8th house a difficult placement?","acceptedAnswer":{"@type":"Answer","text":"Yes, this is one of the more demanding placements for the Sun: the text names obsessive temperament, wealth erosion, unconventional relationships, and hidden health risk in the same verse."}},{"@type":"Question","name":"Does Sun in the 8th house affect wealth?","acceptedAnswer":{"@type":"Answer","text":"Yes, Vasu-kshinata names steady depletion, through theft (Dasyu) and chronic delay (Vilamvad)."}},{"@type":"Question","name":"What health risks does Sun in the 8th house carry?","acceptedAnswer":{"@type":"Answer","text":"The text warns of Vipad Guhyatam, ailments of the private, hidden parts of the body, alongside secret misfortunes from hidden sources."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

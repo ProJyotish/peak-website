@@ -73,6 +73,45 @@
       "sampleHint": "A page you wrote yourself on a Vedic idea, in English or Hindi."
     },
     {
+      "id": "PEAK-FT-03",
+      "slug": "social-media-manager",
+      "title": "Social Media Manager",
+      "status": "Open",
+      "datePosted": "2026-12-11",
+      "commitment": "Full time",
+      "employmentType": "FULL_TIME",
+      "location": "Hybrid preferred, remote is OK",
+      "remote": true,
+      "compensation": "Paid",
+      "summary": "Run Peak's social presence across Instagram, X, LinkedIn and YouTube Shorts. You spot what's trending in India and the USA, turn it into Peak content, and keep the community and inbound requests moving, in Hinglish and English.",
+      "responsibilities": [
+        "Track news and trends daily across India and the USA. Flag the ones Peak can make content about, with an angle.",
+        "Post content on schedule across all platforms, in Hinglish or English as the platform needs.",
+        "Handle comments and DMs. Reply fast and keep the tone warm.",
+        "Raise issues to the right team member: product bugs, customer complaints, astrology questions, PR risks.",
+        "Handle inbound collaboration requests: screen them, reply, and pass the good ones to the founders.",
+        "Track what performs (reach, saves, shares, follows) and report it weekly."
+      ],
+      "lookingFor": [
+        "Native-level Hinglish and strong English.",
+        "Obsessed with news and trends in India and the USA. You already know what's moving before we do.",
+        "Strong sense of what works on each platform and why.",
+        "Fast, accurate and reliable. You can post within the hour of a trend breaking without errors.",
+        "Good judgment on when to reply, when to escalate, and when to stay silent.",
+        "Comfortable with Canva, CapCut and AI tools for quick creative.",
+        "This is a single-employer role. No moonlighting or other jobs alongside it."
+      ],
+      "bonus": [
+        "Interest in astrology and Indian culture."
+      ],
+      "whatYouGet": [
+        "Paid, full-time role.",
+        "Ownership of Peak's public voice across platforms.",
+        "Direct working relationship with the founders."
+      ],
+      "sampleHint": "An account you've grown or managed, plus two or three posts you wrote that caught a trend."
+    },
+    {
       "id": "PEAK-INT-01",
       "slug": "community-outreach-associate",
       "title": "Community & Outreach Associate",
@@ -107,7 +146,7 @@
       "id": "PEAK-INT-02",
       "slug": "campaign-creatives-associate",
       "title": "Campaign Creatives Associate",
-      "status": "Open",
+      "status": "Closed",
       "datePosted": "2026-09-10",
       "commitment": "15 hours/week or full time",
       "employmentType": "PART_TIME",

@@ -1,9 +1,11 @@
 ---
-title: "Effects of Venus in the 3rd House"
+title: Effects of Venus in the 3rd House
+seo_title: "Venus in the 3rd House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Venus
-description: "Venus in the 3rd house effects on courage, siblings, and career nerve, drawn from Chamatkara Chintamani and Brihat Jataka: the timid commander placement explained."
-seo_title: "Venus in the 3rd House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "venus in 3rd house"
+description: "Learn about Venus in the 3rd house (Sahaja Bhava) in Vedic astrology with Peak Life, including its influence on courage and siblings."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/venus-in-3rd-house#faq","url":"https://peaklife.me/jyotish/venus-in-3rd-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Venus in the 3rd house good for courage?","acceptedAnswer":{"@type":"Answer","text":"No, this is the weak point of the placement. The classical text names the native a timid commander, hesitant exactly when decisive action is needed."}},{"@type":"Question","name":"Does Venus in the 3rd house protect siblings?","acceptedAnswer":{"@type":"Answer","text":"Yes, the source states directly that this placement prevents the loss or destruction of brothers."}},{"@type":"Question","name":"Does Venus in the 3rd house affect happiness from children?","acceptedAnswer":{"@type":"Answer","text":"The text says this happiness is never quite complete, a specific caveat named in the same verse."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

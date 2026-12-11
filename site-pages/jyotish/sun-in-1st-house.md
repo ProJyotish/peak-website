@@ -1,9 +1,11 @@
 ---
-title: "Effects of Sun in the 1st House"
+title: Effects of Sun in the 1st House
+seo_title: "Sun in the 1st House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Sun
-description: "Sun in the 1st house (Tanu Bhava) effects on personality, health, marriage, and career, drawn from classical Jyotish texts: Chamatkara Chintaamani, Brihat Jataka, and Bhavartha Ratnakara."
-seo_title: "Sun in the 1st House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "sun in 1st house"
+description: "Discover the effects of Sun in the 1st house (Tanu Bhava) in Vedic astrology with Peak Life, including its influence on personality and health."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/sun-in-1st-house#faq","url":"https://peaklife.me/jyotish/sun-in-1st-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Sun in the 1st house good or bad?","acceptedAnswer":{"@type":"Answer","text":"Neither, by the classical texts. It gives presence, stature, and a strong sense of self, but pairs that with a hot constitution, cyclical (not steady) fortune, and friction with spouse and kin. The placement is strong, not uniformly comfortable."}},{"@type":"Question","name":"Does Sun in the 1st house affect marriage?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Chamatkara Chintaamani names distress with the spouse and kinsmen (Daradayadavargat) directly, as a consequence of the same solar intensity that gives the native their presence."}},{"@type":"Question","name":"What is the Rajayoga for Sun in the 1st house?","acceptedAnswer":{"@type":"Answer","text":"It applies specifically to Aries (Mesha) lagna, per the Bhavartha Ratnakara: Sun and Moon together in the 1st house form Rajayoga, and adding Venus to that combination forms Dhana Yoga, with the wealth timed to the native's Sun Dasha."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

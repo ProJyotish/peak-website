@@ -1,9 +1,11 @@
 ---
-seo_title: 'Capricorn Ascendant (Makara Lagna): Personality, Traits & Characteristics'
-target_keyword: capricorn ascendant traits
-title: 'Capricorn Ascendant: Personality and Traits'
+title: "Capricorn Ascendant: Personality and Traits"
+seo_title: "Capricorn Ascendant (Makara Lagna): Personality Traits & Characteristics | Peak Life"
 eyebrow: Ascendant
-description: 'Discover Capricorn ascendant (Makara Lagna) in Vedic astrology with Peak Life, including Saturn''s influence, personality, health and yogas from Brihat Jataka.'
+description: "Discover Capricorn ascendant (Makara Lagna) in Vedic astrology with Peak Life, including Saturn's influence, personality, health and yogas from Brihat Jataka."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/capricorn-ascendant#faq","url":"https://peaklife.me/jyotish/capricorn-ascendant","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"What are the personality traits of a Capricorn ascendant?","acceptedAnswer":{"@type":"Answer","text":"A Capricorn ascendant is disciplined and persistent, ruled by Saturn, combining predatory tenacity with constant vigilance and an argumentative streak."}},{"@type":"Question","name":"What happens when the Moon is placed in a Capricorn ascendant?","acceptedAnswer":{"@type":"Answer","text":"Unless the Moon is in Taurus, it produces a thin-bodied constitution here, since it is weakened by the sign's cold, restrictive nature."}},{"@type":"Question","name":"What is the rajayoga for a Capricorn ascendant?","acceptedAnswer":{"@type":"Answer","text":"Mars and Venus placed in the lagna, with Jupiter in Capricorn, forms a major rajayoga that makes both the Mercury and Jupiter dashas exceptionally fortunate."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

@@ -1,9 +1,11 @@
 ---
-seo_title: 'Jupiter in the 6th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: jupiter in 6th house
 title: Effects of Jupiter in the 6th House
+seo_title: "Jupiter in the 6th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Jupiter
 description: Explore Jupiter in the 6th house (Shatru Bhava) in Vedic astrology with Peak Life to understand its effects on enemies and health.
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/jupiter-in-6th-house#faq","url":"https://peaklife.me/jyotish/jupiter-in-6th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Jupiter in the 6th house good for dealing with enemies?","acceptedAnswer":{"@type":"Answer","text":"Yes, this is the placement's clearest strength: the classical texts describe outright victory over opposition."}},{"@type":"Question","name":"Does Jupiter in the 6th house cause health problems?","acceptedAnswer":{"@type":"Answer","text":"Yes, the text is explicit that the native is chronically prone to disease, in contrast to Jupiter's usual protective reputation."}},{"@type":"Question","name":"What kind of wealth does Jupiter in the 6th house bring?","acceptedAnswer":{"@type":"Answer","text":"Agrarian wealth specifically, tied to livestock, particularly buffaloes, rather than urban or market-based income."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

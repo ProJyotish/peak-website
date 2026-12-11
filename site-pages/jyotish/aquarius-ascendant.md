@@ -1,10 +1,11 @@
 ---
-target_keyword: aquarius ascendant traits
-title: 'Aquarius Ascendant: Personality and Traits'
-seo_title: 'Aquarius Ascendant (Kumbha Lagna): Personality, Traits & Characteristics'
+title: "Aquarius Ascendant: Personality and Traits"
+seo_title: "Aquarius Ascendant (Kumbha Lagna): Personality Traits & Characteristics | Peak Life"
 eyebrow: Ascendant
-description: 'Learn about Aquarius ascendant (Kumbha Lagna) in Vedic astrology with Peak Life, exploring Saturn''s influence, personality, health and yogas from Brihat Jataka.'
-schema: ''
+description: "Learn about Aquarius ascendant (Kumbha Lagna) in Vedic astrology with Peak Life, exploring Saturn's influence, personality, health and yogas from Brihat Jataka."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/aquarius-ascendant#faq","url":"https://peaklife.me/jyotish/aquarius-ascendant","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"What are the personality traits of an Aquarius ascendant?","acceptedAnswer":{"@type":"Answer","text":"An Aquarius ascendant is ruled by Saturn and built to hold and eventually release knowledge or eloquence, though the same rulership brings real friction: argumentative, envious, and quietly isolated."}},{"@type":"Question","name":"Is the Moon a good placement for an Aquarius ascendant?","acceptedAnswer":{"@type":"Answer","text":"No. The classical texts describe the Moon in the first house as not very auspicious for Kumbha, capable of afflicting other wealth-producing combinations in the chart."}},{"@type":"Question","name":"What wealth yogas apply to an Aquarius ascendant?","acceptedAnswer":{"@type":"Answer","text":"Three specific combinations are named: Mars and Venus in the lagna with Jupiter in Capricorn, Saturn-Mercury-Mars conjoined in Capricorn, and Moon-Venus in Libra supported by Jupiter-Mercury in Pisces."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

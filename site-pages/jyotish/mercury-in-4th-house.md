@@ -1,9 +1,11 @@
 ---
-seo_title: 'Mercury in the 4th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: mercury in 4th house
 title: Effects of Mercury in the 4th House
+seo_title: "Mercury in the 4th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Mercury
 description: Understand Mercury in the 4th house (Chaturtha Bhava) in Vedic astrology with Peak Life and its effects on home and mother.
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/mercury-in-4th-house#faq","url":"https://peaklife.me/jyotish/mercury-in-4th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Does Mercury in the 4th house bring inherited wealth?","acceptedAnswer":{"@type":"Answer","text":"No, the text names the opposite directly: whatever success comes, comes without paternal inheritance."}},{"@type":"Question","name":"Does Mercury in the 4th house affect the relationship with the mother?","acceptedAnswer":{"@type":"Answer","text":"Yes, the bond runs through conversation and intellectual exchange rather than pure sentiment."}},{"@type":"Question","name":"Is Mercury in the 4th house good for career?","acceptedAnswer":{"@type":"Answer","text":"Yes, it favours writing, administration, and land, though authority here is often exercised on someone else's behalf."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

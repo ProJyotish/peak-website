@@ -1,9 +1,11 @@
 ---
-title: "Effects of Sun in the 4th House"
+title: Effects of Sun in the 4th House
+seo_title: "Sun in the 4th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Sun
-description: "Sun in the 4th house (Caturtha Bhava) effects on home, family conflict, foreign residence, and inner peace, drawn from the classical texts Chamatkara Chintamani and Brihat Jataka."
-seo_title: "Sun in the 4th House: Effects, Traits & Remedies (Vedic Astrology)"
-target_keyword: "sun in 4th house"
+description: Understand Sun in the 4th house (Chaturtha Bhava) in Vedic astrology with Peak Life and its effects on home and mother.
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/sun-in-4th-house#faq","url":"https://peaklife.me/jyotish/sun-in-4th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Is Sun in the 4th house good or bad for career?","acceptedAnswer":{"@type":"Answer","text":"It's genuinely good for status and official standing (Atishobhadhikari), but that public strength comes with real domestic cost."}},{"@type":"Question","name":"Does Sun in the 4th house cause problems at home?","acceptedAnswer":{"@type":"Answer","text":"Yes, the text names conflict or separation from kinsmen directly (vigrahe bandhutopi)."}},{"@type":"Question","name":"Does Sun in the 4th house indicate living abroad?","acceptedAnswer":{"@type":"Answer","text":"Yes, pravasi points specifically to residence away from the birthplace, in foreign lands."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

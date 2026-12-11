@@ -1,9 +1,11 @@
 ---
-seo_title: 'Ketu in the 4th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: ketu in 4th house
 title: Effects of Ketu in the 4th House
+seo_title: "Ketu in the 4th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Ketu
 description: Understand Ketu in the 4th house (Chaturtha Bhava) in Vedic astrology with Peak Life and its effects on home and mother.
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/ketu-in-4th-house#faq","url":"https://peaklife.me/jyotish/ketu-in-4th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Does Ketu in the 4th house affect the relationship with the mother?","acceptedAnswer":{"@type":"Answer","text":"Yes, the verse states directly that the native never receives happiness from the mother."}},{"@type":"Question","name":"Does Ketu in the 4th house cause loss of property?","acceptedAnswer":{"@type":"Answer","text":"Yes, specifically paternal or ancestral property, attributed to the influence of associates."}},{"@type":"Question","name":"Is Ketu in the 4th house linked to heart problems?","acceptedAnswer":{"@type":"Answer","text":"The link is a reasonable scholarly synthesis (heart anatomy plus general Ketu affliction language), not a single verse stating it outright."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

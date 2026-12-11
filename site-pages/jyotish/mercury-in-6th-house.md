@@ -1,9 +1,11 @@
 ---
-seo_title: 'Mercury in the 6th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: mercury in 6th house
 title: Effects of Mercury in the 6th House
+seo_title: "Mercury in the 6th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Mercury
 description: Explore Mercury in the 6th house (Shatru Bhava) in Vedic astrology with Peak Life to understand its effects on enemies and health.
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/mercury-in-6th-house#faq","url":"https://peaklife.me/jyotish/mercury-in-6th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Does Mercury in the 6th house mean the native has many enemies?","acceptedAnswer":{"@type":"Answer","text":"The text names real opposition as a given, but pairs it with the intellectual capacity to neutralize rivals rather than fight them physically."}},{"@type":"Question","name":"Can Mercury in the 6th house bring wealth?","acceptedAnswer":{"@type":"Answer","text":"Yes, but through litigation, formal dealings, and persistence, rather than passive income."}},{"@type":"Question","name":"Does Mercury in the 6th house affect health?","acceptedAnswer":{"@type":"Answer","text":"Yes, chiefly the nervous system and the vital airs, showing up as either disciplined breath control or, when afflicted, Vata-related disorders."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*

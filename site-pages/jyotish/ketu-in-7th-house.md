@@ -1,9 +1,11 @@
 ---
-seo_title: 'Ketu in the 7th House: Effects, Traits & Remedies (Vedic Astrology)'
-target_keyword: ketu in 7th house
 title: Effects of Ketu in the 7th House
+seo_title: "Ketu in the 7th House: Effects, Traits & Remedies (Vedic Astrology) | Peak Life"
 eyebrow: Ketu
-description: 'Learn about Ketu in the 7th house (Kalatra Bhava) in Vedic astrology with Peak Life, including its effects on marriage and business.'
+description: "Learn about Ketu in the 7th house (Kalatra Bhava) in Vedic astrology with Peak Life, including its effects on marriage and business."
+index: true
+schema: |
+  {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://peaklife.me/jyotish/ketu-in-7th-house#faq","url":"https://peaklife.me/jyotish/ketu-in-7th-house","author":{"@id":"https://peaklife.me/#abhimanyu-singh-rana"},"mainEntity":[{"@type":"Question","name":"Does Ketu in the 7th house cause marriage problems?","acceptedAnswer":{"@type":"Answer","text":"Yes, the Chamatkara Chintaamani names Kalatradipida, pain for the spouse, directly."}},{"@type":"Question","name":"Is there an exception for Ketu in the 7th house?","acceptedAnswer":{"@type":"Answer","text":"Yes, in Scorpio specifically, where the placement becomes Sarvadalabhakari, always profitable, reversing the financial outcome."}},{"@type":"Question","name":"Does Ketu in the 7th house cause fear of water?","acceptedAnswer":{"@type":"Answer","text":"Yes, Varibhiti is named as a specific, literal effect of this placement."}}]},{"@type":"Person","@id":"https://peaklife.me/#abhimanyu-singh-rana","name":"Abhimanyu Singh Rana","description":"Trained in Jyotish under Pandit Sanjay Rath (PJC) and Freedom Cole (Science of Light)."}]}
 ---
 
 *Analysis based on traditional Jyotish texts. Full citations at the end of this page.*
