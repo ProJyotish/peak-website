@@ -3,9 +3,10 @@ export type Astrologer = {
   name: string;
   title: string;
   photo: string;
-  introduction: string;
-  experience: string;
-  interests: string;
+  /** Paragraphs. Wrap a phrase in **double asterisks** to bold it. */
+  introduction: string[];
+  experience: string[];
+  interests: string[];
   gurus: string[];
   languages?: string;
 };
@@ -17,25 +18,41 @@ export const ASTROLOGERS: Astrologer[] = [
     name: "Abhimanyu Singh Rana",
     title: "Founder, Peak Life",
     photo: "/astrologers/abhimanyu-singh-rana.jpg",
-    introduction:
-      "Abhimanyu Singh Rana leads Peak Life. His analysis starts with the verdict, stated plainly, and every claim is tied to a specific chart factor. He gives dated windows you can test, and says the unflattering part when the chart shows it. An IIT Delhi graduate, he trained in the Sri Achyutananda Das tradition. His clients across the world, including the USA and Europe, include politicians and celebrities. He applies the same method to policy, public figures and product and launch outcomes, and reads a chart the way he reads a cap table: for where the money, power and Karma sit, and when they move.",
-    experience:
-      "Before Jyotish, Abhimanyu spent years in business consulting. He ran India's highest liquor-selling bar chain, built a VC-backed startup, and worked in a team reporting to the Prime Minister's office. He has run election campaigns and a minister's office. That shapes his analysis: he reads a chart as he would a business, looking at who decides, who pays and what the timing allows. Karma shows up in boardrooms and campaign offices exactly as it does in families. He watched it play out first, then learnt to read it in the chart.",
-    interests:
-      "Politics, policy, public figures, business, career and relationships. Vedic Praśna and KP astrology, product and launch outcomes, startup funding, and the Karma behind repeating patterns.",
-    gurus: ["Pt. Sanjay Rath (Parashara Jyotish Course)", "Freedom Cole (Science of Light)"],
+    introduction: [
+      "**Abhimanyu Singh Rana leads Peak Life. He advises industrialists, celebrities and politicians.**",
+      "Trained in the Sri Achyutananda Das tradition, he called the success of Chandrayaan-3 and predicted the passage of the Women's Reservation Bill in Parliament.",
+      "Jyotish lost royal patronage under centuries of foreign rule. Its development stalled. Its first principles are universal, but they need to be fitted to the modern world. Convertible debt, for instance, is a valid model of growth capital today. Abhimanyu is one of the modern astrologers doing that fitting, for businesses, personal lives and products. A challenge and an opportunity. It excites him.",
+      "No birth chart? He uses Vedic Praśna and KP Horary astrology, where the moment of the question becomes the chart.",
+    ],
+    experience: [
+      "**Two schools: a centuries-old tradition, and modern business.**",
+      "An IIT Delhi graduate, Abhimanyu began his career with an international consulting firm, working with colleagues on projects from Europe and the USA. He has since built successful businesses and advised the Prime Minister's Office while at the National Knowledge Commission. He serves on the Board of Governors of DPSRU, a Delhi government university, and has advised clients across sectors.",
+      "This experience across domains and cultures lets him read the pressures behind a client's situation and open up the layers of Karma and possibilities. Then comes the useful part: how to navigate it.",
+    ],
+    interests: [
+      "Applying the first principles of Karma to situations in life, business and politics. The aim: to help steer clients toward a more meaningful existence.",
+    ],
+    gurus: [
+      "Pt. Sanjay Rath, Paramguru",
+      "Freedom Cole, who encouraged Abhimanyu to become a professional practitioner",
+      "Dr. Eric Rosenbush",
+      "Vivēka Samala",
+    ],
   },
   {
     slug: "gaurav-prakash",
     name: "Gaurav Prakash",
     title: "Vedic Astrologer | Vedic Jyotish, Praśna & KP Specialist | Noida",
     photo: "/astrologers/gaurav-prakash.jpg",
-    introduction:
+    introduction: [
       "Gaurav Prakash has studied Jyotish for 8 years. His training comes from the Śrī Achyutānanda Paramparā, the Orissa lineage of Jyotish carried forward by Pt. Sanjay Rath ji. His foundation is the classical texts, mainly Bṛhat Parāśara Horā Śāstra and the Jaimini Upadeśa Sūtras. He also uses Krishnamurti Paddhati (KP) when a question needs precise, event-level timing.",
-    experience:
+    ],
+    experience: [
       "Gaurav is an engineer by training, with a B.Tech from IIT Delhi, and serves as an Executive Committee Member of the IIT Delhi Alumni Association. He reads charts as rigorously as he would solve an engineering problem: he cross-checks one method against another, matches daśās with transits, and gives clear, practical guidance that respects the depth of the tradition.",
-    interests:
+    ],
+    interests: [
       "Parāśara and Jaimini chart analysis, Praśna (even without birth time), KP timing, Panchāṅga and Muhūrta. Consultations: career, finance, health, marriage and relationships, remedial measures.",
+    ],
     gurus: ["Hemant Kathuria", "Freedom Cole (Science of Light)"],
     languages: "English and Hindi",
   },

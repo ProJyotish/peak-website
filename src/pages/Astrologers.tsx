@@ -27,6 +27,25 @@ const Section = ({ label, children }: { label: string; children: React.ReactNode
   </div>
 );
 
+/** Renders paragraphs; **double asterisks** bold a phrase. */
+const Paragraphs = ({ items }: { items: string[] }) => (
+  <div className="space-y-4 text-base leading-relaxed text-muted-foreground">
+    {items.map((p) => (
+      <p key={p}>
+        {p.split(/(\*\*[^*]+\*\*)/g).map((part, i) =>
+          part.startsWith("**") && part.endsWith("**") ? (
+            <strong key={i} className="font-semibold text-ink">
+              {part.slice(2, -2)}
+            </strong>
+          ) : (
+            part
+          ),
+        )}
+      </p>
+    ))}
+  </div>
+);
+
 const AstrologerCard = ({ a, hero }: { a: Astrologer; hero: boolean }) => (
   <article
     id={a.slug}
@@ -49,13 +68,13 @@ const AstrologerCard = ({ a, hero }: { a: Astrologer; hero: boolean }) => (
       <p className="mt-2 font-mono text-xs uppercase tracking-[0.14em] text-clay">{a.title}</p>
 
       <Section label="Introduction">
-        <p className="text-base leading-relaxed text-muted-foreground">{a.introduction}</p>
+        <Paragraphs items={a.introduction} />
       </Section>
       <Section label="Life experience">
-        <p className="text-base leading-relaxed text-muted-foreground">{a.experience}</p>
+        <Paragraphs items={a.experience} />
       </Section>
       <Section label="Areas of interest">
-        <p className="text-base leading-relaxed text-muted-foreground">{a.interests}</p>
+        <Paragraphs items={a.interests} />
       </Section>
       <Section label="Gurus">
         <ul className="text-base leading-relaxed text-muted-foreground space-y-1">
