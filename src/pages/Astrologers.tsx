@@ -88,6 +88,20 @@ const AstrologerCard = ({ a, hero }: { a: Astrologer; hero: boolean }) => (
           <p className="text-base leading-relaxed text-muted-foreground">{a.languages}</p>
         </Section>
       ) : null}
+      <Section label="Fees">
+        {a.fees ? (
+          <dl className="max-w-md text-base leading-relaxed text-muted-foreground">
+            {a.fees.map((f) => (
+              <div key={f.label} className="flex items-baseline justify-between gap-6 border-b border-border py-2">
+                <dt>{f.label}</dt>
+                <dd className="font-semibold text-ink">{f.amount}</dd>
+              </div>
+            ))}
+          </dl>
+        ) : (
+          <p className="text-base leading-relaxed text-muted-foreground">To be announced.</p>
+        )}
+      </Section>
 
       <div className="mt-10">
         <BookButton name={a.name} />

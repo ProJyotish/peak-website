@@ -1,3 +1,5 @@
+export type Fee = { label: string; amount: string };
+
 export type Astrologer = {
   slug: string;
   name: string;
@@ -9,6 +11,8 @@ export type Astrologer = {
   interests: string[];
   gurus: string[];
   languages?: string;
+  /** Leave undefined while fees are to be announced. */
+  fees?: Fee[];
 };
 
 /** First entry is the hero of the page. */
@@ -37,6 +41,11 @@ export const ASTROLOGERS: Astrologer[] = [
       "Freedom Cole, who encouraged Abhimanyu to become a professional practitioner",
       "Dr. Eric Rosenbush",
       "Vivēka Samala",
+    ],
+    fees: [
+      { label: "Urgent (within the next 72 hours)", amount: "₹25,000" },
+      { label: "First time", amount: "₹21,000" },
+      { label: "Follow up", amount: "₹15,000" },
     ],
   },
   {
