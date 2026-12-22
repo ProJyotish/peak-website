@@ -384,6 +384,12 @@
         in_app: attr.in_app
       });
 
+      var POSTHOG_DEST = {
+        peak_app: 'onelink',
+        play_store: 'play_store',
+        app_store: 'app_store'
+      };
+
       var links = document.querySelectorAll('a[data-dest]');
       for (var i = 0; i < links.length; i++) {
         (function (a) {
@@ -392,6 +398,19 @@
           if (tag) a.setAttribute('href', tag(a.getAttribute('href')));
           a.addEventListener('click', function () {
             dl.push({ event: 'link_click', destination: dest, final_source: attr.final_source });
+            if (window.posthog && typeof window.posthog.capture === 'function') {
+              var labelEl = a.querySelector('.v');
+              var label = ((labelEl ? labelEl.textContent : a.textContent) || dest)
+                .replace(/\s+/g, ' ')
+                .trim()
+                .toLowerCase();
+              window.posthog.capture('button_click', {
+                button_label: label,
+                destination: POSTHOG_DEST[dest] || dest,
+                platform: 'web',
+                source: window.location.pathname
+              });
+            }
           }, false);
         })(links[i]);
       }

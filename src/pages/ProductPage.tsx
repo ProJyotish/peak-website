@@ -10,6 +10,7 @@ import {
 } from "@/components/site/ProductMedia";
 import { getProductBySlug, PRODUCT_PAGES, productPath } from "@/lib/product";
 import { ROUTES } from "@/lib/routes";
+import { trackButtonClick } from "@/lib/tracking";
 import { ArrowLeft } from "lucide-react";
 import NotFound from "./NotFound";
 
@@ -71,6 +72,7 @@ const ProductPage = () => {
                   href={whatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={() => trackButtonClick({ buttonLabel: "start free trial", destination: "whatsapp" })}
                   className="inline-flex items-center justify-center px-7 py-3.5 bg-ink text-parchment font-mono text-xs uppercase tracking-[0.18em] hover:bg-gold hover:text-ink transition-colors"
                 >
                   Start free trial

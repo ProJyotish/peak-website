@@ -189,6 +189,29 @@ export function initializeTracking() {
   }
 }
 
+export type CtaDestination = "onelink" | "app_store" | "play_store" | "web_app" | "whatsapp";
+
+/** Track a website CTA click in PostHog. */
+export function trackButtonClick({
+  buttonLabel,
+  destination,
+  source,
+}: {
+  buttonLabel: string;
+  destination: CtaDestination | (string & {});
+  source?: string;
+}) {
+  if (typeof window === "undefined") return;
+  const posthog = window.posthog;
+  if (typeof posthog?.capture !== "function") return;
+  posthog.capture("button_click", {
+    button_label: buttonLabel,
+    destination,
+    platform: "web",
+    source: source ?? window.location.pathname,
+  });
+}
+
 /** Fire a custom GA4 event (no-ops if gtag is unavailable). */
 export function trackEvent(
   eventName: string,

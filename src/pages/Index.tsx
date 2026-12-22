@@ -8,6 +8,7 @@ import { HOME } from "@/lib/homeCopy";
 import { ROUTES } from "@/lib/routes";
 import { peakJsonLd, productSeoKeywords } from "@/lib/seo";
 import { SITE } from "@/lib/site";
+import { trackButtonClick } from "@/lib/tracking";
 import { androidLink, withUtm } from "@/lib/utm";
 import "@/styles/peak-home.css";
 
@@ -176,7 +177,11 @@ const Index = () => {
               </a>
             ))}
           </nav>
-          <a className="btn btn--primary" href={androidNav}>
+          <a
+            className="btn btn--primary"
+            href={androidNav}
+            onClick={() => trackButtonClick({ buttonLabel: HOME.hero.navCta, destination: "onelink" })}
+          >
             {HOME.hero.navCta}
           </a>
         </div>
@@ -202,10 +207,18 @@ const Index = () => {
           <h1>{HOME.hero.title}</h1>
           <p className="lede">{HOME.hero.lede}</p>
           <div className="btn-row" style={{ justifyContent: "center" }}>
-            <a className="btn btn--primary" href={webHero}>
+            <a
+              className="btn btn--primary"
+              href={webHero}
+              onClick={() => trackButtonClick({ buttonLabel: HOME.hero.ctaWeb, destination: "web_app" })}
+            >
               {HOME.hero.ctaWeb}
             </a>
-            <a className="btn btn--on-ink" href={androidHero}>
+            <a
+              className="btn btn--on-ink"
+              href={androidHero}
+              onClick={() => trackButtonClick({ buttonLabel: HOME.hero.ctaAndroid, destination: "onelink" })}
+            >
               {HOME.hero.ctaAndroid}
             </a>
           </div>
@@ -250,7 +263,11 @@ const Index = () => {
               </p>
               <p className="body">{product.detail}</p>
               <div className="btn-row">
-                <a className="btn btn--primary" href={withUtm(SITE.app, `feature_${product.id}`)}>
+                <a
+                  className="btn btn--primary"
+                  href={withUtm(SITE.app, `feature_${product.id}`)}
+                  onClick={() => trackButtonClick({ buttonLabel: "try the app", destination: "web_app" })}
+                >
                   try the app
                 </a>
               </div>
@@ -409,7 +426,12 @@ const Index = () => {
             <StoreBadges playContent="get_play" iosContent="get_ios" />
             <p className="body" style={{ marginTop: "var(--space-5)", fontSize: "var(--fs-web-caption)" }}>
               {HOME.pricing.webNote}{" "}
-              <a href={webGet}>Open Peak in the browser</a>
+              <a
+                href={webGet}
+                onClick={() => trackButtonClick({ buttonLabel: "open peak in the browser", destination: "web_app" })}
+              >
+                Open Peak in the browser
+              </a>
             </p>
           </div>
         </div>
