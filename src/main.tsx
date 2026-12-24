@@ -2,13 +2,12 @@ import { createRoot, hydrateRoot } from "react-dom/client";
 import { HelmetProvider } from "react-helmet-async";
 import { hydrate, QueryClient, QueryClientProvider, type DehydratedState } from "@tanstack/react-query";
 import { BrowserRouter } from "react-router-dom";
-import { TooltipProvider } from "@/components/ui/tooltip";
 import App from "./App.tsx";
 import "./index.css";
-import { initializeTracking } from "./lib/tracking";
+import { scheduleTracking } from "./lib/tracking";
 import { captureLandingAttribution, installAttributionLinks } from "./lib/utm";
 
-initializeTracking();
+scheduleTracking();
 captureLandingAttribution();
 installAttributionLinks();
 
@@ -33,11 +32,9 @@ if (window.__REACT_QUERY_STATE__) hydrate(queryClient, window.__REACT_QUERY_STAT
 const app = (
   <HelmetProvider>
     <QueryClientProvider client={queryClient}>
-      <TooltipProvider>
-        <BrowserRouter>
-          <App />
-        </BrowserRouter>
-      </TooltipProvider>
+      <BrowserRouter>
+        <App />
+      </BrowserRouter>
     </QueryClientProvider>
   </HelmetProvider>
 );

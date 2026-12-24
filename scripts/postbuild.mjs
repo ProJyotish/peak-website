@@ -78,30 +78,34 @@ function htmlTemplate({
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=${GA4_ID}"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', '${GA4_ID}');
-  </script>
-  <!-- Google Tag Manager -->
-  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','${GTM_ID}');</script>
-  <!-- End Google Tag Manager -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>${escapeHtml(title)}</title>
   <meta name="description" content="${desc}">
 ${robots}${canonicalTag}${crumbJson}${extraHead}
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/fraunces-normal.woff2" crossorigin>
   <style>
+    @font-face {
+      font-family: "Fraunces";
+      font-style: normal;
+      font-weight: 300 900;
+      font-display: swap;
+      src: url("/fonts/fraunces-normal.woff2") format("woff2");
+    }
+    @font-face {
+      font-family: "Inter";
+      font-style: normal;
+      font-weight: 300 600;
+      font-display: swap;
+      src: url("/fonts/inter-variable.woff2") format("woff2");
+    }
+    @font-face {
+      font-family: "JetBrains Mono";
+      font-style: normal;
+      font-weight: 400 500;
+      font-display: swap;
+      src: url("/fonts/jetbrains-mono-variable.woff2") format("woff2");
+    }
     :root {
       --parchment: #F4EFE5;
       --ink: #1A1614;
@@ -441,6 +445,24 @@ ${robots}${canonicalTag}${crumbJson}${extraHead}
       <p>© ${new Date().getFullYear()} ${escapeHtml(SITE.brand)} · All rights reserved</p>
     </footer>
   </div>
+  <script>
+    window.addEventListener("load", function () {
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){window.dataLayer.push(arguments);}
+      window.gtag = gtag;
+      gtag("js", new Date());
+      gtag("config", "${GA4_ID}");
+      var ga = document.createElement("script");
+      ga.async = true;
+      ga.src = "https://www.googletagmanager.com/gtag/js?id=${GA4_ID}";
+      document.head.appendChild(ga);
+      window.dataLayer.push({"gtm.start": new Date().getTime(), event: "gtm.js"});
+      var gtm = document.createElement("script");
+      gtm.async = true;
+      gtm.src = "https://www.googletagmanager.com/gtm.js?id=${GTM_ID}";
+      document.head.appendChild(gtm);
+    });
+  </script>
 </body>
 </html>`;
 }

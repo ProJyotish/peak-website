@@ -9,6 +9,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { createServer } from "vite";
+import { inlineCriticalAndDeferCss } from "./critical-css.mjs";
 import { fetchPoojaCatalog, poojaEnabled } from "./pooja-catalog.mjs";
 
 const root = resolve(import.meta.dirname, "..");
@@ -62,10 +63,11 @@ try {
 
   for (const url of routes) {
     const { html, head, state } = render(url, { poojaCatalog });
-    const page = applyHead(template, head).replace(
+    let page = applyHead(template, head).replace(
       '<div id="root"></div>',
       `<div id="root">${html}</div>${stateScript(state)}`,
     );
+    page = url === "/" ? inlineCriticalAndDeferCss(page) : page.replace("<!--critical-css-->", "");
     const file = distFileForRoute(url);
     mkdirSync(dirname(file), { recursive: true });
     writeFileSync(file, page);
@@ -73,10 +75,9 @@ try {
   }
 
   const notFound = render(NOT_FOUND_PATH);
-  const notFoundHtml = applyHead(template, notFound.head).replace(
-    '<div id="root"></div>',
-    `<div id="root">${notFound.html}</div>`,
-  );
+  const notFoundHtml = applyHead(template, notFound.head)
+    .replace("<!--critical-css-->", "")
+    .replace('<div id="root"></div>', `<div id="root">${notFound.html}</div>`);
   writeFileSync(resolve(dist, "404.html"), notFoundHtml);
   console.log("✓ SSR 404.html");
   console.log(`\n✓ Prerendered ${routes.length} routes + 404.html`);

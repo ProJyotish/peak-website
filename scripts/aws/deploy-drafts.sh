@@ -18,8 +18,7 @@ cd "$ROOT"
 npm ci
 npm run build
 
-aws s3 sync dist/ "s3://${BUCKET}/" --delete --region "$AWS_REGION" --profile "$AWS_PROFILE"
-AWS_PROFILE="$AWS_PROFILE" AWS_REGION="$AWS_REGION" bash scripts/aws/upload-app-links.sh "$BUCKET"
+AWS_PROFILE="$AWS_PROFILE" AWS_REGION="$AWS_REGION" bash scripts/aws/sync-s3.sh "$BUCKET"
 
 if [[ -n "$DIST_ID" ]]; then
   aws cloudfront create-invalidation \

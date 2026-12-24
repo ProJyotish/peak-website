@@ -31,6 +31,17 @@ const STAR_SPECS = [
   { width: 1.5, height: 1.5, left: "70%", top: "48%", opacity: 0.2 },
 ] as const;
 
+const SCREEN_DIMENSIONS: Record<string, { width: number; height: number }> = {
+  "/home/screen-today.jpg": { width: 640, height: 2391 },
+  "/home/screen-ask.jpg": { width: 640, height: 1356 },
+  "/home/screen-goals.jpg": { width: 640, height: 1356 },
+  "/home/screen-profile.jpg": { width: 400, height: 849 },
+};
+
+function withExt(src: string, ext: "avif" | "webp") {
+  return src.replace(/\.(jpg|jpeg|png)$/i, `.${ext}`);
+}
+
 function Device({
   src,
   alt,
@@ -44,11 +55,24 @@ function Device({
   parallax?: boolean;
   small?: boolean;
 }) {
+  const dims = SCREEN_DIMENSIONS[src];
   return (
     <div>
       <div className={small ? "device device--sm" : "device"}>
         <div className="device__screen">
-          <img src={src} alt={alt} {...(parallax ? { "data-parallax": true } : {})} loading={parallax ? undefined : "lazy"} />
+          <picture>
+            <source srcSet={withExt(src, "avif")} type="image/avif" />
+            <source srcSet={withExt(src, "webp")} type="image/webp" />
+            <img
+              src={src}
+              alt={alt}
+              width={dims?.width}
+              height={dims?.height}
+              decoding="async"
+              {...(parallax ? { "data-parallax": true } : {})}
+              loading="lazy"
+            />
+          </picture>
         </div>
       </div>
       {label ? <p className="device__label">{label}</p> : null}
@@ -88,7 +112,7 @@ const Index = () => {
       setActiveNav(activeSectionId());
       if (reduce || !rootRef.current) return;
       rootRef.current.querySelectorAll<HTMLImageElement>("[data-parallax]").forEach((img) => {
-        const frame = img.parentElement;
+        const frame = img.closest<HTMLElement>(".device__screen");
         if (!frame) return;
         const r = frame.getBoundingClientRect();
         const travel = img.offsetHeight - frame.offsetHeight;
@@ -340,14 +364,19 @@ const Index = () => {
           <div className="grid-2" style={{ marginTop: "clamp(2.5rem,5vw,4rem)" }}>
             {[HOME.founders.abhimanyu, HOME.founders.nishant].map((founder) => (
               <article key={founder.name} className="card founder">
-                <img
-                  className="founder__portrait founder__portrait--photo"
-                  src={founder.photo}
-                  width={560}
-                  height={560}
-                  alt={founder.name}
-                  loading="lazy"
-                />
+                <picture>
+                  <source srcSet={withExt(founder.photo, "avif")} type="image/avif" />
+                  <source srcSet={withExt(founder.photo, "webp")} type="image/webp" />
+                  <img
+                    className="founder__portrait founder__portrait--photo"
+                    src={founder.photo}
+                    width={240}
+                    height={240}
+                    alt={founder.name}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
                 <div className="founder__role">{founder.role}</div>
                 <h3>{founder.name}</h3>
                 {founder.paragraphs.map((p) => (
@@ -455,13 +484,19 @@ const Index = () => {
         <div className="wrap">
           <div className="footer__inner">
             <div>
-              <img
-                className="footer__lockup"
-                src="/home/peak-lockup-on-ink.png"
-                width={1200}
-                height={212}
-                alt="PEAK. User manual for your life."
-              />
+              <picture>
+                <source srcSet="/home/peak-lockup-on-ink.avif" type="image/avif" />
+                <source srcSet="/home/peak-lockup-on-ink.webp" type="image/webp" />
+                <img
+                  className="footer__lockup"
+                  src="/home/peak-lockup-on-ink.png"
+                  width={600}
+                  height={106}
+                  alt="PEAK. User manual for your life."
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
             </div>
             <nav className="footer__links">
               <Link to={ROUTES.product}>Product</Link>
